@@ -89,7 +89,8 @@ jobs:
           path: out/
 
   pages:
-    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+    # Fork publication is deliberately disabled pending a separate approved release.
+    if: github.repository == 'melihkoray/phosphor' && github.ref == 'refs/heads/main' && github.event_name == 'push'
     needs: build
     runs-on: ubuntu-24.04
     permissions:
@@ -116,7 +117,7 @@ jobs:
         uses: actions/deploy-pages@v4
 
   release:
-    if: startsWith(github.ref, 'refs/tags/v')
+    if: github.repository == 'melihkoray/phosphor' && startsWith(github.ref, 'refs/tags/v')
     needs: build
     runs-on: ubuntu-24.04
     permissions:
