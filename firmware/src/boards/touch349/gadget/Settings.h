@@ -13,6 +13,9 @@
 //   unit=c                  c | f, temperatures (and wind in mph with f)
 //   focus=25  short=5  long=15   pomodoro minutes
 //   hide=radio,snow         pages left out of the swipe ring (clock and settings cannot be hidden)
+//   plugin=retro-pet|0      persistent compiled-plugin override (0 disabled, 1 enabled); max 32 unique IDs
+// GET text also appends read-only plugin_available=id|en|tr|enabled lines, only for registered plugins.
+// Unknown plugin IDs are retained for future builds but never advertised as installed screens.
 //   group=80S|80s           radio button label (up to 6 letters) | full genre name; order = button order
 //   station=0|Heart 80s|http://...   group index | name | stream URL (MP3 or AAC over HTTP/HTTPS)
 
@@ -33,6 +36,7 @@ namespace settings {
 
 constexpr int MAX_GROUPS = 7;
 constexpr int MAX_STATIONS = 60;
+constexpr int MAX_PLUGIN_PREFERENCES = 32;
 
 void begin();                                // mount the file system, load the file or the defaults
 String text();                               // all settings in the file format
@@ -51,6 +55,8 @@ String city();
 // Pages hidden from the ring, by page key ("radio", "snow", ...), as the comma list of the file.
 bool pageHidden(const char *key);
 String hiddenPages();
+// Persistent overrides also retain valid IDs that are not compiled into this firmware.
+bool pluginEnabled(const char *key, bool fallback);
 float lat();
 float lon();
 int focusMin();

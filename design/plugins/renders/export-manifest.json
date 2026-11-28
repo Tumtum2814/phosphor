@@ -1,0 +1,194 @@
+[
+  {
+    "theme": "vfd",
+    "plugin": "spotify",
+    "state": "now-playing",
+    "filename": "vfd-spotify.png",
+    "width": 640,
+    "height": 172
+  },
+  {
+    "theme": "vfd",
+    "plugin": "stocks",
+    "state": "watchlist",
+    "filename": "vfd-stocks.png",
+    "width": 640,
+    "height": 172
+  },
+  {
+    "theme": "vfd",
+    "plugin": "pet",
+    "state": "habitat",
+    "filename": "vfd-pet.png",
+    "width": 640,
+    "height": 172
+  },
+  {
+    "theme": "vfd",
+    "plugin": "spotify",
+    "state": "playlists",
+    "filename": "vfd-spotify-alternate.png",
+    "width": 640,
+    "height": 172
+  },
+  {
+    "theme": "vfd",
+    "plugin": "stocks",
+    "state": "stale-detail",
+    "filename": "vfd-stocks-alternate.png",
+    "width": 640,
+    "height": 172
+  },
+  {
+    "theme": "vfd",
+    "plugin": "pet",
+    "state": "stats-care",
+    "filename": "vfd-pet-alternate.png",
+    "width": 640,
+    "height": 172
+  },
+  {
+    "theme": "c64",
+    "plugin": "spotify",
+    "state": "now-playing",
+    "filename": "c64-spotify.png",
+    "width": 640,
+    "height": 172
+  },
+  {
+    "theme": "c64",
+    "plugin": "stocks",
+    "state": "watchlist",
+    "filename": "c64-stocks.png",
+    "width": 640,
+    "height": 172
+  },
+  {
+    "theme": "c64",
+    "plugin": "pet",
+    "state": "habitat",
+    "filename": "c64-pet.png",
+    "width": 640,
+    "height": 172
+  },
+  {
+    "theme": "c64",
+    "plugin": "spotify",
+    "state": "playlists",
+    "filename": "c64-spotify-alternate.png",
+    "width": 640,
+    "height": 172
+  },
+  {
+    "theme": "c64",
+    "plugin": "stocks",
+    "state": "stale-detail",
+    "filename": "c64-stocks-alternate.png",
+    "width": 640,
+    "height": 172
+  },
+  {
+    "theme": "c64",
+    "plugin": "pet",
+    "state": "stats-care",
+    "filename": "c64-pet-alternate.png",
+    "width": 640,
+    "height": 172
+  },
+  {
+    "theme": "amiga",
+    "plugin": "spotify",
+    "state": "now-playing",
+    "filename": "amiga-spotify.png",
+    "width": 640,
+    "height": 172
+  },
+  {
+    "theme": "amiga",
+    "plugin": "stocks",
+    "state": "watchlist",
+    "filename": "amiga-stocks.png",
+    "width": 640,
+    "height": 172
+  },
+  {
+    "theme": "amiga",
+    "plugin": "pet",
+    "state": "habitat",
+    "filename": "amiga-pet.png",
+    "width": 640,
+    "height": 172
+  },
+  {
+    "theme": "amiga",
+    "plugin": "spotify",
+    "state": "playlists",
+    "filename": "amiga-spotify-alternate.png",
+    "width": 640,
+    "height": 172
+  },
+  {
+    "theme": "amiga",
+    "plugin": "stocks",
+    "state": "stale-detail",
+    "filename": "amiga-stocks-alternate.png",
+    "width": 640,
+    "height": 172
+  },
+  {
+    "theme": "amiga",
+    "plugin": "pet",
+    "state": "stats-care",
+    "filename": "amiga-pet-alternate.png",
+    "width": 640,
+    "height": 172
+  },
+  {
+    "theme": "atari",
+    "plugin": "spotify",
+    "state": "now-playing",
+    "filename": "atari-spotify.png",
+    "width": 640,
+    "height": 172
+  },
+  {
+    "theme": "atari",
+    "plugin": "stocks",
+    "state": "watchlist",
+    "filename": "atari-stocks.png",
+    "width": 640,
+    "height": 172
+  },
+  {
+    "theme": "atari",
+    "plugin": "pet",
+    "state": "habitat",
+    "filename": "atari-pet.png",
+    "width": 640,
+    "height": 172
+  },
+  {
+    "theme": "atari",
+    "plugin": "spotify",
+    "state": "playlists",
+    "filename": "atari-spotify-alternate.png",
+    "width": 640,
+    "height": 172
+  },
+  {
+    "theme": "atari",
+    "plugin": "stocks",
+    "state": "stale-detail",
+    "filename": "atari-stocks-alternate.png",
+    "width": 640,
+    "height": 172
+  },
+  {
+    "theme": "atari",
+    "plugin": "pet",
+    "state": "stats-care",
+    "filename": "atari-pet-alternate.png",
+    "width": 640,
+    "height": 172
+  }
+]

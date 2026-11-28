@@ -3,8 +3,8 @@
 // Menu pages ("Tools", "Play") and the small apps opened from them. A menu is a horizontal row of big tiles, one per app,
 // drawn in the current theme like the settings page. A tap on a tile opens the app. While an app is open it owns tap,
 // hold, vertical swipes and the motion sensor; a left/right swipe closes it and returns to its menu.
-// To add an app: define an App (ToolApps.cpp has five) and list it in TOOLS or PLAY in Apps.cpp. A menu page is in the
-// page ring only while it lists at least one app.
+// Built-ins are listed in TOOLS or PLAY in Apps.cpp. Compiled-in extensions use Apps_RegisterPlugin below.
+// A menu page is in the page ring only while it lists at least one enabled app.
 
 #include <Arduino.h>
 #include "Gadget.h"
@@ -30,6 +30,20 @@ struct App {
   // The finger touching down / lifting (games that need the press length, not just the tap on release); may be null.
   void (*touch)(bool down, int x, int y);
 };
+
+constexpr uint16_t APPS_PLUGIN_API_VERSION = 1;
+// Call from startup/UI loop with a firmware-lifetime immutable descriptor and strings, never a stack-local App.
+// IDs: [a-z][a-z0-9_-]{0,31}, unique across built-ins and plugins. icon/draw/en/tr are required.
+// Only Tools/Play are accepted. Six tiles per menu: currently one Tools and three Play plugin slots.
+// Disabled registrations still reserve their ID and tile slot, so enabling cannot create hidden overflow tiles.
+// enabled is the default when no saved plugin=id|0/1 preference exists; saved choices override it.
+// No allocation, dynamic loading, unregister or cross-task synchronization.
+bool Apps_RegisterPlugin(const App *app, Mode menu, uint16_t api_version, bool enabled);
+// Runtime-only change: to persist, use settings::apply("plugin=<id>|0\n", err) or the web settings Save button.
+// Built-ins cannot be disabled. Disabling an open plugin runs its normal close/exit/radio cleanup.
+bool Apps_SetPluginEnabled(const char *key, bool enabled);
+void Apps_ApplyPluginPreferences(); // settings load/save hook; UI task only
+String Apps_PluginSettings(); // read-only plugin_available=id|en|tr|enabled metadata for web settings
 
 // Menu pages: Mode::Tools or Mode::Play.
 int Apps_Count(Mode menu);

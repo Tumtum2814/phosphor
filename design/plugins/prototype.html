@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Phosphor / plugin first screens</title>
+<style>
+:root{color-scheme:dark;font:13px 'Courier New',monospace;background:#121414;color:#c9ceca}*{box-sizing:border-box}body{margin:0;padding:30px 36px 50px}header{max-width:1080px;border-bottom:1px solid #3a4240;padding-bottom:18px;margin-bottom:24px}h1{font-size:22px;letter-spacing:3px;margin:0 0 10px;color:#e5e9e4}p{line-height:1.6;color:#94a09b;margin:6px 0}nav{display:flex;gap:6px;flex-wrap:wrap;margin:18px 0 0}button{font:12px 'Courier New',monospace;color:#b9c5be;background:#1c2421;border:1px solid #435048;padding:10px 14px;cursor:pointer;min-height:38px}button:hover,button[aria-pressed=true]{color:#0d1815;background:#8debd1;border-color:#8debd1}button:focus-visible{outline:2px solid #fff;outline-offset:3px}.row{margin-bottom:26px;width:fit-content;max-width:100%}.caption{display:flex;justify-content:space-between;gap:20px;align-items:baseline;margin:0 0 9px}h2{font-size:13px;font-weight:normal;letter-spacing:2px;margin:0;color:#e3e7e3}.tag{font-size:10px;color:#8e9b93}.device{padding:14px 20px;background:#090c0b;border:1px solid #353c38;border-radius:13px;box-shadow:0 8px 0 #070908,0 13px 24px #0005;position:relative}.device:before,.device:after{content:'';position:absolute;width:4px;height:4px;border-radius:50%;background:#4b504c;top:50%}.device:before{left:7px}.device:after{right:7px}a{color:#8debd1}canvas{touch-action:manipulation;display:block;width:640px;height:172px;image-rendering:pixelated;max-width:100%;object-fit:contain}.controls{display:flex;gap:6px;margin-top:17px;flex-wrap:wrap}.note{max-width:680px;font-size:11px;margin-top:10px}.footer{border-top:1px solid #3a4240;padding-top:16px;max-width:1080px}#message{color:#8debd1;min-height:20px}body.sheet{padding:20px}.sheet header,.sheet .controls,.sheet .note,.sheet .footer{display:none}.sheet .row{margin-bottom:20px}.sheet .device{padding:0;border:0;box-shadow:none;border-radius:0}.sheet .device:before,.sheet .device:after{display:none}@media(max-width:730px){body{padding:18px 12px}.device{padding:8px}canvas{height:auto}.tag{display:none}}
+</style>
+<header><h1>PHOSPHOR / PLUGIN STUDIES</h1><p>01—03 · First-screen directions · 640 × 172 native pixels</p><p>SAMPLE DATA throughout. Local interactions only; no Spotify account or market feed. Habitat progression saves in this browser.</p><nav aria-label="Display theme"><button data-theme="vfd" aria-pressed="true">VFD</button><button data-theme="c64" aria-pressed="false">C64</button><button data-theme="amiga" aria-pressed="false">Amiga</button><button data-theme="atari" aria-pressed="false">Atari 2600</button></nav></header>
+<section class="row"><div class="caption"><h2>01 / SPOTIFY</h2><span class="tag">ON-DEVICE PLAYBACK: EXPERIMENTAL / UNVERIFIED</span></div><div class="device"><canvas id="spotify" width="640" height="172" aria-label="Spotify sample playback display, experimental and unverified"></canvas></div><div class="controls"><button id="musicView">Show playlists</button><button id="play">Pause sample</button><button id="next">Next sample track</button></div><p class="note">On-device speaker playback is EXPERIMENTAL / unverified: no working audio implementation yet. Transport only changes local sample state and produces no sound. Abstract sleeve art is original; track and playlist names are fictional.</p></section>
+<section class="row"><div class="caption"><h2>02 / STOCKS</h2><span class="tag">WATCHLIST + QUOTE INSPECTOR</span></div><div class="device"><canvas id="stocks" width="640" height="172" aria-label="Sample stock watchlist"></canvas></div><div class="controls"><button id="stockView">Inspect AAPL</button><button id="stockPage">Next watchlist page</button><button id="fresh">Simulate stale quote</button></div><p class="note">8-symbol SAMPLE watchlist: DIS, GOOGL, NVDA, TSLA, AAPL, MSFT, AMZN, META. Fresh = sample quote age 12 seconds. Stale = age 18 minutes, retained last-known values, chart dimmed. No live prices; not financial advice.</p></section>
+<section class="row"><div class="caption"><h2>03 / CHARMANDER HABITAT</h2><span class="tag">SAMPLE BROWSER SIMULATION · LANDSCAPE ONLY</span></div><div class="device"><canvas id="pet" width="640" height="172" aria-label="Charmander habitat. Touch creature to pet, terrain to move, low terrain to drop food. Tap middle right edge for care or back." tabindex="0"></canvas></div><div class="controls"><button id="reset">Reset saved habitat</button><button id="demoTime">DEMO: +2 active minutes</button><button id="demoLevel">DEMO: +1 level</button></div><p class="note">SAMPLE browser simulation only. Touch Charmander to pet; touch ground to walk; touch lower ground to drop a snack. Tap the subtle middle-right edge for needs/care; tap the same edge to return. Keyboard: C or Escape toggles care, arrows move, P pets, F drops food. Browser-only progression: grass / flowers / mushrooms at 2 / 5 / 10 active minutes; stump / pond / shelter at levels 2 / 3 / 4 (30 / 60 / 90 XP). Changed needs earn 10 XP, at most once per 30 active seconds across all care. Saved locally; no offline progress, need decay, or device integration. DEMO controls skip time/levels for review and save those changes. Reset intentionally clears saved progression/props.</p><p class="note">Actual Charmander frames: <a href="https://github.com/socquique/TamaPoke">TamaPoke</a> / <a href="https://github.com/PMDCollab/SpriteCollab/tree/master/sprite/0004">PMDCollab SpriteCollab</a>, species credit CHUNSOFT. Sprites: CC BY-NC 4.0; TamaPoke project: CC BY-NC-SA 4.0. Prototype-only noncommercial assets, not GPL firmware assets. Pokémon © Nintendo / Game Freak / The Pokémon Company; not affiliated or endorsed. See <a href="CREDITS.md">full credits and license distinctions</a>.</p><p id="message" role="status">Sample habitat · animation and care are local demonstrations.</p></section>
+<div class="footer"><p>Theme palettes: firmware Theme.cpp · Pixel glyphs: VfdFont.h / ThemeFonts.h.<br>C64 keeps its 6px frame; Amiga uses Workbench-blue chrome; Atari uses chunky terrain bands; VFD keeps dotted light and a one-pixel halo.</p></div>
+<script>
+const FONTS=__FONT_DATA__;
+const palettes={vfd:{bg:'#000808',ghost:'#082021',halo:'#004942',lit:'#73f7e6',dim:'#42958c',hot:'#ff41b5',green:'#4aaf94'},c64:{bg:'#352879',ghost:'#444444',halo:'#6c5eb5',lit:'#ffffff',dim:'#959595',hot:'#b8c76f',green:'#588d43'},amiga:{bg:'#0055aa',ghost:'#004488',halo:'#ffffff',lit:'#ffffff',dim:'#000022',hot:'#ff8800',green:'#ff8800'},atari:{bg:'#000000',ghost:'#181a50',halo:'#ececec',lit:'#ececec',dim:'#a0a0c8',hot:'#fcbc74',green:'#5cba5c'}};
+let theme='vfd',musicView=false,playing=true,track=0,detail=false,stockPage=0,selectedQuote=4,stale=false,sleeping=false,care={food:64,joy:82,energy:46,hygiene:72},feedback='A LITTLE HUNGRY';
+const tracks=[['NIGHT SIGNAL','LUNAR CIRCUIT','AFTER HOURS'],['SOFT MACHINES','GLASS ORBIT','DESK ROTATION'],['COASTAL STATIC','MONOCHROME','SLOW SUNDAY']];
+let g,P;
+let petView='habitat';
+function rect(x,y,w,h,c){g.fillStyle=c;g.fillRect(x,y,w,h)}
+function frame(x,y,w,h,c){rect(x,y,w,1,c);rect(x,y+h-1,w,1,c);rect(x,y,1,h,c);rect(x+w-1,y,1,h,c)}
+function text(s,x,y,scale=1,color=P.lit,fontOverride){const key=fontOverride||((theme==='c64'||theme==='amiga')?theme:'vfd');const f=FONTS[key];for(const ch of s.toUpperCase()){const rows=f.glyphs[ch.codePointAt(0)]||f.glyphs[63];for(let r=0;r<f.h;r++)for(let c=0;c<f.w;c++)if(rows[r]&(1<<(f.w-1-c))){const xx=x+c*scale,yy=y+r*scale;if(theme==='vfd'&&scale>1){rect(xx-1,yy-1,scale+1,scale+1,P.halo);rect(xx,yy,scale-1,scale-1,color)}else rect(xx,yy,scale,scale,color)}x+=f.adv*scale}return x}
+function small(s,x,y,color=P.dim){return text(s,x,y,1,color)}
+function width(s,scale=1){return s.length*FONTS[(theme==='c64'||theme==='amiga')?theme:'vfd'].adv*scale}
+function right(s,x,y,scale=1,c=P.lit){text(s,x-width(s,scale),y,scale,c)}
+function line(x1,y1,x2,y2,c){g.strokeStyle=c;g.lineWidth=1;g.beginPath();g.moveTo(x1+.5,y1+.5);g.lineTo(x2+.5,y2+.5);g.stroke()}
+function base(id,title,status){g=document.getElementById(id).getContext('2d');g.imageSmoothingEnabled=false;P=palettes[theme];rect(0,0,640,172,P.bg);if(theme==='vfd'){for(let y=4;y<172;y+=8)for(let x=4;x<640;x+=8)rect(x,y,1,1,P.ghost)}if(theme==='c64'){rect(0,0,640,6,P.halo);rect(0,166,640,6,P.halo);rect(0,0,6,172,P.halo);rect(634,0,6,172,P.halo)}if(theme==='amiga'){rect(8,7,624,17,P.lit);frame(11,10,10,10,P.bg);text(title,28,12,1,P.bg);right('SAMPLE DATA',619,12,1,P.bg)}else{text(title,16,13,1,P.hot);right('SAMPLE DATA',623,13,1,P.dim)}line(16,29,623,29,theme==='amiga'?P.lit:theme==='vfd'?P.halo:P.dim);small(status,16,151);right('PHOSPHOR / '+theme.toUpperCase(),623,151,1,P.dim)}
+function footerButton(s,x,w,active=false){frame(x,119,w,23,active?P.hot:P.dim);text(s,x+8,127,1,active?P.hot:P.lit)}
+function art(x,y){frame(x,y,86,76,P.dim);for(let i=0;i<8;i++){rect(x+7+i*9,y+8,4,58-i*4,i%2?P.hot:P.lit)}for(let i=0;i<4;i++)rect(x+4,y+18+i*12,78,2,P.bg)}
+function music(){base('spotify','SPOTIFY / '+(musicView?'PLAYLISTS':'NOW PLAYING'),'AUDIO EXPERIMENTAL / UNVERIFIED');if(musicView){const lists=['AFTER HOURS','DESK ROTATION','SLOW SUNDAY'];lists.forEach((s,i)=>{let y=40+i*30;if(i===track)rect(14,y-4,398,25,theme==='amiga'?P.ghost:P.halo);text((i===track?'> ':'  ')+s,22,y,1,i===track?P.hot:P.lit);right(['24 TRACKS','18 TRACKS','32 TRACKS'][i],402,y,1,P.lit)});line(429,38,429,137,P.dim);text('LIBRARY',446,42,1,P.hot);small('3 PLAYLISTS',446,63);small('LOCAL PREVIEW',446,83);text('SELECT BELOW',446,116);return}art(16,39);const t=tracks[track];small(t[2]+' / 03',119,40,P.hot);text(t[0],119,59,theme==='c64'||theme==='amiga'?2:3);text(t[1],120,90,1,P.dim);rect(120,102,360,2,P.halo);rect(120,102,144,2,P.hot);rect(262,99,4,8,P.hot);small('1:24',120,109);right('3:32',480,109,1,P.dim);line(504,39,504,139,P.dim);for(let i=0;i<9;i++){let h=[14,26,43,32,56,40,24,47,18][i];rect(521+i*10,103-h,6,playing?h:3,i%3===0?P.hot:P.lit)}small('VOL 68%',521,115);footerButton('<<',119,57);footerButton(playing?'II':' >',184,57,true);footerButton('>>',249,57);small('PLAYLISTS >',343,130,P.hot)}
+const quotes=[['DIS','112.42','+0.84%'],['GOOGL','176.80','-0.38%'],['NVDA','141.92','+2.16%'],['TSLA','339.20','+1.62%'],['AAPL','232.18','+1.24%'],['MSFT','428.76','-0.38%'],['AMZN','207.44','+0.92%'],['META','589.32','+1.10%']];
+function spark(x,y,w,h,color){let values=[.70,.65,.74,.58,.63,.35,.48,.42,.54,.31,.37,.22,.27,.08,.19];for(let i=1;i<values.length;i++)line(Math.round(x+(i-1)*w/14),Math.round(y+values[i-1]*h),Math.round(x+i*w/14),Math.round(y+values[i]*h),color)}
+function stocks(){base('stocks','STOCKS / '+(detail?quotes[selectedQuote][0]+' DETAIL':'WATCHLIST'),stale?'STALE / LAST KNOWN 14:12:00':'FRESH / SAMPLE 14:29:48');if(detail){text(quotes[selectedQuote][0],16,41,2);text(quotes[selectedQuote][1],16,70,3);text(quotes[selectedQuote][2],17,106,1,stale?P.dim:P.green);small('USD / SAMPLE QUOTE',17,128);line(272,39,272,140,P.dim);for(let yy=50;yy<126;yy+=25)line(292,yy,620,yy,P.ghost);spark(295,48,320,72,stale?P.dim:P.green);small('1D',293,131,P.hot);right('09:30             14:30',621,131,1,P.dim)}else{small('SYMBOL',17,39);right('LAST / USD',286,39,1,P.dim);right('CHANGE',391,39,1,P.dim);small('INTRADAY',453,39);quotes.slice(stockPage*3,stockPage*3+3).forEach((q,i)=>{const y=58+i*28; if(i===0)frame(12,y-5,616,25,P.halo);text(q[0],18,y,2);right(q[1],286,y,2);right(q[2],391,y+3,1,stale?P.dim:q[2].startsWith('-')?P.hot:P.green);spark(452,y-1,164,19,stale?P.dim:q[2].startsWith('-')?P.hot:P.green)});small('8 SYMBOLS / PAGE '+(stockPage+1)+'/3',17,136);right('NEXT >',620,136,1,P.hot)}rect(320,149,304,13,P.bg);right(stale?'! STALE 18 MIN':'FRESH 12 SEC',623,151,1,stale?P.hot:P.green)}
+// Original indexed frames from TamaPoke / PMDCollab; prototype-only NC assets.
+const PMD=__SPRITE_DATA__;
+__PROGRESSION_CODE__
+let habitatStorage;try{habitatStorage=globalThis.localStorage}catch{}
+let habitat=Progression.load(habitatStorage),lastSave=habitat.elapsed;
+function saveHabitat(){const ok=Progression.save(habitatStorage,habitat);if(!ok)document.getElementById('message').textContent='Sample habitat · storage unavailable; progress lasts this tab only.';lastSave=habitat.elapsed}
+function progressChange(change){const before=Progression.props(habitat).length;change();if(Progression.props(habitat).length>before)notice('HABITAT GREW');saveHabitat()}
+function gainCare(changed){progressChange(()=>Progression.reward(habitat,changed))}
+function freshPet(){return {x:310,target:310,time:0,nextWander:2,action:0,frame:0,until:0,food:null,notice:'',noticeUntil:0}}
+let petState=freshPet();
+function notice(s){petState.notice=s;petState.noticeUntil=petState.time+1.8;document.getElementById('message').textContent=s+' · sample browser simulation.'}
+function tickPet(dt){
+ petState.time+=dt;
+ const count=Progression.props(habitat).length;Progression.advance(habitat,dt);
+ if(Progression.props(habitat).length>count){notice('HABITAT GREW');saveHabitat()}
+ if(habitat.elapsed-lastSave>=1)saveHabitat();
+ if(petState.time>=petState.noticeUntil)petState.notice='';
+ if(sleeping)petState.action=3;
+ else if(petState.time<petState.until){} // finish a brief pet/eat response
+ else {
+  const dx=petState.target-petState.x;
+  if(Math.abs(dx)>1){petState.action=dx<0?1:2;petState.x+=Math.sign(dx)*Math.min(Math.abs(dx),dt*32)}
+  else if(petState.food!==null&&Math.abs(petState.food-petState.x)<=1){petState.food=null;gainCare(care.food<100);care.food=Math.min(100,care.food+20);petState.action=4;petState.until=petState.time+2;notice('YUM')}
+  else {petState.action=0;if(petState.time>=petState.nextWander){petState.target=100+((Math.floor(petState.time)*83)%420);petState.nextWander=petState.time+6}}
+ }
+ const a=PMD.actions[petState.action];let ms=(petState.time*1000)%a.ms.reduce((s,v)=>s+v,0),i=0;
+ while(ms>=a.ms[i]&&i<a.ms.length-1){ms-=a.ms[i];i++}petState.frame=i;
+}
+function touchPet(x,y){
+ if(x>=596&&y>=55&&y<=117){petView=petView==='habitat'?'stats':'habitat';return}
+ if(petView==='stats'){if(y>=116&&y<=160&&x>=224&&x<592){const i=Math.floor((x-224)/92);if((x-224)%92<84)careAction(['feed','play','sleep','clean'][i])}return}
+ if(sleeping){notice('RESTING');return}
+ if(Math.abs(x-petState.x)<40&&y>=65&&y<=148){gainCare(care.joy<100);care.joy=Math.min(100,care.joy+8);petState.target=petState.x;petState.action=9;petState.until=petState.time+1.2;notice('HAPPY');return}
+ if(y>=112){petState.target=Math.max(96,Math.min(568,x));petState.until=0;petState.nextWander=petState.time+8;if(y>=142){petState.food=petState.target;notice('SNACK')}else notice('ON MY WAY')}
+}
+let lastPetTime;
+function animatePet(now){if(lastPetTime!==undefined&&!document.hidden)tickPet(Math.min((now-lastPetTime)/1000,0.1));lastPetTime=now;pet();requestAnimationFrame(animatePet)}
+if(typeof requestAnimationFrame==='function')requestAnimationFrame(animatePet);
+function drawCreature(x,ground,action=0,frameIndex=0){
+ const a=PMD.actions[action]||PMD.actions[0],pixels=a.frames[frameIndex%a.frames.length],scale=3;
+ pixels.forEach((v,i)=>{if(v!==255)rect(Math.round(x-a.w*scale/2)+(i%a.w)*scale,ground-a.baseline*scale+Math.floor(i/a.w)*scale,scale,scale,PMD.palette[v])});
+}
+function edge(){rect(628,75,2,22,P.dim);rect(625,82,2,8,P.dim)}
+function petStats(){
+ g=document.getElementById('pet').getContext('2d');P=palettes[theme];rect(0,0,640,172,P.bg);
+ text('CHARMANDER',22,17,2);small(sleeping?'RESTING':'CURIOUS',24,45,P.hot);small('LV '+Progression.level(habitat)+' / XP '+habitat.xp+'/90',24,61,P.lit);drawCreature(115,154,petState.action,petState.frame);
+ Object.entries(care).forEach(([k,v],i)=>{let y=20+i*22;text(k.toUpperCase(),232,y,1,theme==='amiga'?P.lit:P.dim);rect(330,y,214,8,P.ghost);rect(330,y,Math.round(v*2.14),8,v<50?P.hot:P.lit);right(String(v),575,y,1,P.lit)});
+ const nextTime=Progression.list.find(o=>o.seconds>habitat.elapsed),nextLevel=Progression.list.find(o=>o.level>Progression.level(habitat));
+ small(nextTime?nextTime.id+' IN '+Math.ceil(nextTime.seconds-habitat.elapsed)+'S':'TIME GARDEN COMPLETE',232,98,P.lit);
+ small(nextLevel?nextLevel.id+' AT LV '+nextLevel.level:'LEVEL GARDEN COMPLETE',232,108,P.hot);
+ ['FEED','PLAY','SLEEP','CLEAN'].forEach((s,i)=>{let x=224+i*92;frame(x,116,84,44,P.dim);text(s,x+10,138,1,P.lit)});edge();
+}
+function landscape(){
+ const env={vfd:['#000b0e','#08262a','#103b3c','#185050','#082d2c','#0c3a35','#267868','#42958c'],c64:['#352879','#483d8b','#6c5eb5','#76709e','#344e36','#405d39','#588d43','#b8c76f'],amiga:['#183a66','#355b87','#567e97','#86a6ad','#244f41','#396448','#729753','#d7bd77'],atari:['#181a50','#383878','#7060a0','#b090b0','#283c20','#405c28','#5c8030','#b8b060']}[theme];
+ rect(0,0,640,172,env[0]);
+ // Discrete stepped silhouettes: no antialiasing, no display chrome.
+ for(let x=0;x<640;x+=4){let h=Math.round(60+22*Math.sin(x/78)+12*Math.sin(x/31));rect(x,h,4,132-h,env[1]);let near=Math.round(93+14*Math.sin(x/92+1)+7*Math.sin(x/27));rect(x,near,4,132-near,env[2])}
+ rect(475,23,22,18,env[3]);rect(470,28,32,9,env[3]);rect(480,19,12,26,env[3]);
+ // A few still clouds and distant reeds leave the creature as the focus.
+ [[62,28,52],[220,45,36],[548,58,40]].forEach(([x,y,w])=>{rect(x,y,w,3,env[1]);rect(x+8,y-4,w-19,4,env[1])});
+ [[35,92],[565,98],[590,106]].forEach(([x,y])=>{rect(x+9,y,4,42,env[1]);rect(x,y+10,23,6,env[1]);rect(x+4,y,15,26,env[1])});
+ rect(0,126,640,46,env[4]);rect(0,137,640,35,env[5]);
+ if(theme==='atari'){rect(0,126,640,7,'#5c8030');rect(0,157,640,15,'#643818')}
+ // A shallow stream on the far left and an open walking shelf.
+ for(let y=143;y<172;y+=3){let w=76+Math.round((y-143)*1.7);rect(0,y,w,3,env[2]);rect(8+(y%13)*3,y,w/2,1,env[3])}
+ for(let i=0;i<51;i++){let x=(i*97+19)%640,y=128+(i*17)%42;if(x<130&&y>142)continue;rect(x,y,3,1,env[6]);if(i%3===0)rect(x+1,y-3,1,4,env[6]);if(i%11===0){rect(x,y-3,2,2,env[7])}}
+ rect(548,133,21,7,env[1]);rect(552,129,12,7,env[2]);
+ drawProps(env);
+}
+function drawProps(e){
+ for(const o of Progression.props(habitat)){
+  const {x,y,w,h,id}=o,leaf=e[6],light=e[7],dark=e[1],wood=e[3];
+  if(id==='grass'){for(let i=0;i<5;i++){rect(x+i*5,y+7-i%2*4,2,9+i%2*4,leaf);rect(x+i*5+2,y+4,2,5,light)}}
+  if(id==='flowers'){for(let i=0;i<3;i++){rect(x+3+i*7,y+5,2,10,leaf);rect(x+i*7,y+2,7,3,light);rect(x+2+i*7,y,3,7,light);rect(x+3+i*7,y+2,2,2,dark)}}
+  if(id==='mushrooms'){for(let i=0;i<2;i++){rect(x+3+i*12,y+6+i*2,3,8-i*2,wood);rect(x+i*12,y+3+i*2,10,4,light);rect(x+2+i*12,y+i*2,6,3,light);rect(x+2+i*12,y+3+i*2,2,2,dark)}}
+  if(id==='stump'){rect(x+3,y+5,22,15,dark);rect(x,y+2,28,6,wood);rect(x+4,y,20,3,light);rect(x+7,y+3,14,2,dark);rect(x+7,y+10,2,8,wood);rect(x+20,y+8,2,11,wood)}
+  if(id==='pond'){rect(x+6,y,w-12,h,e[2]);rect(x,y+4,w,h-8,e[2]);rect(x+9,y+4,25,2,wood);rect(x+19,y+10,20,2,wood);rect(x+3,y+12,6,3,leaf)}
+  if(id==='shelter'){rect(x+5,y+19,32,29,wood);for(let i=0;i<6;i++)rect(x+3+i*3,y+16-i*3,36-i*6,4,dark);rect(x+14,y+29,14,19,dark);rect(x+4,y+44,34,4,leaf);rect(x+7,y+22,28,2,light)}
+ }
+}
+function pet(){
+ if(petView==='stats'){petStats();return}
+ g=document.getElementById('pet').getContext('2d');g.imageSmoothingEnabled=false;P=palettes[theme];landscape();
+ rect(Math.round(petState.x)-21,148,42,3,P.bg);
+ if(petState.food!==null){let x=Math.round(petState.food);rect(x-5,144,10,8,P.hot);rect(x-3,142,6,2,P.hot);rect(x,139,2,4,P.green)}
+ drawCreature(petState.x,148,petState.action,petState.frame);
+ if(petState.notice){let x=Math.max(10,Math.min(500,petState.x-24));rect(x-5,48,width(petState.notice)+10,18,P.bg);text(petState.notice,x,53,1,P.lit)}edge();
+}
+function render(){music();stocks();pet();document.querySelectorAll('[data-theme]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.theme===theme));document.getElementById('musicView').textContent=musicView?'Show now playing':'Show playlists';document.getElementById('play').textContent=playing?'Pause sample':'Play sample';document.getElementById('stockView').textContent=detail?'Show watchlist':'Inspect '+quotes[selectedQuote][0];document.getElementById('stockPage').textContent='Next watchlist page ('+(stockPage+1)+'/3)';document.getElementById('fresh').textContent=stale?'Simulate fresh quote':'Simulate stale quote'}
+function setTheme(t){theme=t;render()}
+document.querySelectorAll('[data-theme]').forEach(b=>b.onclick=()=>setTheme(b.dataset.theme));document.getElementById('musicView').onclick=()=>{musicView=!musicView;render()};document.getElementById('play').onclick=()=>{playing=!playing;render()};document.getElementById('next').onclick=()=>{track=(track+1)%3;render()};document.getElementById('stockView').onclick=()=>{detail=!detail;render()};document.getElementById('stockPage').onclick=()=>{stockPage=(stockPage+1)%3;detail=false;render()};document.getElementById('fresh').onclick=()=>{stale=!stale;render()};
+function careAction(a){
+ const meaningful=!sleeping&&({feed:care.food<100,play:care.joy<100,clean:care.hygiene<100,sleep:care.energy<100}[a]===true);gainCare(meaningful);
+ if(a==='sleep'){sleeping=!sleeping;if(sleeping)care.energy=Math.min(100,care.energy+25);petState.action=sleeping?3:0;petState.target=petState.x;petState.food=null;petState.until=0;feedback=sleeping?'RESTING':'AWAKE'}
+ else if(sleeping){feedback='WAKE FIRST'}
+ else {petState.target=petState.x;petState.until=petState.time+2;
+  if(a==='feed'){care.food=Math.min(100,care.food+20);petState.action=4}
+  if(a==='play'){care.joy=Math.min(100,care.joy+15);care.energy=Math.max(0,care.energy-10);petState.action=7}
+  if(a==='clean'){care.hygiene=Math.min(100,care.hygiene+25);petState.action=9}
+  feedback={feed:'YUM',play:'HAPPY',clean:'SPARKLING'}[a];
+ }notice(feedback);render();
+}
+document.getElementById('reset').onclick=()=>{const cleared=Progression.clear(habitatStorage);habitat=Progression.fresh();lastSave=0;care={food:64,joy:82,energy:46,hygiene:72};sleeping=false;feedback='A LITTLE HUNGRY';petView='habitat';petState=freshPet();render();document.getElementById('message').textContent=cleared?'Sample reset · saved progression and props cleared.':'Sample reset in this tab · could not clear browser storage.'};
+document.getElementById('demoTime').onclick=()=>{progressChange(()=>Progression.advance(habitat,120));render()};
+document.getElementById('demoLevel').onclick=()=>{progressChange(()=>{habitat.xp=Math.min(90,(Math.floor(habitat.xp/30)+1)*30)});render()};
+if(typeof addEventListener==='function'){addEventListener('pagehide',saveHabitat);document.addEventListener('visibilitychange',()=>{lastPetTime=undefined;if(document.hidden)saveHabitat()})}
+document.querySelectorAll('canvas').forEach(c=>{c.style.cursor='pointer';c.onclick=e=>{const b=c.getBoundingClientRect(),x=(e.clientX-b.left)*640/b.width,y=(e.clientY-b.top)*172/b.height;if(c.id==='spotify'){if(musicView&&x<420&&y>=36&&y<126){track=Math.min(2,Math.floor((y-36)/30));musicView=false}else if(y>=119&&y<=142){if(x>=343)musicView=true;else if(x>=184&&x<241)playing=!playing;else if(x>=119&&x<306)track=(track+(x<184?2:1))%3}}if(c.id==='stocks'){if(!detail&&y>=129&&y<146&&x>440){stockPage=(stockPage+1)%3}else if(!detail&&y>=53&&y<137){const row=Math.floor((y-53)/28),idx=stockPage*3+row;if(idx<quotes.length){selectedQuote=idx;detail=true}}else if(detail)detail=false;}if(c.id==='pet')touchPet(x,y);render()}});
+document.getElementById('pet').onkeydown=e=>{const k=e.key.toLowerCase();if(!['c','escape','arrowleft','arrowright','p','f'].includes(k))return;e.preventDefault();if(k==='c'||k==='escape')touchPet(620,86);else if(petView==='habitat'){if(k==='p')touchPet(petState.x,100);if(k==='f')touchPet(Math.min(568,petState.x+65),155);if(k==='arrowleft'||k==='arrowright')touchPet(petState.x+(k==='arrowleft'?-65:65),124)}render()};
+if(new URLSearchParams(location.search).has('sheet'))document.body.classList.add('sheet');render();
+</script></html>

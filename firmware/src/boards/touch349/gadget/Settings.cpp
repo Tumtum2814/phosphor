@@ -1,6 +1,8 @@
 #ifdef BOARD_TOUCH349
 
 #include "Settings.h"
+#include "Apps.h"
+#include "PluginRegistry.h"
 #include <LittleFS.h>
 #include <Preferences.h>
 #include <esp_littlefs.h>
@@ -13,6 +15,9 @@ namespace settings {
 static const char *PATH = "/settings.txt";
 
 struct Values {
+  struct PluginPreference { String key; bool enabled = false; };
+  PluginPreference plugins[MAX_PLUGIN_PREFERENCES];
+  int n_plugins = 0;
   String city = "Istanbul";
   float lat = 41.01f, lon = 28.98f;
   bool tr = false;
@@ -65,6 +70,8 @@ static String serialize(const Values &v)
   out += String("unit=") + (v.fahr ? "f" : "c") + "\n";
   out += "night=" + String(v.night) + "\n";
   out += "hide=" + v.hide + "\n";
+  for (int i = 0; i < v.n_plugins; ++i)
+    out += "plugin=" + v.plugins[i].key + "|" + (v.plugins[i].enabled ? "1" : "0") + "\n";
   out += "focus=" + String(v.focus) + "\n";
   out += "short=" + String(v.short_b) + "\n";
   out += "long=" + String(v.long_b) + "\n";
@@ -100,6 +107,21 @@ static bool parse(const String &body, Values &v, String &err)
       val.trim();
       val.toLowerCase();
       v.hide = clean(val, 120);
+    }
+    else if (k == "plugin") {
+      int bar = val.indexOf('|');
+      String key = val.substring(0, bar), flag = bar < 0 ? String() : val.substring(bar + 1);
+      if (bar < 1 || !phosphor::validPluginId(key.c_str()) || (flag != "0" && flag != "1")) {
+        err = "plugin line needs a valid id|0 or id|1"; return false;
+      }
+      int i = 0;
+      while (i < v.n_plugins && v.plugins[i].key != key) ++i;
+      if (i == v.n_plugins) {
+        if (v.n_plugins >= MAX_PLUGIN_PREFERENCES) { err = "at most 32 plugin preferences"; return false; }
+        ++v.n_plugins;
+      }
+      v.plugins[i].key = key;
+      v.plugins[i].enabled = flag == "1";
     }
     else if (k == "focus") v.focus = val.toInt();
     else if (k == "short") v.short_b = val.toInt();
@@ -142,7 +164,7 @@ static bool save(const Values &v)
   bool ok = f.print(s) == s.length();
   f.close();
   if (!ok) return false;
-  LittleFS.remove(PATH);
+  // LittleFS rename replaces an existing file atomically; never delete the last good settings first.
   return LittleFS.rename("/settings.tmp", PATH);
 }
 
@@ -205,10 +227,11 @@ void begin()
   }
   if (!fs_ok) {
     Serial.println("settings: no file system, using defaults");
+    Apps_ApplyPluginPreferences();
     return;
   }
   File f = LittleFS.open(PATH, "r");
-  if (!f) return;
+  if (!f) { Apps_ApplyPluginPreferences(); return; }
   String body = f.readString();
   f.close();
   Values v;
@@ -216,20 +239,22 @@ void begin()
   String err;
   if (parse(body, v, err)) cur = v;
   else Serial.printf("settings: bad file (%s), using defaults\n", err.c_str());
+  Apps_ApplyPluginPreferences();
 }
 
-String text() { return serialize(cur); }
+String text() { return serialize(cur) + Apps_PluginSettings(); }
 
 bool apply(const String &body, String &err)
 {
   Values v = cur;
   if (!parse(body, v, err)) return false;
   bool moved = fabsf(v.lat - cur.lat) > 0.0001f || fabsf(v.lon - cur.lon) > 0.0001f;
-  cur = v;
-  if (!save(cur)) {
+  if (!save(v)) {
     err = "could not write the settings file";
     return false;
   }
+  cur = v;
+  Apps_ApplyPluginPreferences();
   if (moved) applied_off = 0x7fffffff;  // new city: take the next offset the weather reports
   ver++;
   return true;
@@ -251,6 +276,13 @@ bool nightWindow(int mode, int &start_min, int &end_min)
 }
 String city() { return cur.city; }
 String hiddenPages() { return cur.hide; }
+bool pluginEnabled(const char *key, bool fallback)
+{
+  if (key)
+    for (int i = 0; i < cur.n_plugins; ++i)
+      if (cur.plugins[i].key == key) return cur.plugins[i].enabled;
+  return fallback;
+}
 bool pageHidden(const char *key)
 {
   int n = strlen(key), i = 0;

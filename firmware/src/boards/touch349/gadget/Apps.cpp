@@ -1,6 +1,7 @@
 #ifdef BOARD_TOUCH349
 
 #include "Apps.h"
+#include "PluginRegistry.h"
 #include "../../../core/state.h"
 #include "Radio.h"
 #include "GameBlackjack.h"
@@ -24,21 +25,38 @@ static constexpr int TOOLS_COUNT = sizeof(TOOLS) / sizeof(TOOLS[0]);
 static constexpr int PLAY_COUNT = sizeof(PLAY) / sizeof(PLAY[0]);
 static constexpr int MAX_TILES = 6;
 
-static const App *const *menuList(Mode m, int &n)
+static_assert(TOOLS_COUNT <= MAX_TILES && PLAY_COUNT <= MAX_TILES, "Built-in menus must fit");
+using Registry = phosphor::PluginRegistry<App, 2 * MAX_TILES - TOOLS_COUNT - PLAY_COUNT, MAX_TILES>;
+static Registry &plugins()
 {
-  if (m == Mode::Play) {
-    n = PLAY_COUNT;
-    return PLAY;
-  }
-  n = TOOLS_COUNT;
-  return TOOLS;
+  // Function-local construction also permits registration from compiled-in initializers.
+  static Registry registry(TOOLS, TOOLS_COUNT, PLAY, PLAY_COUNT);
+  return registry;
+}
+
+static phosphor::PluginMenu pluginMenu(Mode m)
+{
+  return m == Mode::Play ? phosphor::PluginMenu::Play : phosphor::PluginMenu::Tools;
+}
+
+bool Apps_RegisterPlugin(const App *app, Mode menu, uint16_t api_version, bool enabled)
+{
+  if ((menu != Mode::Tools && menu != Mode::Play) || !app || !app->icon || !app->draw || !app->en || !app->tr)
+    return false;
+  if (!plugins().add(app, pluginMenu(menu), api_version, settings::pluginEnabled(app->key, enabled))) return false;
+  state.dirty = true;
+  return true;
+}
+
+static const App *menuAt(Mode menu, int index)
+{
+  return plugins().at(pluginMenu(menu), index);
 }
 
 int Apps_Count(Mode menu)
 {
-  int n;
-  menuList(menu, n);
-  return n;
+  if (menu != Mode::Tools && menu != Mode::Play) return 0;
+  return plugins().count(pluginMenu(menu));
 }
 
 // ---------------------------------------------------------------------------------------------------------------------
@@ -63,14 +81,12 @@ void Apps_Disc(int cx, int cy, int r, uint16_t color)
 
 void Apps_DrawMenu(Mode menu)
 {
-  int n;
-  const App *const *list = menuList(menu, n);
-  n = min(n, MAX_TILES);
+  int n = Apps_Count(menu);
   clear();
   bool c64 = theme::current() == theme::C64;
   uint16_t fill = c64 ? HALO : GHOST;
   for (int i = 0; i < n; i++) {
-    const App &a = *list[i];
+    const App &a = *menuAt(menu, i);
     int x, w;
     tileSpan(i, n, x, w);
     rect(x, TILE_Y, w, TILE_H, fill);
@@ -92,15 +108,13 @@ void Apps_DrawMenu(Mode menu)
 
 void Apps_TapMenu(Mode menu, int x, int y)
 {
-  int n;
-  const App *const *list = menuList(menu, n);
-  n = min(n, MAX_TILES);
+  int n = Apps_Count(menu);
   if (n <= 0) return;
   int x0, w;
   tileSpan(0, n, x0, w);
   int i = constrain((x - x0 + TILE_GAP / 2) / (w + TILE_GAP), 0, n - 1);
   if (x < x0 - EDGE) return;
-  Apps_Open(list[i]->key);
+  Apps_Open(menuAt(menu, i)->key);
 }
 
 // ---------------------------------------------------------------------------------------------------------------------
@@ -117,29 +131,29 @@ const char *Apps_Key() { return cur ? cur->key : ""; }
 
 static const App *find(const char *key, Mode &menu)
 {
+  if (!key) return nullptr;
   for (int m = 0; m < 2; m++) {
     Mode mm = m ? Mode::Play : Mode::Tools;
-    int n;
-    const App *const *list = menuList(mm, n);
+    int n = Apps_Count(mm);
     for (int i = 0; i < n; i++) {
-      if (!strcmp(list[i]->key, key)) {
+      const App *app = menuAt(mm, i);
+      if (!strcmp(app->key, key)) {
         menu = mm;
-        return list[i];
+        return app;
       }
     }
   }
   return nullptr;
 }
 
+static void finish();
+
 bool Apps_Open(const char *key)
 {
   Mode menu;
   const App *a = find(key, menu);
   if (!a) return false;
-  if (cur) {  // another one is open (a /cmd): close it quietly first
-    if (cur->exit) cur->exit();
-    cur = nullptr;
-  }
+  if (cur) finish();  // /cmd switches apps: preserve exit and paused-radio cleanup
   from_menu = menu;
   cur = a;
   radio_paused = false;
@@ -171,6 +185,40 @@ void Apps_Close()
   finish();
   if (state.mode == Mode::App) state.mode = from_menu;
   state.dirty = true;
+}
+
+bool Apps_SetPluginEnabled(const char *key, bool enabled)
+{
+  if (!plugins().setEnabled(key, enabled)) return false;
+  if (!enabled && cur && !strcmp(cur->key, key)) Apps_Close();
+  state.dirty = true;
+  return true;
+}
+
+void Apps_ApplyPluginPreferences()
+{
+  for (size_t i = 0; i < plugins().registeredCount(); ++i) {
+    const App *app = plugins().registeredAt(i);
+    Apps_SetPluginEnabled(app->key, settings::pluginEnabled(app->key, plugins().find(app->key) != nullptr));
+  }
+}
+
+static String pluginLabel(const char *label)
+{
+  String s(label);
+  s.replace("|", " "); s.replace("\r", " "); s.replace("\n", " ");
+  return s;
+}
+
+String Apps_PluginSettings()
+{
+  String out;
+  for (size_t i = 0; i < plugins().registeredCount(); ++i) {
+    const App *app = plugins().registeredAt(i);
+    out += "plugin_available=" + String(app->key) + "|" + pluginLabel(app->en) + "|" + pluginLabel(app->tr) +
+           "|" + (plugins().find(app->key) ? "1" : "0") + "\n";
+  }
+  return out;
 }
 
 void Apps_Draw(const DateTime &now)

@@ -104,6 +104,12 @@ button.warn:hover { border-color: var(--hot); color: var(--hot); }
   </section>
 
   <section>
+    <h2 id="t-plugins">Compiled-in plugins</h2>
+    <p class="hint" id="t-plugins-hint" style="margin:0 0 12px">Only plugins included in this firmware are listed. Save to keep enabled choices after restart.</p>
+    <div class="pages" id="plugins"></div>
+  </section>
+
+  <section>
     <h2 id="t-pomo">Focus timer (minutes)</h2>
     <div class="grid3">
       <div><label id="t-focus">Focus</label><input id="focus" type="number" min="1" max="180"></div>
@@ -149,9 +155,10 @@ button.warn:hover { border-color: var(--hot); color: var(--hot); }
 
 <script>
 const $ = s => document.querySelector(s);
-let S = { city: '', lat: 0, lon: 0, lang: 'en', h24: '1', unit: 'c', night: '0', hide: '', focus: 25, short: 5, long: 15, groups: [], stations: [] };
+let S = { city: '', lat: 0, lon: 0, lang: 'en', h24: '1', unit: 'c', night: '0', hide: '', focus: 25, short: 5, long: 15, groups: [], stations: [], plugins: {}, availablePlugins: [] };
 
 const TR = {
+  't-plugins': 'Yerleşik eklentiler', 't-plugins-hint': 'Yalnızca bu yazılıma eklenmiş eklentiler listelenir. Seçimlerin yeniden başlatmada korunması için Kaydet’e basın.',
   't-title': 'Ayarlar', 't-sub': 'Kaydet’e basınca cihazda hemen geçerli olur.', 't-loc': 'Konum', 't-now': 'Hava ve saat:',
   't-disp': 'Ekran', 't-lang': 'Dil', 't-clock': 'Saat', 't-unit': 'Sıcaklık', 't-night': 'Gece kısma (ekran %15)', 't-pages': 'Sayfalar', 't-pages-hint': 'Cihazda kaydırarak gezdiğin sayfalar. İstemediklerinin işaretini kaldır; saat ve bu ayar sayfası hep kalır.', 't-pomo': 'Odak sayacı (dakika)', 't-focus': 'Odak',
   't-short': 'Kısa mola', 't-long': 'Uzun mola', 't-radio': 'Radyo',
@@ -171,12 +178,17 @@ const W = {
 const w = k => W[S.lang][k];
 
 function parse(text) {
-  const s = { groups: [], stations: [] };
+  const s = { groups: [], stations: [], plugins: {}, availablePlugins: [] };
   for (const line of text.split('\n')) {
     const i = line.indexOf('='); if (i < 1) continue;
     const k = line.slice(0, i), v = line.slice(i + 1);
     if (k === 'group') { const [key, name] = v.split('|'); s.groups.push({ key, name: name || key }); }
     else if (k === 'station') { const p = v.split('|'); s.stations.push({ g: +p[0], name: p[1], url: p.slice(2).join('|') }); }
+    else if (k === 'plugin') { const [key, enabled] = v.split('|'); s.plugins[key] = enabled === '1'; }
+    else if (k === 'plugin_available') {
+      const [key, en, tr, enabled] = v.split('|');
+      s.availablePlugins.push({ key, en, tr, enabled: enabled === '1' });
+    }
     else s[k] = v;
   }
   return s;
@@ -185,6 +197,7 @@ function serialize() {
   let t = `city=${S.city}\nlat=${S.lat}\nlon=${S.lon}\nlang=${S.lang}\nh24=${S.h24}\nunit=${S.unit}\nnight=${S.night || 0}\nhide=${S.hide || ''}\nfocus=${$('#focus').value}\nshort=${$('#short').value}\nlong=${$('#long').value}\n`;
   S.groups.forEach(g => t += `group=${g.key}|${g.name}\n`);
   S.stations.forEach(s => t += `station=${s.g}|${s.name}|${s.url}\n`);
+  Object.entries(S.plugins).forEach(([key, enabled]) => t += `plugin=${key}|${enabled ? '1' : '0'}\n`);
   return t;
 }
 function status(msg, cls) { const e = $('#status'); e.textContent = msg; e.className = cls || ''; }
@@ -214,6 +227,7 @@ function render() {
   seg('unit', S.unit || 'c', v => { S.unit = v; render(); dirty(); });
   seg('night', String(S.night || '0'), v => { S.night = v; render(); dirty(); });
   renderPages();
+  renderPlugins();
   texts();
   const box = $('#groups'); box.innerHTML = '';
   S.groups.forEach((g, gi) => {
@@ -263,6 +277,27 @@ function renderPages() {
     box.appendChild(l);
   });
 }
+function renderPlugins() {
+  const box = $('#plugins'); box.innerHTML = '';
+  if (!S.availablePlugins.length) {
+    const note = document.createElement('p'); note.className = 'empty';
+    note.textContent = S.lang === 'tr' ? 'Bu yazılımda eklenti yok.' : 'No plugins compiled into this firmware.';
+    box.appendChild(note);
+  }
+  S.availablePlugins.forEach(({key, en, tr, enabled}) => {
+    const label = document.createElement('label'), checkbox = document.createElement('input');
+    checkbox.type = 'checkbox';
+    checkbox.checked = Object.prototype.hasOwnProperty.call(S.plugins, key) ? S.plugins[key] : enabled;
+    label.className = checkbox.checked ? '' : 'off';
+    checkbox.onchange = () => {
+      S.plugins[key] = checkbox.checked;
+      label.className = checkbox.checked ? '' : 'off'; dirty();
+    };
+    label.append(checkbox, S.lang === 'tr' ? tr : en);
+    box.appendChild(label);
+  });
+}
+
 function fillGroupSelect() {
   const sel = $('#st-group'), keep = sel.value;
   sel.innerHTML = S.groups.map((g, i) => `<option value="${i}">${esc(g.key)} · ${esc(g.name)}</option>`).join('');
