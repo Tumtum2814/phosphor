@@ -1,0 +1,15 @@
+{
+  "version": "plugin-dev-5f7675f",
+  "source_commit": "5f7675f7682806a8fd218373e52ecadcb8778e2e",
+  "source_url": "https://github.com/Tumtum2814/phosphor/tree/5f7675f7682806a8fd218373e52ecadcb8778e2e",
+  "build_origin": "Local macOS Arduino CLI 1.6.0; ESP32 Arduino core 3.3.12. Not a GitHub Actions build; no provenance attestation.",
+  "validation": "Host sanitizer tests and firmware compile passed. Not flashed or hardware-tested.",
+  "scope": "Compiled plugin infrastructure and saved settings. No registered firmware plugins. Pokemon, Spotify and stocks remain browser prototypes.",
+  "sha256": {
+    "bootloader.bin": "84bb365666003b051f564d04380d0cf5d9d85c420ddafe9fc863071b49e49bfc",
+    "partitions.bin": "e061a8d623fa6d94c12b72bebe90a81c7d7469a8c2c10bb1f480c96531d5dbdb",
+    "boot_app0.bin": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0",
+    "phosphor.bin": "dea79894c19d2e0d77d119ec85ddd0f80f7b692e17a6aaf1a277ea6a4d99379e",
+    "assets.bin": "2a8fcc41a4b1e3f223e44ac64f5f6795765ec57852db4d4adfa28c9689a84957"
+  }
+}

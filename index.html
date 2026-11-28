@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
   <title>Phosphor — Tumtum2814 experimental fork</title>
-  <meta name="description" content="Tumtum2814 experimental fork of Phosphor. Compiled-plugin infrastructure in development; Spotify, stocks and Pokémon are browser prototypes only. No approved firmware release.">
+  <meta name="description" content="Tumtum2814 experimental fork of Phosphor. Compiled-plugin infrastructure in development; Spotify, stocks and Pokémon are browser prototypes only. Experimental framework firmware available for testing.">
   <meta property="og:title" content="Phosphor — Tumtum2814 experimental fork">
-  <meta property="og:description" content="Experimental plugin work, not an approved firmware release. Explore the source and browser prototypes; installation is unavailable.">
+  <meta property="og:description" content="Experimental plugin-framework firmware for testing. Pokemon, stocks and Spotify screens are not included.">
   <style>
     :root {
       --bg: #10191b; --surface: #182326; --line: #35494c;
@@ -63,6 +63,7 @@
       .masthead { flex-wrap: wrap; padding-block: 16px; }
     }
   </style>
+  <script type="module" src="https://unpkg.com/esp-web-tools@10.1.0/dist/web/install-button.js?module"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -75,7 +76,7 @@
       <div>
         <p class="eyebrow">Tumtum2814 experimental fork</p>
         <h1 id="intro">Retro display.<br><span>New experiments.</span></h1>
-        <p class="lede">Exploring a plugin system for Phosphor on the Waveshare ESP32-S3-Touch-LCD-3.49. Development source, not a ready-to-install release.</p>
+        <p class="lede">Exploring a plugin system for Phosphor on the Waveshare ESP32-S3-Touch-LCD-3.49. Experimental framework build available for testing; new plugin screens are not included.</p>
         <a class="source" href="https://github.com/Tumtum2814/phosphor/tree/feat/plugin-system">Explore feat/plugin-system <span aria-hidden="true">&nbsp;↗</span></a>
       </div>
       <figure>
@@ -85,11 +86,18 @@
     </section>
 
     <section class="release" aria-labelledby="release-title">
-      <p class="eyebrow">Release status / unavailable</p>
-      <h2 id="release-title">No approved fork firmware.</h2>
-      <p>This page does not flash your device or offer a firmware download. Experimental source and browser designs are not a validated hardware release.</p>
-      <button type="button" disabled aria-disabled="true" aria-describedby="release-note">Installation unavailable — no approved firmware release</button>
-      <p id="release-note" class="note">Installation stays unavailable until a fork firmware release is explicitly approved. There is nothing to connect or install here.</p>
+      <p class="eyebrow">Experimental test build / plugin-dev-5f7675f</p>
+      <h2 id="release-title">Test the plugin framework.</h2>
+      <p><strong>This build does NOT include the Pokémon habitat, Spotify, or stocks screens.</strong> Those remain browser prototypes. No firmware plugins are registered, so the new settings section will have no plugin switches yet.</p>
+      <p>Contains compiled-plugin registration, lifecycle cleanup and saved settings support. Built locally from <a href="https://github.com/Tumtum2814/phosphor/commit/5f7675f7682806a8fd218373e52ecadcb8778e2e">commit 5f7675f</a>. Host tests and compilation passed; this build has not been tested on your board. It is not a GitHub Actions build and has no signed provenance attestation.</p>
+      <p><strong>Flashing replaces the firmware currently on the board. This page does not back it up.</strong> Export your radio/settings and make a flash backup if needed before proceeding. For your existing Phosphor v2 device, leave <strong>Erase device unticked</strong> to avoid intentionally clearing settings; preservation is not guaranteed. Erasing deletes saved settings. Recovery to upstream requires reinstalling from its installer below.</p>
+      <p>Use desktop Chrome or Edge, connect the Waveshare ESP32-S3-Touch-LCD-3.49 with a USB-C data cable, then choose the USB JTAG/serial port. Nothing is flashed until you complete the installer's confirmations.</p>
+      <esp-web-install-button manifest="manifest.json">
+        <button slot="activate" type="button" class="source">Install experimental framework firmware</button>
+        <span slot="unsupported">USB installation needs Chrome or Edge on a computer.</span>
+        <span slot="not-allowed">The installer requires HTTPS.</span>
+      </esp-web-install-button>
+      <p class="note"><a href="firmware/plugin-dev-5f7675f/build-info.json">Build details</a> · <a href="firmware/plugin-dev-5f7675f/SHA256SUMS.txt">SHA-256 checksums</a>. Only firmware and upstream scene assets are flashed, not the browser Pokémon sprite pack.</p>
     </section>
 
     <section class="section" aria-labelledby="development-title">
