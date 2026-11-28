@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Phosphor — Tumtum2814 experimental fork</title>
+  <meta name="description" content="Tumtum2814 experimental fork of Phosphor. Compiled-plugin infrastructure in development; Spotify, stocks and Pokémon are browser prototypes only. No approved firmware release.">
+  <meta property="og:title" content="Phosphor — Tumtum2814 experimental fork">
+  <meta property="og:description" content="Experimental plugin work, not an approved firmware release. Explore the source and browser prototypes; installation is unavailable.">
+  <style>
+    :root {
+      --bg: #10191b; --surface: #182326; --line: #35494c;
+      --text: #e5efed; --dim: #aabfbe; --lit: #79e6c8;
+      --bg: oklch(0.15 0.012 205); --surface: oklch(0.185 0.014 205);
+      --line: oklch(0.36 0.02 205); --text: oklch(0.94 0.012 195);
+      --dim: oklch(0.75 0.02 200); --lit: oklch(0.87 0.13 178);
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.65 "Archivo", "Helvetica Neue", Arial, sans-serif; }
+    .wrap { width: min(1120px, 100% - 48px); margin-inline: auto; }
+    a { color: var(--lit); text-underline-offset: .22em; overflow-wrap: anywhere; }
+    a:hover { color: var(--text); }
+    a:focus-visible { outline: 3px solid var(--lit); outline-offset: 5px; }
+    .skip { position: absolute; left: 24px; top: -100px; padding: 12px; background: var(--bg); z-index: 1; }
+    .skip:focus { top: 12px; }
+    .masthead { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 24px; border-bottom: 1px solid var(--line); }
+    .wordmark { font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+    .masthead a { display: inline-flex; align-items: center; min-height: 44px; }
+    .mono, .eyebrow, dt { font-family: "IBM Plex Mono", "SFMono-Regular", Consolas, monospace; }
+    .eyebrow { color: var(--lit); font-size: 13px; letter-spacing: .06em; }
+    .hero { display: grid; grid-template-columns: 1.15fr 1fr; gap: 56px; align-items: center; padding-block: 72px 64px; }
+    h1, h2 { margin: 0; font-weight: 800; line-height: 1.05; letter-spacing: -.035em; text-wrap: balance; }
+    h1 { font-size: clamp(48px, 6.5vw, 80px); }
+    h1 span { color: var(--lit); }
+    h2 { font-size: clamp(28px, 3.6vw, 42px); }
+    p { max-width: 66ch; }
+    .lede { font-size: 20px; color: var(--dim); margin-block: 24px; }
+    .source { display: inline-flex; align-items: center; min-height: 48px; padding: 11px 18px; border: 1px solid var(--lit); border-radius: 6px; text-decoration: none; font-weight: 700; }
+    .source:hover { background: var(--surface); }
+    figure { margin: 0; min-width: 0; }
+    .screen { border: 1px solid var(--line); background: #080d10; padding: 14px; border-radius: 10px; }
+    img { display: block; width: 100%; height: auto; image-rendering: pixelated; }
+    figcaption { margin-top: 16px; color: var(--dim); font-size: 14px; }
+    .release { background: var(--surface); border: 1px solid var(--line); padding: clamp(22px, 4vw, 40px); margin-bottom: 64px; }
+    .release .eyebrow { margin-top: 0; }
+    .release p { color: var(--dim); }
+    button:disabled { display: block; max-width: 100%; border: 1px solid var(--dim); border-radius: 6px; background: transparent; color: var(--text); opacity: 1; padding: 15px 20px; font-family: inherit; font-weight: 600; font-size: 16px; line-height: 1.5; text-align: left; cursor: not-allowed; }
+    .section { display: grid; grid-template-columns: 1fr 1.65fr; gap: 56px; padding-block: 48px; border-top: 1px solid var(--line); }
+    .section > div > p:first-child { margin-top: 0; }
+    dl { margin: 0 0 24px; }
+    dt { font-size: 14px; color: var(--lit); margin-bottom: 6px; }
+    dd { margin: 0 0 24px; color: var(--dim); }
+    .note { color: var(--dim); font-size: 15px; }
+    footer { padding-block: 32px 48px; border-top: 1px solid var(--line); color: var(--dim); font-size: 14px; }
+    footer p { max-width: 88ch; }
+    @media (max-width: 760px) {
+      .hero, .section { grid-template-columns: 1fr; gap: 28px; }
+      .hero { padding-block: 40px; }
+      .release { margin-bottom: 40px; }
+      .section { padding-block: 36px; }
+      .wrap { width: calc(100% - 36px); }
+      .masthead { flex-wrap: wrap; padding-block: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap masthead">
+    <span class="wordmark">Phosphor / fork</span>
+    <a href="https://github.com/Tumtum2814/phosphor/tree/feat/plugin-system">Source on GitHub <span aria-hidden="true">&nbsp;↗</span></a>
+  </header>
+  <main id="main" class="wrap">
+    <section class="hero" aria-labelledby="intro">
+      <div>
+        <p class="eyebrow">Tumtum2814 experimental fork</p>
+        <h1 id="intro">Retro display.<br><span>New experiments.</span></h1>
+        <p class="lede">Exploring a plugin system for Phosphor on the Waveshare ESP32-S3-Touch-LCD-3.49. Development source, not a ready-to-install release.</p>
+        <a class="source" href="https://github.com/Tumtum2814/phosphor/tree/feat/plugin-system">Explore feat/plugin-system <span aria-hidden="true">&nbsp;↗</span></a>
+      </div>
+      <figure>
+        <div class="screen"><img src="img/hero-amiga.png" width="640" height="172" alt="Phosphor's upstream Amiga-style snowy cabin scene in pixel art"></div>
+        <figcaption>From the original: upstream Phosphor’s Amiga-style scene. Existing upstream artwork, not a preview of the new plugins.</figcaption>
+      </figure>
+    </section>
+
+    <section class="release" aria-labelledby="release-title">
+      <p class="eyebrow">Release status / unavailable</p>
+      <h2 id="release-title">No approved fork firmware.</h2>
+      <p>This page does not flash your device or offer a firmware download. Experimental source and browser designs are not a validated hardware release.</p>
+      <button type="button" disabled aria-disabled="true" aria-describedby="release-note">Installation unavailable — no approved firmware release</button>
+      <p id="release-note" class="note">Installation stays unavailable until a fork firmware release is explicitly approved. There is nothing to connect or install here.</p>
+    </section>
+
+    <section class="section" aria-labelledby="development-title">
+      <h2 id="development-title">What exists today</h2>
+      <div>
+        <dl>
+          <dt>In the source</dt>
+          <dd>The fork has compiled-plugin infrastructure. That foundation is development work, not evidence that new plugin experiences are ready on the device.</dd>
+          <dt>In the browser</dt>
+          <dd>Spotify, stocks and Pokémon are browser prototypes, not firmware plugins. Their sample data and simulated interactions do not provide live playback, market data or an on-device pet.</dd>
+        </dl>
+        <a class="source" href="https://github.com/Tumtum2814/phosphor/blob/feat/plugin-system/design/plugins/prototype.html">Browse prototype source on GitHub <span aria-hidden="true">&nbsp;↗</span></a>
+        <p class="note">This opens the HTML source in the fork repository, not a hosted demo or a firmware installer.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="upstream-title">
+      <h2 id="upstream-title">Looking for the original?</h2>
+      <div>
+        <p>For stable upstream Phosphor, visit the original project’s official installer. It is maintained separately by the upstream author and is <strong>not a fork build</strong>; it does not include these experimental plugins.</p>
+        <a class="source" href="https://melihkoray.github.io/phosphor/">Official upstream installer — external <span aria-hidden="true">&nbsp;↗</span></a>
+        <p class="note">Leaving this fork’s page opens the upstream site. Review its hardware requirements, release notes and flashing warnings there.</p>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <p>Original Phosphor by <a href="https://melihkoray.com">Melih Koray</a>. <a href="https://github.com/melihkoray/phosphor">Upstream source &amp; GPL-3.0 license</a> · <a href="https://melihkoray.com/projects/phosphor">Original project page</a>.</p>
+      <p>Experimental fork by Tumtum2814. Not affiliated with Waveshare, Spotify, or the owners of Pokémon. Amiga and other product names belong to their respective owners.</p>
+    </div>
+  </footer>
+</body>
+</html>
