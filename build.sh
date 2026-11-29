@@ -34,6 +34,10 @@ VERSION="${PHOSPHOR_VERSION:-$(git describe --tags --always 2>/dev/null || echo 
 
 command -v arduino-cli >/dev/null || { echo "arduino-cli not found: https://arduino.github.io/arduino-cli/"; exit 1; }
 
+# Validate/generate the pet catalog and separate sprite resource pack inputs.
+# The generator checks the pinned source assets; artwork remains separately licensed.
+python3 tools/generate_pet_assets.py
+
 arduino-cli lib install "U8g2@${U8G2_VERSION}" "WiFiManager@${WIFIMANAGER_VERSION}" "SensorLib@${SENSORLIB_VERSION}"
 
 arduino-cli compile --fqbn "$FQBN" \

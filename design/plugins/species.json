@@ -1,0 +1,437 @@
+{
+  "1": {
+    "name": "Bulbasaur",
+    "family": 1,
+    "evolution": {
+      "to": 2,
+      "kind": "level",
+      "level": 16
+    },
+    "moves": [
+      {
+        "id": "vine-whip",
+        "name": "Vine Whip",
+        "effect": "vine"
+      },
+      {
+        "id": "razor-leaf",
+        "name": "Razor Leaf",
+        "effect": "vine"
+      }
+    ]
+  },
+  "2": {
+    "name": "Ivysaur",
+    "family": 1,
+    "evolution": {
+      "to": 3,
+      "kind": "level",
+      "level": 32
+    },
+    "moves": [
+      {
+        "id": "vine-whip",
+        "name": "Vine Whip",
+        "effect": "vine"
+      },
+      {
+        "id": "razor-leaf",
+        "name": "Razor Leaf",
+        "effect": "vine"
+      }
+    ]
+  },
+  "3": {
+    "name": "Venusaur",
+    "family": 1,
+    "evolution": null,
+    "moves": [
+      {
+        "id": "vine-whip",
+        "name": "Vine Whip",
+        "effect": "vine"
+      },
+      {
+        "id": "razor-leaf",
+        "name": "Razor Leaf",
+        "effect": "vine"
+      }
+    ]
+  },
+  "4": {
+    "name": "Charmander",
+    "family": 4,
+    "evolution": {
+      "to": 5,
+      "kind": "level",
+      "level": 16
+    },
+    "moves": [
+      {
+        "id": "ember",
+        "name": "Ember",
+        "effect": "fire"
+      },
+      {
+        "id": "flamethrower",
+        "name": "Flamethrower",
+        "effect": "fire"
+      }
+    ]
+  },
+  "5": {
+    "name": "Charmeleon",
+    "family": 4,
+    "evolution": {
+      "to": 6,
+      "kind": "level",
+      "level": 36
+    },
+    "moves": [
+      {
+        "id": "ember",
+        "name": "Ember",
+        "effect": "fire"
+      },
+      {
+        "id": "flamethrower",
+        "name": "Flamethrower",
+        "effect": "fire"
+      }
+    ]
+  },
+  "6": {
+    "name": "Charizard",
+    "family": 4,
+    "evolution": null,
+    "moves": [
+      {
+        "id": "ember",
+        "name": "Ember",
+        "effect": "fire"
+      },
+      {
+        "id": "flamethrower",
+        "name": "Flamethrower",
+        "effect": "fire"
+      }
+    ]
+  },
+  "7": {
+    "name": "Squirtle",
+    "family": 7,
+    "evolution": {
+      "to": 8,
+      "kind": "level",
+      "level": 16
+    },
+    "moves": [
+      {
+        "id": "water-gun",
+        "name": "Water Gun",
+        "effect": "water"
+      },
+      {
+        "id": "hydro-pump",
+        "name": "Hydro Pump",
+        "effect": "water"
+      }
+    ]
+  },
+  "8": {
+    "name": "Wartortle",
+    "family": 7,
+    "evolution": {
+      "to": 9,
+      "kind": "level",
+      "level": 36
+    },
+    "moves": [
+      {
+        "id": "water-gun",
+        "name": "Water Gun",
+        "effect": "water"
+      },
+      {
+        "id": "hydro-pump",
+        "name": "Hydro Pump",
+        "effect": "water"
+      }
+    ]
+  },
+  "9": {
+    "name": "Blastoise",
+    "family": 7,
+    "evolution": null,
+    "moves": [
+      {
+        "id": "water-gun",
+        "name": "Water Gun",
+        "effect": "water"
+      },
+      {
+        "id": "hydro-pump",
+        "name": "Hydro Pump",
+        "effect": "water"
+      }
+    ]
+  },
+  "10": {
+    "name": "Caterpie",
+    "family": 10,
+    "evolution": {
+      "to": 11,
+      "kind": "level",
+      "level": 7
+    },
+    "moves": [
+      {
+        "id": "string-shot",
+        "name": "String Shot",
+        "effect": "silk"
+      }
+    ]
+  },
+  "11": {
+    "name": "Metapod",
+    "family": 10,
+    "evolution": {
+      "to": 12,
+      "kind": "level",
+      "level": 10
+    },
+    "moves": [
+      {
+        "id": "harden",
+        "name": "Harden",
+        "effect": "harden"
+      }
+    ]
+  },
+  "12": {
+    "name": "Butterfree",
+    "family": 10,
+    "evolution": null,
+    "moves": [
+      {
+        "id": "gust",
+        "name": "Gust",
+        "effect": "gust"
+      },
+      {
+        "id": "string-shot",
+        "name": "String Shot",
+        "effect": "silk"
+      }
+    ]
+  },
+  "13": {
+    "name": "Weedle",
+    "family": 13,
+    "evolution": {
+      "to": 14,
+      "kind": "level",
+      "level": 7
+    },
+    "moves": [
+      {
+        "id": "poison-sting",
+        "name": "Poison Sting",
+        "effect": "poison"
+      },
+      {
+        "id": "twineedle",
+        "name": "Twineedle",
+        "effect": "poison"
+      }
+    ]
+  },
+  "14": {
+    "name": "Kakuna",
+    "family": 13,
+    "evolution": {
+      "to": 15,
+      "kind": "level",
+      "level": 10
+    },
+    "moves": [
+      {
+        "id": "harden",
+        "name": "Harden",
+        "effect": "harden"
+      }
+    ]
+  },
+  "15": {
+    "name": "Beedrill",
+    "family": 13,
+    "evolution": null,
+    "moves": [
+      {
+        "id": "poison-sting",
+        "name": "Poison Sting",
+        "effect": "poison"
+      },
+      {
+        "id": "twineedle",
+        "name": "Twineedle",
+        "effect": "poison"
+      }
+    ]
+  },
+  "16": {
+    "name": "Pidgey",
+    "family": 16,
+    "evolution": {
+      "to": 17,
+      "kind": "level",
+      "level": 18
+    },
+    "moves": [
+      {
+        "id": "gust",
+        "name": "Gust",
+        "effect": "gust"
+      },
+      {
+        "id": "wing-attack",
+        "name": "Wing Attack",
+        "effect": "gust"
+      }
+    ]
+  },
+  "17": {
+    "name": "Pidgeotto",
+    "family": 16,
+    "evolution": {
+      "to": 18,
+      "kind": "level",
+      "level": 36
+    },
+    "moves": [
+      {
+        "id": "gust",
+        "name": "Gust",
+        "effect": "gust"
+      },
+      {
+        "id": "wing-attack",
+        "name": "Wing Attack",
+        "effect": "gust"
+      }
+    ]
+  },
+  "18": {
+    "name": "Pidgeot",
+    "family": 16,
+    "evolution": null,
+    "moves": [
+      {
+        "id": "gust",
+        "name": "Gust",
+        "effect": "gust"
+      },
+      {
+        "id": "wing-attack",
+        "name": "Wing Attack",
+        "effect": "gust"
+      }
+    ]
+  },
+  "25": {
+    "name": "Pikachu",
+    "family": 25,
+    "evolution": {
+      "to": 26,
+      "kind": "item",
+      "item": "Thunder Stone"
+    },
+    "moves": [
+      {
+        "id": "thunder-shock",
+        "name": "Thunder Shock",
+        "effect": "electric"
+      },
+      {
+        "id": "thunderbolt",
+        "name": "Thunderbolt",
+        "effect": "electric"
+      }
+    ]
+  },
+  "26": {
+    "name": "Raichu",
+    "family": 25,
+    "evolution": null,
+    "moves": [
+      {
+        "id": "thunder-shock",
+        "name": "Thunder Shock",
+        "effect": "electric"
+      },
+      {
+        "id": "thunderbolt",
+        "name": "Thunderbolt",
+        "effect": "electric"
+      }
+    ]
+  },
+  "92": {
+    "name": "Gastly",
+    "family": 92,
+    "evolution": {
+      "to": 93,
+      "kind": "level",
+      "level": 25
+    },
+    "moves": [
+      {
+        "id": "lick",
+        "name": "Lick",
+        "effect": "ghost"
+      },
+      {
+        "id": "shadow-ball",
+        "name": "Shadow Ball",
+        "effect": "ghost"
+      }
+    ]
+  },
+  "93": {
+    "name": "Haunter",
+    "family": 92,
+    "evolution": {
+      "to": 94,
+      "kind": "trade"
+    },
+    "moves": [
+      {
+        "id": "lick",
+        "name": "Lick",
+        "effect": "ghost"
+      },
+      {
+        "id": "shadow-ball",
+        "name": "Shadow Ball",
+        "effect": "ghost"
+      }
+    ]
+  },
+  "94": {
+    "name": "Gengar",
+    "family": 92,
+    "evolution": null,
+    "moves": [
+      {
+        "id": "lick",
+        "name": "Lick",
+        "effect": "ghost"
+      },
+      {
+        "id": "shadow-ball",
+        "name": "Shadow Ball",
+        "effect": "ghost"
+      }
+    ]
+  }
+}

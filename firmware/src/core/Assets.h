@@ -13,6 +13,11 @@ namespace assets {
 
 bool begin();                     // maps the pack; false when there is none (old partition table, nothing written)
 bool ok();
+// Borrowed find() bytes are valid only while ok() and generation() is unchanged.
+// The generation changes BEFORE unmapping and after each new successful mapping.
+// Callers must discard cached views before accessing their bytes. These APIs and
+// consumers run on the same UI loop; this is not synchronization for other tasks.
+uint32_t generation();
 const char *version();            // the pack's version string, "" without a pack
 const uint8_t *find(const char *name, uint32_t *size = nullptr);  // nullptr when missing
 

@@ -4,6 +4,7 @@
 #include "ClockFaces.h"
 #include "TimerFaces.h"
 #include "Apps.h"
+#include "PetApp.h"
 #include "RetroScene.h"
 #include <Preferences.h>
 #include "../../../core/Assets.h"
@@ -965,6 +966,10 @@ void Gadget_Begin(uint16_t *canvas, I2cMasterBus *bus, void (*amp)(bool))
   Weather_Begin();
   UpdateCheck_Begin([]() { return Radio_On(); });  // check only; waits while the radio plays
   Motion_Begin(bus);
+  PetApp_Begin();
+  if (!Apps_RegisterPlugin(&APP_POKEMON, Mode::Play, APPS_PLUGIN_API_VERSION, true)) {
+    Serial.println("Pokemon plugin registration failed");
+  }
 }
 
 // Pages the auto page setting turns through: the ones that only show something.

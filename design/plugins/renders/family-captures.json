@@ -1,0 +1,153 @@
+{
+  "forms": [
+    {
+      "species": 1,
+      "family": 1,
+      "name": "Bulbasaur",
+      "source_frames": 64
+    },
+    {
+      "species": 2,
+      "family": 1,
+      "name": "Ivysaur",
+      "source_frames": 35
+    },
+    {
+      "species": 3,
+      "family": 1,
+      "name": "Venusaur",
+      "source_frames": 37
+    },
+    {
+      "species": 4,
+      "family": 4,
+      "name": "Charmander",
+      "source_frames": 59
+    },
+    {
+      "species": 5,
+      "family": 4,
+      "name": "Charmeleon",
+      "source_frames": 64
+    },
+    {
+      "species": 6,
+      "family": 4,
+      "name": "Charizard",
+      "source_frames": 40
+    },
+    {
+      "species": 7,
+      "family": 7,
+      "name": "Squirtle",
+      "source_frames": 62
+    },
+    {
+      "species": 8,
+      "family": 7,
+      "name": "Wartortle",
+      "source_frames": 37
+    },
+    {
+      "species": 9,
+      "family": 7,
+      "name": "Blastoise",
+      "source_frames": 43
+    },
+    {
+      "species": 10,
+      "family": 10,
+      "name": "Caterpie",
+      "source_frames": 41
+    },
+    {
+      "species": 11,
+      "family": 10,
+      "name": "Metapod",
+      "source_frames": 48
+    },
+    {
+      "species": 12,
+      "family": 10,
+      "name": "Butterfree",
+      "source_frames": 56
+    },
+    {
+      "species": 13,
+      "family": 13,
+      "name": "Weedle",
+      "source_frames": 35
+    },
+    {
+      "species": 14,
+      "family": 13,
+      "name": "Kakuna",
+      "source_frames": 44
+    },
+    {
+      "species": 15,
+      "family": 13,
+      "name": "Beedrill",
+      "source_frames": 48
+    },
+    {
+      "species": 16,
+      "family": 16,
+      "name": "Pidgey",
+      "source_frames": 65
+    },
+    {
+      "species": 17,
+      "family": 16,
+      "name": "Pidgeotto",
+      "source_frames": 40
+    },
+    {
+      "species": 18,
+      "family": 16,
+      "name": "Pidgeot",
+      "source_frames": 40
+    },
+    {
+      "species": 25,
+      "family": 25,
+      "name": "Pikachu",
+      "source_frames": 60
+    },
+    {
+      "species": 26,
+      "family": 25,
+      "name": "Raichu",
+      "source_frames": 60
+    },
+    {
+      "species": 92,
+      "family": 92,
+      "name": "Gastly",
+      "source_frames": 63
+    },
+    {
+      "species": 93,
+      "family": 92,
+      "name": "Haunter",
+      "source_frames": 54
+    },
+    {
+      "species": 94,
+      "family": 92,
+      "name": "Gengar",
+      "source_frames": 64
+    }
+  ],
+  "new_families": [
+    1,
+    7,
+    25,
+    92,
+    16,
+    10,
+    13
+  ],
+  "form_count": 23,
+  "new_family_count": 7
+}

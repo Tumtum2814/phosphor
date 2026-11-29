@@ -1,0 +1,9632 @@
+{
+  "tamaPokeRevision": "a441be28270b6d48cc922454df11618fe04d1e45",
+  "spriteCollabReferenceRevision": "72b906e7dae9a4c2f1477e7c538c8f2fd8c225a5",
+  "count": 23,
+  "families": 8,
+  "newBinaryCount": 20,
+  "actionCount": 201,
+  "frameCount": 1159,
+  "boundsConvention": "[left,top,rightExclusive,bottomExclusive] source pixels per frame; foot anchor = maximum occupied bottom across action",
+  "actionNames": {
+    "0": "Idle",
+    "1": "WalkLeft",
+    "2": "WalkRight",
+    "3": "Sleep",
+    "4": "Eat",
+    "5": "Hurt",
+    "6": "Attack",
+    "7": "Pose",
+    "8": "Hop",
+    "9": "Nod",
+    "10": "DeepBreath",
+    "11": "Sit"
+  },
+  "notices": [
+    {
+      "path": "assets/SpriteCollab-LICENSE.md",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/72b906e7dae9a4c2f1477e7c538c8f2fd8c225a5/LICENSE.md",
+      "bytes": 17607,
+      "sha256": "284233a8bc62ac54d878552845ef66ab94b25112e6fc8f902fcdfa6149748c31",
+      "verified_against_pinned_source": true
+    },
+    {
+      "path": "assets/TamaPoke-LICENSE",
+      "url": "https://raw.githubusercontent.com/socquique/TamaPoke/a441be28270b6d48cc922454df11618fe04d1e45/LICENSE",
+      "bytes": 2678,
+      "sha256": "b9242e9fcec2eed1798e5520d0626f1d6759f979c47a4235670d5f52c2d49311",
+      "verified_against_pinned_source": true
+    },
+    {
+      "path": "assets/TamaPoke-CREDITS.md",
+      "url": "https://raw.githubusercontent.com/socquique/TamaPoke/a441be28270b6d48cc922454df11618fe04d1e45/CREDITS.md",
+      "bytes": 2275,
+      "sha256": "bc22c4729eb4df38640fcf8f78f642596c7daa88283fd4b00d3aa9d344e2c4d6",
+      "verified_against_pinned_source": true
+    }
+  ],
+  "species": [
+    {
+      "dex": 1,
+      "name": "Bulbasaur",
+      "family": 1,
+      "binary": {
+        "path": "assets/p001.bin",
+        "url": "https://raw.githubusercontent.com/socquique/TamaPoke/a441be28270b6d48cc922454df11618fe04d1e45/tools/sdcard/mons/p001.bin",
+        "bytes": 124363,
+        "sha256": "45acc249ddc4ec08f42fa4e42f10f5c8c5fe627076da8ae92cb693e0807aa73e",
+        "verified_against_pinned_source": true
+      },
+      "credits": {
+        "path": "assets/Bulbasaur-credits.txt",
+        "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/72b906e7dae9a4c2f1477e7c538c8f2fd8c225a5/sprite/0001/credits.txt",
+        "bytes": 288,
+        "sha256": "2f679733e9ac56ed51dd2cb1efd9376abc3b69f1993cc1d5f1fadec402faec47",
+        "verified_against_pinned_source": true
+      },
+      "actions": {
+        "0": {
+          "name": "Idle",
+          "width": 32,
+          "height": 40,
+          "frames": 3,
+          "baseline": 27,
+          "scale": 3,
+          "bounds": [
+            [
+              7,
+              6,
+              24,
+              27
+            ],
+            [
+              6,
+              2,
+              25,
+              23
+            ],
+            [
+              7,
+              4,
+              24,
+              26
+            ]
+          ]
+        },
+        "1": {
+          "name": "WalkLeft",
+          "width": 40,
+          "height": 40,
+          "frames": 6,
+          "baseline": 27,
+          "scale": 3,
+          "bounds": [
+            [
+              8,
+              8,
+              29,
+              26
+            ],
+            [
+              8,
+              5,
+              29,
+              25
+            ],
+            [
+              7,
+              3,
+              28,
+              23
+            ],
+            [
+              5,
+              3,
+              28,
+              24
+            ],
+            [
+              4,
+              6,
+              27,
+              27
+            ],
+            [
+              4,
+              8,
+              25,
+              26
+            ]
+          ]
+        },
+        "2": {
+          "name": "WalkRight",
+          "width": 40,
+          "height": 40,
+          "frames": 6,
+          "baseline": 27,
+          "scale": 3,
+          "bounds": [
+            [
+              10,
+              8,
+              31,
+              26
+            ],
+            [
+              10,
+              5,
+              31,
+              25
+            ],
+            [
+              11,
+              3,
+              32,
+              23
+            ],
+            [
+              11,
+              3,
+              34,
+              24
+            ],
+            [
+              12,
+              6,
+              35,
+              27
+            ],
+            [
+              14,
+              8,
+              35,
+              26
+            ]
+          ]
+        },
+        "3": {
+          "name": "Sleep",
+          "width": 24,
+          "height": 24,
+          "frames": 2,
+          "baseline": 20,
+          "scale": 3,
+          "bounds": [
+            [
+              1,
+              0,
+              21,
+              20
+            ],
+            [
+              1,
+              0,
+              21,
+              20
+            ]
+          ]
+        },
+        "4": {
+          "name": "Eat",
+          "width": 24,
+          "height": 32,
+          "frames": 4,
+          "baseline": 22,
+          "scale": 3,
+          "bounds": [
+            [
+              3,
+              2,
+              20,
+              22
+            ],
+            [
+              3,
+              2,
+              20,
+              22
+            ],
+            [
+              3,
+              2,
+              20,
+              22
+            ],
+            [
+              3,
+              2,
+              20,
+              22
+            ]
+          ]
+        },
+        "5": {
+          "name": "Hurt",
+          "width": 40,
+          "height": 56,
+          "frames": 2,
+          "baseline": 33,
+          "scale": 3,
+          "bounds": [
+            [
+              10,
+              3,
+              29,
+              33
+            ],
+            [
+              10,
+              2,
+              29,
+              32
+            ]
+          ]
+        },
+        "6": {
+          "name": "Attack",
+          "width": 64,
+          "height": 72,
+          "frames": 11,
+          "baseline": 64,
+          "scale": 1,
+          "bounds": [
+            [
+              23,
+              22,
+              40,
+              43
+            ],
+            [
+              23,
+              21,
+              40,
+              42
+            ],
+            [
+              23,
+              20,
+              40,
+              41
+            ],
+            [
+              22,
+              20,
+              41,
+              41
+            ],
+            [
+              22,
+              24,
+              41,
+              45
+            ],
+            [
+              23,
+              34,
+              40,
+              56
+            ],
+            [
+              23,
+              42,
+              40,
+              64
+            ],
+            [
+              24,
+              42,
+              41,
+              64
+            ],
+            [
+              23,
+              42,
+              40,
+              64
+            ],
+            [
+              24,
+              42,
+              41,
+              64
+            ],
+            [
+              23,
+              28,
+              40,
+              49
+            ]
+          ]
+        },
+        "7": {
+          "name": "Pose",
+          "width": 24,
+          "height": 32,
+          "frames": 5,
+          "baseline": 26,
+          "scale": 3,
+          "bounds": [
+            [
+              2,
+              5,
+              21,
+              26
+            ],
+            [
+              2,
+              1,
+              21,
+              22
+            ],
+            [
+              2,
+              0,
+              21,
+              21
+            ],
+            [
+              2,
+              2,
+              21,
+              23
+            ],
+            [
+              2,
+              3,
+              21,
+              24
+            ]
+          ]
+        },
+        "8": {
+          "name": "Hop",
+          "width": 32,
+          "height": 80,
+          "frames": 10,
+          "baseline": 47,
+          "scale": 2,
+          "bounds": [
+            [
+              7,
+              26,
+              24,
+              47
+            ],
+            [
+              6,
+              14,
+              25,
+              35
+            ],
+            [
+              6,
+              8,
+              25,
+              29
+            ],
+            [
+              6,
+              4,
+              25,
+              25
+            ],
+            [
+              6,
+              3,
+              25,
+              24
+            ],
+            [
+              7,
+              5,
+              24,
+              27
+            ],
+            [
+              7,
+              6,
+              24,
+              28
+            ],
+            [
+              7,
+              10,
+              24,
+              32
+            ],
+            [
+              7,
+              16,
+              24,
+              38
+            ],
+            [
+              7,
+              26,
+              24,
+              47
+            ]
+          ]
+        },
+        "9": {
+          "name": "Nod",
+          "width": 32,
+          "height": 32,
+          "frames": 3,
+          "baseline": 26,
+          "scale": 3,
+          "bounds": [
+            [
+              7,
+              2,
+              24,
+              23
+            ],
+            [
+              7,
+              4,
+              24,
+              26
+            ],
+            [
+              7,
+              2,
+              24,
+              23
+            ]
+          ]
+        },
+        "10": {
+          "name": "DeepBreath",
+          "width": 24,
+          "height": 32,
+          "frames": 9,
+          "baseline": 26,
+          "scale": 3,
+          "bounds": [
+            [
+              3,
+              6,
+              20,
+              26
+            ],
+            [
+              3,
+              2,
+              20,
+              22
+            ],
+            [
+              2,
+              2,
+              19,
+              22
+            ],
+            [
+              3,
+              2,
+              20,
+              22
+            ],
+            [
+              2,
+              2,
+              19,
+              22
+            ],
+            [
+              3,
+              2,
+              20,
+              22
+            ],
+            [
+              2,
+              2,
+              19,
+              22
+            ],
+            [
+              3,
+              2,
+              20,
+              22
+            ],
+            [
+              3,
+              2,
+              20,
+              23
+            ]
+          ]
+        },
+        "11": {
+          "name": "Sit",
+          "width": 24,
+          "height": 32,
+          "frames": 3,
+          "baseline": 25,
+          "scale": 3,
+          "bounds": [
+            [
+              3,
+              3,
+              20,
+              23
+            ],
+            [
+              2,
+              4,
+              21,
+              24
+            ],
+            [
+              1,
+              6,
+              22,
+              25
+            ]
+          ]
+        }
+      },
+      "missing_actions": [],
+      "fallback_action": 0
+    },
+    {
+      "dex": 2,
+      "name": "Ivysaur",
+      "family": 1,
+      "binary": {
+        "path": "assets/p002.bin",
+        "url": "https://raw.githubusercontent.com/socquique/TamaPoke/a441be28270b6d48cc922454df11618fe04d1e45/tools/sdcard/mons/p002.bin",
+        "bytes": 81797,
+        "sha256": "2878b8b43d019ae660c4a3150dfa0db52b7dd4bc887e0feac02b6770db0b4a54",
+        "verified_against_pinned_source": true
+      },
+      "credits": {
+        "path": "assets/Ivysaur-credits.txt",
+        "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/72b906e7dae9a4c2f1477e7c538c8f2fd8c225a5/sprite/0002/credits.txt",
+        "bytes": 136,
+        "sha256": "e88df37b264785baaa6cb9755bb5d32bb7b2b6e8834957a9fa062f50f92ebcdd",
+        "verified_against_pinned_source": true
+      },
+      "actions": {
+        "0": {
+          "name": "Idle",
+          "width": 32,
+          "height": 32,
+          "frames": 4,
+          "baseline": 24,
+          "scale": 3,
+          "bounds": [
+            [
+              6,
+              2,
+              25,
+              24
+            ],
+            [
+              5,
+              3,
+              25,
+              24
+            ],
+            [
+              6,
+              2,
+              25,
+              24
+            ],
+            [
+              6,
+              3,
+              26,
+              24
+            ]
+          ]
+        },
+        "1": {
+          "name": "WalkLeft",
+          "width": 32,
+          "height": 32,
+          "frames": 4,
+          "baseline": 23,
+          "scale": 3,
+          "bounds": [
+            [
+              4,
+              3,
+              27,
+              23
+            ],
+            [
+              4,
+              4,
+              27,
+              23
+            ],
+            [
+              4,
+              3,
+              27,
+              23
+            ],
+            [
+              3,
+              4,
+              27,
+              23
+            ]
+          ]
+        },
+        "2": {
+          "name": "WalkRight",
+          "width": 32,
+          "height": 32,
+          "frames": 4,
+          "baseline": 23,
+          "scale": 3,
+          "bounds": [
+            [
+              4,
+              3,
+              27,
+              23
+            ],
+            [
+              4,
+              4,
+              27,
+              23
+            ],
+            [
+              4,
+              3,
+              27,
+              23
+            ],
+            [
+              4,
+              4,
+              28,
+              23
+            ]
+          ]
+        },
+        "3": {
+          "name": "Sleep",
+          "width": 24,
+          "height": 32,
+          "frames": 2,
+          "baseline": 25,
+          "scale": 3,
+          "bounds": [
+            [
+              0,
+              3,
+              22,
+              25
+            ],
+            [
+              0,
+              4,
+              22,
+              25
+            ]
+          ]
+        },
+        "5": {
+          "name": "Hurt",
+          "width": 48,
+          "height": 56,
+          "frames": 2,
+          "baseline": 33,
+          "scale": 3,
+          "bounds": [
+            [
+              15,
+              3,
+              36,
+              33
+            ],
+            [
+              15,
+              2,
+              36,
+              32
+            ]
+          ]
+        },
+        "6": {
+          "name": "Attack",
+          "width": 64,
+          "height": 64,
+          "frames": 9,
+          "baseline": 59,
+          "scale": 1,
+          "bounds": [
+            [
+              22,
+              18,
+              41,
+              40
+            ],
+            [
+              22,
+              17,
+              41,
+              39
+            ],
+            [
+              22,
+              16,
+              41,
+              38
+            ],
+            [
+              22,
+              23,
+              42,
+              45
+            ],
+            [
+              22,
+              37,
+              42,
+              59
+            ],
+            [
+              23,
+              37,
+              43,
+              59
+            ],
+            [
+              22,
+              37,
+              42,
+              59
+            ],
+            [
+              23,
+              37,
+              43,
+              59
+            ],
+            [
+              22,
+              24,
+              41,
+              46
+            ]
+          ]
+        },
+        "8": {
+          "name": "Hop",
+          "width": 32,
+          "height": 80,
+          "frames": 10,
+          "baseline": 48,
+          "scale": 2,
+          "bounds": [
+            [
+              6,
+              26,
+              25,
+              48
+            ],
+            [
+              5,
+              13,
+              26,
+              38
+            ],
+            [
+              5,
+              7,
+              26,
+              32
+            ],
+            [
+              5,
+              3,
+              26,
+              28
+            ],
+            [
+              5,
+              2,
+              26,
+              27
+            ],
+            [
+              6,
+              3,
+              25,
+              26
+            ],
+            [
+              6,
+              4,
+              25,
+              27
+            ],
+            [
+              6,
+              8,
+              25,
+              31
+            ],
+            [
+              6,
+              14,
+              25,
+              37
+            ],
+            [
+              6,
+              26,
+              25,
+              48
+            ]
+          ]
+        }
+      },
+      "missing_actions": [
+        4,
+        7,
+        9,
+        10,
+        11
+      ],
+      "fallback_action": 0
+    },
+    {
+      "dex": 3,
+      "name": "Venusaur",
+      "family": 1,
+      "binary": {
+        "path": "assets/p003.bin",
+        "url": "https://raw.githubusercontent.com/socquique/TamaPoke/a441be28270b6d48cc922454df11618fe04d1e45/tools/sdcard/mons/p003.bin",
+        "bytes": 108105,
+        "sha256": "7d8a86c63aa1f3b73c0c77b5cadf99166a27519396f2b98c38ad490ea99d777b",
+        "verified_against_pinned_source": true
+      },
+      "credits": {
+        "path": "assets/Venusaur-credits.txt",
+        "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/72b906e7dae9a4c2f1477e7c538c8f2fd8c225a5/sprite/0003/credits.txt",
+        "bytes": 136,
+        "sha256": "a0f0cc61b3bb93661a1eda2d526f07660bb1d735d298fb74a091ea46aeb5b608",
+        "verified_against_pinned_source": true
+      },
+      "actions": {
+        "0": {
+          "name": "Idle",
+          "width": 32,
+          "height": 32,
+          "frames": 4,
+          "baseline": 27,
+          "scale": 3,
+          "bounds": [
+            [
+              4,
+              1,
+              29,
+              26
+            ],
+            [
+              4,
+              1,
+              30,
+              27
+            ],
+            [
+              4,
+              1,
+              29,
+              26
+            ],
+            [
+              3,
+              1,
+              29,
+              27
+            ]
+          ]
+        },
+        "1": {
+          "name": "WalkLeft",
+          "width": 32,
+          "height": 32,
+          "frames": 4,
+          "baseline": 24,
+          "scale": 3,
+          "bounds": [
+            [
+              1,
+              0,
+              28,
+              24
+            ],
+            [
+              1,
+              1,
+              28,
+              24
+            ],
+            [
+              1,
+              0,
+              28,
+              24
+            ],
+            [
+              1,
+              1,
+              29,
+              24
+            ]
+          ]
+        },
+        "2": {
+          "name": "WalkRight",
+          "width": 32,
+          "height": 32,
+          "frames": 4,
+          "baseline": 24,
+          "scale": 3,
+          "bounds": [
+            [
+              5,
+              0,
+              32,
+              24
+            ],
+            [
+              5,
+              1,
+              32,
+              24
+            ],
+            [
+              5,
+              0,
+              32,
+              24
+            ],
+            [
+              4,
+              1,
+              32,
+              24
+            ]
+          ]
+        },
+        "3": {
+          "name": "Sleep",
+          "width": 32,
+          "height": 32,
+          "frames": 2,
+          "baseline": 28,
+          "scale": 3,
+          "bounds": [
+            [
+              4,
+              2,
+              29,
+              27
+            ],
+            [
+              4,
+              3,
+              29,
+              28
+            ]
+          ]
+        },
+        "5": {
+          "name": "Hurt",
+          "width": 48,
+          "height": 48,
+          "frames": 2,
+          "baseline": 32,
+          "scale": 3,
+          "bounds": [
+            [
+              9,
+              1,
+              40,
+              32
+            ],
+            [
+              9,
+              0,
+              40,
+              31
+            ]
+          ]
+        },
+        "6": {
+          "name": "Attack",
+          "width": 72,
+          "height": 72,
+          "frames": 11,
+          "baseline": 65,
+          "scale": 1,
+          "bounds": [
+            [
+              24,
+              21,
+              49,
+              46
+            ],
+            [
+              24,
+              20,
+              49,
+              45
+            ],
+            [
+              24,
+              19,
+              49,
+              44
+            ],
+            [
+              23,
+              21,
+              49,
+              47
+            ],
+            [
+              24,
+              25,
+              50,
+              51
+            ],
+            [
+              23,
+              31,
+              49,
+              57
+            ],
+            [
+              24,
+              39,
+              50,
+              65
+            ],
+            [
+              25,
+              39,
+              51,
+              65
+            ],
+            [
+              24,
+              39,
+              50,
+              65
+            ],
+            [
+              25,
+              39,
+              51,
+              65
+            ],
+            [
+              24,
+              27,
+              49,
+              52
+            ]
+          ]
+        },
+        "8": {
+          "name": "Hop",
+          "width": 40,
+          "height": 80,
+          "frames": 10,
+          "baseline": 50,
+          "scale": 2,
+          "bounds": [
+            [
+              8,
+              25,
+              33,
+              50
+            ],
+            [
+              7,
+              15,
+              34,
+              40
+            ],
+            [
+              7,
+              9,
+              34,
+              34
+            ],
+            [
+              7,
+              5,
+              34,
+              30
+            ],
+            [
+              7,
+              4,
+              34,
+              29
+            ],
+            [
+              8,
+              5,
+              33,
+              28
+            ],
+            [
+              8,
+              6,
+              33,
+              29
+            ],
+            [
+              8,
+              10,
+              33,
+              33
+            ],
+            [
+              8,
+              16,
+              33,
+              39
+            ],
+            [
+              8,
+              25,
+              33,
+              50
+            ]
+          ]
+        }
+      },
+      "missing_actions": [
+        4,
+        7,
+        9,
+        10,
+        11
+      ],
+      "fallback_action": 0
+    },
+    {
+      "dex": 4,
+      "name": "Charmander",
+      "family": 4,
+      "binary": {
+        "path": "assets/p004.bin",
+        "url": "https://raw.githubusercontent.com/socquique/TamaPoke/a441be28270b6d48cc922454df11618fe04d1e45/tools/sdcard/mons/p004.bin",
+        "bytes": 112641,
+        "sha256": "9c76c734948f1de831a97651019b51326caf9a4d8d4ffa469c160157a85acd04",
+        "verified_against_pinned_source": true
+      },
+      "credits": {
+        "path": "assets/Charmander-credits.txt",
+        "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/72b906e7dae9a4c2f1477e7c538c8f2fd8c225a5/sprite/0004/credits.txt",
+        "bytes": 281,
+        "sha256": "cc37827c20b6eff5f8fb6218cda14d008257980c4db66d9ef49527484bb7e2cf",
+        "verified_against_pinned_source": true
+      },
+      "actions": {
+        "0": {
+          "name": "Idle",
+          "width": 32,
+          "height": 40,
+          "frames": 4,
+          "baseline": 26,
+          "scale": 3,
+          "bounds": [
+            [
+              6,
+              4,
+              25,
+              26
+            ],
+            [
+              6,
+              3,
+              24,
+              24
+            ],
+            [
+              6,
+              1,
+              25,
+              23
+            ],
+            [
+              7,
+              2,
+              24,
+              24
+            ]
+          ]
+        },
+        "1": {
+          "name": "WalkLeft",
+          "width": 32,
+          "height": 32,
+          "frames": 4,
+          "baseline": 23,
+          "scale": 3,
+          "bounds": [
+            [
+              7,
+              2,
+              27,
+              23
+            ],
+            [
+              7,
+              3,
+              27,
+              23
+            ],
+            [
+              7,
+              2,
+              27,
+              23
+            ],
+            [
+              7,
+              3,
+              28,
+              23
+            ]
+          ]
+        },
+        "2": {
+          "name": "WalkRight",
+          "width": 32,
+          "height": 32,
+          "frames": 4,
+          "baseline": 23,
+          "scale": 3,
+          "bounds": [
+            [
+              4,
+              2,
+              24,
+              23
+            ],
+            [
+              4,
+              3,
+              24,
+              23
+            ],
+            [
+              4,
+              2,
+              24,
+              23
+            ],
+            [
+              3,
+              3,
+              24,
+              23
+            ]
+          ]
+        },
+        "3": {
+          "name": "Sleep",
+          "width": 32,
+          "height": 24,
+          "frames": 2,
+          "baseline": 19,
+          "scale": 3,
+          "bounds": [
+            [
+              8,
+              0,
+              28,
+              19
+            ],
+            [
+              8,
+              1,
+              29,
+              19
+            ]
+          ]
+        },
+        "4": {
+          "name": "Eat",
+          "width": 24,
+          "height": 32,
+          "frames": 4,
+          "baseline": 22,
+          "scale": 3,
+          "bounds": [
+            [
+              2,
+              1,
+              21,
+              22
+            ],
+            [
+              4,
+              1,
+              19,
+              22
+            ],
+            [
+              2,
+              1,
+              21,
+              22
+            ],
+            [
+              1,
+              3,
+              21,
+              22
+            ]
+          ]
+        },
+        "5": {
+          "name": "Hurt",
+          "width": 48,
+          "height": 56,
+          "frames": 2,
+          "baseline": 30,
+          "scale": 3,
+          "bounds": [
+            [
+              11,
+              2,
+              32,
+              30
+            ],
+            [
+              11,
+              1,
+              32,
+              29
+            ]
+          ]
+        },
+        "6": {
+          "name": "Attack",
+          "width": 64,
+          "height": 64,
+          "frames": 11,
+          "baseline": 57,
+          "scale": 1,
+          "bounds": [
+            [
+              22,
+              16,
+              41,
+              38
+            ],
+            [
+              23,
+              15,
+              40,
+              37
+            ],
+            [
+              22,
+              15,
+              40,
+              36
+            ],
+            [
+              23,
+              17,
+              40,
+              39
+            ],
+            [
+              22,
+              22,
+              40,
+              43
+            ],
+            [
+              23,
+              25,
+              40,
+              47
+            ],
+            [
+              22,
+              36,
+              40,
+              57
+            ],
+            [
+              23,
+              36,
+              41,
+              57
+            ],
+            [
+              22,
+              36,
+              40,
+              57
+            ],
+            [
+              23,
+              36,
+              41,
+              57
+            ],
+            [
+              22,
+              22,
+              41,
+              44
+            ]
+          ]
+        },
+        "7": {
+          "name": "Pose",
+          "width": 32,
+          "height": 40,
+          "frames": 3,
+          "baseline": 27,
+          "scale": 3,
+          "bounds": [
+            [
+              3,
+              6,
+              24,
+              27
+            ],
+            [
+              6,
+              3,
+              25,
+              27
+            ],
+            [
+              6,
+              3,
+              25,
+              27
+            ]
+          ]
+        },
+        "8": {
+          "name": "Hop",
+          "width": 32,
+          "height": 88,
+          "frames": 10,
+          "baseline": 50,
+          "scale": 2,
+          "bounds": [
+            [
+              6,
+              28,
+              25,
+              50
+            ],
+            [
+              6,
+              19,
+              24,
+              40
+            ],
+            [
+              6,
+              13,
+              24,
+              34
+            ],
+            [
+              6,
+              9,
+              24,
+              30
+            ],
+            [
+              6,
+              8,
+              24,
+              29
+            ],
+            [
+              7,
+              2,
+              26,
+              27
+            ],
+            [
+              7,
+              3,
+              26,
+              28
+            ],
+            [
+              7,
+              7,
+              26,
+              32
+            ],
+            [
+              7,
+              13,
+              26,
+              38
+            ],
+            [
+              6,
+              28,
+              25,
+              50
+            ]
+          ]
+        },
+        "9": {
+          "name": "Nod",
+          "width": 24,
+          "height": 40,
+          "frames": 3,
+          "baseline": 26,
+          "scale": 3,
+          "bounds": [
+            [
+              2,
+              4,
+              21,
+              26
+            ],
+            [
+              4,
+              2,
+              21,
+              26
+            ],
+            [
+              2,
+              4,
+              21,
+              26
+            ]
+          ]
+        },
+        "10": {
+          "name": "DeepBreath",
+          "width": 24,
+          "height": 32,
+          "frames": 9,
+          "baseline": 22,
+          "scale": 3,
+          "bounds": [
+            [
+              2,
+              0,
+              20,
+              22
+            ],
+            [
+              2,
+              1,
+              21,
+              22
+            ],
+            [
+              1,
+              1,
+              20,
+              22
+            ],
+            [
+              2,
+              1,
+              21,
+              22
+            ],
+            [
+              1,
+              1,
+              20,
+              22
+            ],
+            [
+              2,
+              1,
+              21,
+              22
+            ],
+            [
+              1,
+              1,
+              20,
+              22
+            ],
+            [
+              2,
+              1,
+              21,
+              22
+            ],
+            [
+              2,
+              0,
+              21,
+              22
+            ]
+          ]
+        },
+        "11": {
+          "name": "Sit",
+          "width": 24,
+          "height": 32,
+          "frames": 3,
+          "baseline": 28,
+          "scale": 3,
+          "bounds": [
+            [
+              4,
+              2,
+              19,
+              24
+            ],
+            [
+              4,
+              4,
+              19,
+              25
+            ],
+            [
+              4,
+              6,
+              23,
+              28
+            ]
+          ]
+        }
+      },
+      "missing_actions": [],
+      "fallback_action": 0
+    },
+    {
+      "dex": 5,
+      "name": "Charmeleon",
+      "family": 4,
+      "binary": {
+        "path": "assets/p005.bin",
+        "url": "https://raw.githubusercontent.com/socquique/TamaPoke/a441be28270b6d48cc922454df11618fe04d1e45/tools/sdcard/mons/p005.bin",
+        "bytes": 162125,
+        "sha256": "969eb795dc35366f727c64461de41d5f82a5b99acb5a47ec4a9f2ee504f30654",
+        "verified_against_pinned_source": true
+      },
+      "credits": {
+        "path": "assets/Charmeleon-credits.txt",
+        "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/72b906e7dae9a4c2f1477e7c538c8f2fd8c225a5/sprite/0005/credits.txt",
+        "bytes": 850,
+        "sha256": "d55df22912ec9d65baec27efab03f777ab1488396b5abc3ecfd859e1a8873b7d",
+        "verified_against_pinned_source": true
+      },
+      "actions": {
+        "0": {
+          "name": "Idle",
+          "width": 32,
+          "height": 56,
+          "frames": 6,
+          "baseline": 34,
+          "scale": 3,
+          "bounds": [
+            [
+              7,
+              12,
+              25,
+              34
+            ],
+            [
+              5,
+              5,
+              27,
+              31
+            ],
+            [
+              5,
+              4,
+              27,
+              30
+            ],
+            [
+              5,
+              3,
+              27,
+              29
+            ],
+            [
+              5,
+              4,
+              27,
+              30
+            ],
+            [
+              7,
+              10,
+              25,
+              32
+            ]
+          ]
+        },
+        "1": {
+          "name": "WalkLeft",
+          "width": 24,
+          "height": 32,
+          "frames": 4,
+          "baseline": 23,
+          "scale": 3,
+          "bounds": [
+            [
+              1,
+              0,
+              24,
+              23
+            ],
+            [
+              1,
+              1,
+              22,
+              23
+            ],
+            [
+              1,
+              0,
+              24,
+              23
+            ],
+            [
+              1,
+              1,
+              22,
+              23
+            ]
+          ]
+        },
+        "2": {
+          "name": "WalkRight",
+          "width": 24,
+          "height": 32,
+          "frames": 4,
+          "baseline": 23,
+          "scale": 3,
+          "bounds": [
+            [
+              0,
+              0,
+              23,
+              23
+            ],
+            [
+              2,
+              1,
+              23,
+              23
+            ],
+            [
+              0,
+              0,
+              23,
+              23
+            ],
+            [
+              2,
+              1,
+              23,
+              23
+            ]
+          ]
+        },
+        "3": {
+          "name": "Sleep",
+          "width": 24,
+          "height": 32,
+          "frames": 2,
+          "baseline": 24,
+          "scale": 3,
+          "bounds": [
+            [
+              0,
+              1,
+              23,
+              24
+            ],
+            [
+              0,
+              2,
+              24,
+              24
+            ]
+          ]
+        },
+        "4": {
+          "name": "Eat",
+          "width": 24,
+          "height": 32,
+          "frames": 4,
+          "baseline": 22,
+          "scale": 3,
+          "bounds": [
+            [
+              3,
+              0,
+              21,
+              22
+            ],
+            [
+              3,
+              0,
+              21,
+              22
+            ],
+            [
+              3,
+              0,
+              21,
+              22
+            ],
+            [
+              3,
+              0,
+              21,
+              22
+            ]
+          ]
+        },
+        "5": {
+          "name": "Hurt",
+          "width": 48,
+          "height": 64,
+          "frames": 2,
+          "baseline": 34,
+          "scale": 3,
+          "bounds": [
+            [
+              13,
+              4,
+              35,
+              34
+            ],
+            [
+              13,
+              3,
+              35,
+              33
+            ]
+          ]
+        },
+        "6": {
+          "name": "Attack",
+          "width": 72,
+          "height": 80,
+          "frames": 14,
+          "baseline": 68,
+          "scale": 1,
+          "bounds": [
+            [
+              27,
+              23,
+              45,
+              45
+            ],
+            [
+              26,
+              20,
+              44,
+              44
+            ],
+            [
+              26,
+              18,
+              44,
+              42
+            ],
+            [
+              27,
+              18,
+              45,
+              42
+            ],
+            [
+              26,
+              18,
+              44,
+              42
+            ],
+            [
+              27,
+              22,
+              45,
+              46
+            ],
+            [
+              27,
+              34,
+              46,
+              57
+            ],
+            [
+              24,
+              45,
+              47,
+              68
+            ],
+            [
+              25,
+              45,
+              48,
+              68
+            ],
+            [
+              24,
+              45,
+              47,
+              68
+            ],
+            [
+              25,
+              45,
+              48,
+              68
+            ],
+            [
+              24,
+              45,
+              47,
+              68
+            ],
+            [
+              25,
+              45,
+              48,
+              68
+            ],
+            [
+              25,
+              33,
+              48,
+              56
+            ]
+          ]
+        },
+        "7": {
+          "name": "Pose",
+          "width": 24,
+          "height": 40,
+          "frames": 3,
+          "baseline": 26,
+          "scale": 3,
+          "bounds": [
+            [
+              3,
+              2,
+              23,
+              26
+            ],
+            [
+              0,
+              1,
+              21,
+              26
+            ],
+            [
+              1,
+              1,
+              21,
+              26
+            ]
+          ]
+        },
+        "8": {
+          "name": "Hop",
+          "width": 40,
+          "height": 88,
+          "frames": 10,
+          "baseline": 50,
+          "scale": 2,
+          "bounds": [
+            [
+              11,
+              28,
+              29,
+              50
+            ],
+            [
+              9,
+              14,
+              31,
+              40
+            ],
+            [
+              9,
+              8,
+              31,
+              34
+            ],
+            [
+              9,
+              4,
+              31,
+              30
+            ],
+            [
+              9,
+              3,
+              31,
+              29
+            ],
+            [
+              11,
+              3,
+              29,
+              25
+            ],
+            [
+              11,
+              4,
+              29,
+              26
+            ],
+            [
+              11,
+              10,
+              29,
+              32
+            ],
+            [
+              11,
+              16,
+              29,
+              38
+            ],
+            [
+              8,
+              24,
+              32,
+              50
+            ]
+          ]
+        },
+        "9": {
+          "name": "Nod",
+          "width": 32,
+          "height": 40,
+          "frames": 3,
+          "baseline": 26,
+          "scale": 3,
+          "bounds": [
+            [
+              7,
+              4,
+              25,
+              26
+            ],
+            [
+              7,
+              3,
+              25,
+              26
+            ],
+            [
+              7,
+              4,
+              25,
+              26
+            ]
+          ]
+        },
+        "10": {
+          "name": "DeepBreath",
+          "width": 24,
+          "height": 40,
+          "frames": 9,
+          "baseline": 26,
+          "scale": 3,
+          "bounds": [
+            [
+              3,
+              4,
+              21,
+              26
+            ],
+            [
+              1,
+              1,
+              23,
+              26
+            ],
+            [
+              0,
+              1,
+              22,
+              26
+            ],
+            [
+              1,
+              1,
+              23,
+              26
+            ],
+            [
+              0,
+              1,
+              22,
+              26
+            ],
+            [
+              1,
+              1,
+              23,
+              26
+            ],
+            [
+              0,
+              1,
+              22,
+              26
+            ],
+            [
+              1,
+              1,
+              23,
+              26
+            ],
+            [
+              3,
+              4,
+              21,
+              26
+            ]
+          ]
+        },
+        "11": {
+          "name": "Sit",
+          "width": 32,
+          "height": 32,
+          "frames": 3,
+          "baseline": 29,
+          "scale": 3,
+          "bounds": [
+            [
+              8,
+              0,
+              24,
+              23
+            ],
+            [
+              8,
+              0,
+              25,
+              25
+            ],
+            [
+              8,
+              1,
+              29,
+              29
+            ]
+          ]
+        }
+      },
+      "missing_actions": [],
+      "fallback_action": 0
+    },
+    {
+      "dex": 6,
+      "name": "Charizard",
+      "family": 4,
+      "binary": {
+        "path": "assets/p006.bin",
+        "url": "https://raw.githubusercontent.com/socquique/TamaPoke/a441be28270b6d48cc922454df11618fe04d1e45/tools/sdcard/mons/p006.bin",
+        "bytes": 179079,
+        "sha256": "a8f72bc46f5862faca6f936bb20b27ebb7261635ea62b44052405408bd568011",
+        "verified_against_pinned_source": true
+      },
+      "credits": {
+        "path": "assets/Charizard-credits.txt",
+        "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/72b906e7dae9a4c2f1477e7c538c8f2fd8c225a5/sprite/0006/credits.txt",
+        "bytes": 323,
+        "sha256": "3a275f456ec2bc3fa899ce4b84bd584f27daab8d5e04101435b2db5c39088088",
+        "verified_against_pinned_source": true
+      },
+      "actions": {
+        "0": {
+          "name": "Idle",
+          "width": 40,
+          "height": 48,
+          "frames": 4,
+          "baseline": 32,
+          "scale": 3,
+          "bounds": [
+            [
+              6,
+              4,
+              33,
+              30
+            ],
+            [
+              5,
+              3,
+              32,
+              32
+            ],
+            [
+              6,
+              4,
+              33,
+              30
+            ],
+            [
+              7,
+              3,
+              34,
+              32
+            ]
+          ]
+        },
+        "1": {
+          "name": "WalkLeft",
+          "width": 40,
+          "height": 48,
+          "frames": 4,
+          "baseline": 31,
+          "scale": 3,
+          "bounds": [
+            [
+              6,
+              2,
+              35,
+              30
+            ],
+            [
+              5,
+              4,
+              32,
+              30
+            ],
+            [
+              6,
+              2,
+              35,
+              30
+            ],
+            [
+              6,
+              3,
+              33,
+              31
+            ]
+          ]
+        },
+        "2": {
+          "name": "WalkRight",
+          "width": 40,
+          "height": 48,
+          "frames": 4,
+          "baseline": 31,
+          "scale": 3,
+          "bounds": [
+            [
+              5,
+              2,
+              34,
+              30
+            ],
+            [
+              8,
+              4,
+              35,
+              30
+            ],
+            [
+              5,
+              2,
+              34,
+              30
+            ],
+            [
+              7,
+              3,
+              34,
+              31
+            ]
+          ]
+        },
+        "3": {
+          "name": "Sleep",
+          "width": 32,
+          "height": 48,
+          "frames": 2,
+          "baseline": 32,
+          "scale": 3,
+          "bounds": [
+            [
+              5,
+              3,
+              32,
+              32
+            ],
+            [
+              5,
+              4,
+              31,
+              32
+            ]
+          ]
+        },
+        "5": {
+          "name": "Hurt",
+          "width": 64,
+          "height": 64,
+          "frames": 2,
+          "baseline": 34,
+          "scale": 2,
+          "bounds": [
+            [
+              16,
+              2,
+              47,
+              34
+            ],
+            [
+              16,
+              1,
+              47,
+              33
+            ]
+          ]
+        },
+        "6": {
+          "name": "Attack",
+          "width": 80,
+          "height": 88,
+          "frames": 14,
+          "baseline": 71,
+          "scale": 1,
+          "bounds": [
+            [
+              26,
+              23,
+              53,
+              49
+            ],
+            [
+              25,
+              19,
+              52,
+              48
+            ],
+            [
+              25,
+              17,
+              52,
+              46
+            ],
+            [
+              26,
+              17,
+              53,
+              46
+            ],
+            [
+              25,
+              17,
+              52,
+              46
+            ],
+            [
+              26,
+              21,
+              53,
+              50
+            ],
+            [
+              26,
+              32,
+              51,
+              60
+            ],
+            [
+              25,
+              43,
+              54,
+              71
+            ],
+            [
+              26,
+              43,
+              55,
+              71
+            ],
+            [
+              25,
+              43,
+              54,
+              71
+            ],
+            [
+              26,
+              43,
+              55,
+              71
+            ],
+            [
+              25,
+              43,
+              54,
+              71
+            ],
+            [
+              26,
+              43,
+              55,
+              71
+            ],
+            [
+              24,
+              33,
+              54,
+              62
+            ]
+          ]
+        },
+        "8": {
+          "name": "Hop",
+          "width": 48,
+          "height": 96,
+          "frames": 10,
+          "baseline": 54,
+          "scale": 2,
+          "bounds": [
+            [
+              10,
+              28,
+              37,
+              54
+            ],
+            [
+              11,
+              18,
+              36,
+              44
+            ],
+            [
+              11,
+              12,
+              36,
+              38
+            ],
+            [
+              11,
+              8,
+              36,
+              34
+            ],
+            [
+              11,
+              7,
+              36,
+              33
+            ],
+            [
+              10,
+              4,
+              37,
+              34
+            ],
+            [
+              10,
+              5,
+              37,
+              35
+            ],
+            [
+              10,
+              9,
+              37,
+              39
+            ],
+            [
+              10,
+              15,
+              37,
+              45
+            ],
+            [
+              10,
+              28,
+              37,
+              54
+            ]
+          ]
+        }
+      },
+      "missing_actions": [
+        4,
+        7,
+        9,
+        10,
+        11
+      ],
+      "fallback_action": 0
+    },
+    {
+      "dex": 7,
+      "name": "Squirtle",
+      "family": 7,
+      "binary": {
+        "path": "assets/p007.bin",
+        "url": "https://raw.githubusercontent.com/socquique/TamaPoke/a441be28270b6d48cc922454df11618fe04d1e45/tools/sdcard/mons/p007.bin",
+        "bytes": 109007,
+        "sha256": "b491bb232cdefd9d216146289a8cdb9d3d2c1f52c133db42677730861ddce121",
+        "verified_against_pinned_source": true
+      },
+      "credits": {
+        "path": "assets/Squirtle-credits.txt",
+        "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/72b906e7dae9a4c2f1477e7c538c8f2fd8c225a5/sprite/0007/credits.txt",
+        "bytes": 285,
+        "sha256": "b21862e27005032445b4c380713439f4908e72fbd2c6f881c9585931b03af0fb",
+        "verified_against_pinned_source": true
+      },
+      "actions": {
+        "0": {
+          "name": "Idle",
+          "width": 32,
+          "height": 32,
+          "frames": 8,
+          "baseline": 21,
+          "scale": 3,
+          "bounds": [
+            [
+              7,
+              3,
+              24,
+              21
+            ],
+            [
+              7,
+              1,
+              24,
+              19
+            ],
+            [
+              8,
+              0,
+              23,
+              18
+            ],
+            [
+              8,
+              0,
+              23,
+              18
+            ],
+            [
+              8,
+              0,
+              23,
+              18
+            ],
+            [
+              8,
+              0,
+              23,
+              18
+            ],
+            [
+              8,
+              0,
+              23,
+              18
+            ],
+            [
+              7,
+              1,
+              24,
+              19
+            ]
+          ]
+        },
+        "1": {
+          "name": "WalkLeft",
+          "width": 32,
+          "height": 32,
+          "frames": 4,
+          "baseline": 22,
+          "scale": 3,
+          "bounds": [
+            [
+              6,
+              3,
+              29,
+              22
+            ],
+            [
+              6,
+              4,
+              29,
+              22
+            ],
+            [
+              6,
+              3,
+              29,
+              22
+            ],
+            [
+              6,
+              4,
+              29,
+              22
+            ]
+          ]
+        },
+        "2": {
+          "name": "WalkRight",
+          "width": 32,
+          "height": 32,
+          "frames": 4,
+          "baseline": 22,
+          "scale": 3,
+          "bounds": [
+            [
+              2,
+              3,
+              25,
+              22
+            ],
+            [
+              2,
+              4,
+              25,
+              22
+            ],
+            [
+              2,
+              3,
+              25,
+              22
+            ],
+            [
+              2,
+              4,
+              25,
+              22
+            ]
+          ]
+        },
+        "3": {
+          "name": "Sleep",
+          "width": 24,
+          "height": 24,
+          "frames": 2,
+          "baseline": 18,
+          "scale": 3,
+          "bounds": [
+            [
+              3,
+              1,
+              23,
+              18
+            ],
+            [
+              2,
+              2,
+              24,
+              18
+            ]
+          ]
+        },
+        "4": {
+          "name": "Eat",
+          "width": 24,
+          "height": 32,
+          "frames": 4,
+          "baseline": 21,
+          "scale": 3,
+          "bounds": [
+            [
+              4,
+              3,
+              19,
+              21
+            ],
+            [
+              5,
+              3,
+              19,
+              21
+            ],
+            [
+              4,
+              3,
+              19,
+              21
+            ],
+            [
+              3,
+              4,
+              18,
+              21
+            ]
+          ]
+        },
+        "5": {
+          "name": "Hurt",
+          "width": 40,
+          "height": 56,
+          "frames": 2,
+          "baseline": 30,
+          "scale": 3,
+          "bounds": [
+            [
+              9,
+              6,
+              30,
+              30
+            ],
+            [
+              9,
+              5,
+              30,
+              29
+            ]
+          ]
+        },
+        "6": {
+          "name": "Attack",
+          "width": 64,
+          "height": 72,
+          "frames": 10,
+          "baseline": 60,
+          "scale": 1,
+          "bounds": [
+            [
+              23,
+              22,
+              40,
+              40
+            ],
+            [
+              23,
+              21,
+              40,
+              39
+            ],
+            [
+              24,
+              24,
+              39,
+              42
+            ],
+            [
+              24,
+              28,
+              39,
+              46
+            ],
+            [
+              24,
+              34,
+              39,
+              52
+            ],
+            [
+              24,
+              42,
+              39,
+              60
+            ],
+            [
+              25,
+              42,
+              40,
+              60
+            ],
+            [
+              24,
+              42,
+              39,
+              60
+            ],
+            [
+              25,
+              42,
+              40,
+              60
+            ],
+            [
+              23,
+              29,
+              40,
+              47
+            ]
+          ]
+        },
+        "7": {
+          "name": "Pose",
+          "width": 24,
+          "height": 32,
+          "frames": 3,
+          "baseline": 22,
+          "scale": 3,
+          "bounds": [
+            [
+              4,
+              5,
+              21,
+              22
+            ],
+            [
+              3,
+              3,
+              20,
+              22
+            ],
+            [
+              4,
+              3,
+              20,
+              22
+            ]
+          ]
+        },
+        "8": {
+          "name": "Hop",
+          "width": 32,
+          "height": 72,
+          "frames": 10,
+          "baseline": 41,
+          "scale": 2,
+          "bounds": [
+            [
+              7,
+              23,
+              24,
+              41
+            ],
+            [
+              7,
+              13,
+              24,
+              31
+            ],
+            [
+              7,
+              7,
+              24,
+              25
+            ],
+            [
+              7,
+              3,
+              24,
+              21
+            ],
+            [
+              7,
+              2,
+              24,
+              20
+            ],
+            [
+              6,
+              3,
+              25,
+              18
+            ],
+            [
+              6,
+              4,
+              25,
+              20
+            ],
+            [
+              6,
+              8,
+              25,
+              24
+            ],
+            [
+              6,
+              14,
+              25,
+              30
+            ],
+            [
+              6,
+              26,
+              25,
+              41
+            ]
+          ]
+        },
+        "9": {
+          "name": "Nod",
+          "width": 32,
+          "height": 32,
+          "frames": 3,
+          "baseline": 21,
+          "scale": 3,
+          "bounds": [
+            [
+              7,
+              3,
+              24,
+              21
+            ],
+            [
+              7,
+              5,
+              24,
+              21
+            ],
+            [
+              7,
+              3,
+              24,
+              21
+            ]
+          ]
+        },
+        "10": {
+          "name": "DeepBreath",
+          "width": 24,
+          "height": 32,
+          "frames": 9,
+          "baseline": 21,
+          "scale": 3,
+          "bounds": [
+            [
+              5,
+              4,
+              18,
+              21
+            ],
+            [
+              3,
+              2,
+              20,
+              21
+            ],
+            [
+              2,
+              2,
+              19,
+              21
+            ],
+            [
+              3,
+              2,
+              20,
+              21
+            ],
+            [
+              2,
+              2,
+              19,
+              21
+            ],
+            [
+              3,
+              2,
+              20,
+              21
+            ],
+            [
+              2,
+              2,
+              19,
+              21
+            ],
+            [
+              3,
+              2,
+              20,
+              21
+            ],
+            [
+              3,
+              3,
+              20,
+              21
+            ]
+          ]
+        },
+        "11": {
+          "name": "Sit",
+          "width": 24,
+          "height": 32,
+          "frames": 3,
+          "baseline": 29,
+          "scale": 3,
+          "bounds": [
+            [
+              4,
+              3,
+              19,
+              22
+            ],
+            [
+              4,
+              4,
+              19,
+              24
+            ],
+            [
+              4,
+              7,
+              19,
+              29
+            ]
+          ]
+        }
+      },
+      "missing_actions": [],
+      "fallback_action": 0
+    },
+    {
+      "dex": 8,
+      "name": "Wartortle",
+      "family": 7,
+      "binary": {
+        "path": "assets/p008.bin",
+        "url": "https://raw.githubusercontent.com/socquique/TamaPoke/a441be28270b6d48cc922454df11618fe04d1e45/tools/sdcard/mons/p008.bin",
+        "bytes": 97159,
+        "sha256": "2a142407fcf9c6079f5fb0a7c62da2b875735996a19537135293ee53351f67b0",
+        "verified_against_pinned_source": true
+      },
+      "credits": {
+        "path": "assets/Wartortle-credits.txt",
+        "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/72b906e7dae9a4c2f1477e7c538c8f2fd8c225a5/sprite/0008/credits.txt",
+        "bytes": 135,
+        "sha256": "f6584e33621120bc23eb53a95cc370c460465744b3296555faf239d96dba52c9",
+        "verified_against_pinned_source": true
+      },
+      "actions": {
+        "0": {
+          "name": "Idle",
+          "width": 24,
+          "height": 40,
+          "frames": 4,
+          "baseline": 26,
+          "scale": 3,
+          "bounds": [
+            [
+              2,
+              5,
+              24,
+              26
+            ],
+            [
+              2,
+              4,
+              24,
+              25
+            ],
+            [
+              2,
+              3,
+              24,
+              24
+            ],
+            [
+              2,
+              4,
+              24,
+              25
+            ]
+          ]
+        },
+        "1": {
+          "name": "WalkLeft",
+          "width": 32,
+          "height": 40,
+          "frames": 4,
+          "baseline": 27,
+          "scale": 3,
+          "bounds": [
+            [
+              6,
+              3,
+              26,
+              27
+            ],
+            [
+              6,
+              5,
+              28,
+              27
+            ],
+            [
+              6,
+              3,
+              26,
+              27
+            ],
+            [
+              6,
+              5,
+              25,
+              27
+            ]
+          ]
+        },
+        "2": {
+          "name": "WalkRight",
+          "width": 32,
+          "height": 40,
+          "frames": 4,
+          "baseline": 27,
+          "scale": 3,
+          "bounds": [
+            [
+              8,
+              3,
+              27,
+              27
+            ],
+            [
+              7,
+              5,
+              27,
+              27
+            ],
+            [
+              8,
+              3,
+              27,
+              27
+            ],
+            [
+              8,
+              5,
+              27,
+              27
+            ]
+          ]
+        },
+        "3": {
+          "name": "Sleep",
+          "width": 32,
+          "height": 32,
+          "frames": 2,
+          "baseline": 24,
+          "scale": 3,
+          "bounds": [
+            [
+              6,
+              1,
+              28,
+              24
+            ],
+            [
+              6,
+              2,
+              29,
+              24
+            ]
+          ]
+        },
+        "5": {
+          "name": "Hurt",
+          "width": 48,
+          "height": 48,
+          "frames": 2,
+          "baseline": 28,
+          "scale": 3,
+          "bounds": [
+            [
+              10,
+              1,
+              38,
+              28
+            ],
+            [
+              10,
+              0,
+              38,
+              27
+            ]
+          ]
+        },
+        "6": {
+          "name": "Attack",
+          "width": 64,
+          "height": 72,
+          "frames": 11,
+          "baseline": 63,
+          "scale": 1,
+          "bounds": [
+            [
+              22,
+              22,
+              44,
+              43
+            ],
+            [
+              22,
+              21,
+              44,
+              42
+            ],
+            [
+              22,
+              20,
+              44,
+              41
+            ],
+            [
+              21,
+              24,
+              45,
+              45
+            ],
+            [
+              23,
+              28,
+              43,
+              49
+            ],
+            [
+              21,
+              34,
+              45,
+              55
+            ],
+            [
+              23,
+              42,
+              43,
+              63
+            ],
+            [
+              24,
+              42,
+              44,
+              63
+            ],
+            [
+              23,
+              42,
+              43,
+              63
+            ],
+            [
+              24,
+              42,
+              44,
+              63
+            ],
+            [
+              22,
+              28,
+              44,
+              49
+            ]
+          ]
+        },
+        "8": {
+          "name": "Hop",
+          "width": 32,
+          "height": 80,
+          "frames": 10,
+          "baseline": 47,
+          "scale": 2,
+          "bounds": [
+            [
+              6,
+              26,
+              28,
+              47
+            ],
+            [
+              6,
+              16,
+              28,
+              37
+            ],
+            [
+              5,
+              10,
+              27,
+              31
+            ],
+            [
+              5,
+              6,
+              27,
+              27
+            ],
+            [
+              5,
+              5,
+              27,
+              26
+            ],
+            [
+              5,
+              3,
+              27,
+              24
+            ],
+            [
+              5,
+              4,
+              27,
+              25
+            ],
+            [
+              5,
+              8,
+              27,
+              29
+            ],
+            [
+              5,
+              14,
+              27,
+              35
+            ],
+            [
+              6,
+              26,
+              28,
+              47
+            ]
+          ]
+        }
+      },
+      "missing_actions": [
+        4,
+        7,
+        9,
+        10,
+        11
+      ],
+      "fallback_action": 0
+    },
+    {
+      "dex": 9,
+      "name": "Blastoise",
+      "family": 7,
+      "binary": {
+        "path": "assets/p009.bin",
+        "url": "https://raw.githubusercontent.com/socquique/TamaPoke/a441be28270b6d48cc922454df11618fe04d1e45/tools/sdcard/mons/p009.bin",
+        "bytes": 117005,
+        "sha256": "fc73dec05e2b624a851cf8edcfff354adf4d0f7f16c788fb61f338c1cdf2921a",
+        "verified_against_pinned_source": true
+      },
+      "credits": {
+        "path": "assets/Blastoise-credits.txt",
+        "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/72b906e7dae9a4c2f1477e7c538c8f2fd8c225a5/sprite/0009/credits.txt",
+        "bytes": 135,
+        "sha256": "2fc33440148a7c3cc3211c2ad517af3613750b3ff8cb3cb44db8200e9cb04276",
+        "verified_against_pinned_source": true
+      },
+      "actions": {
+        "0": {
+          "name": "Idle",
+          "width": 40,
+          "height": 40,
+          "frames": 8,
+          "baseline": 25,
+          "scale": 3,
+          "bounds": [
+            [
+              7,
+              1,
+              33,
+              25
+            ],
+            [
+              6,
+              2,
+              34,
+              25
+            ],
+            [
+              7,
+              2,
+              35,
+              25
+            ],
+            [
+              6,
+              2,
+              34,
+              25
+            ],
+            [
+              7,
+              2,
+              35,
+              25
+            ],
+            [
+              6,
+              2,
+              34,
+              25
+            ],
+            [
+              7,
+              2,
+              35,
+              25
+            ],
+            [
+              6,
+              2,
+              34,
+              25
+            ]
+          ]
+        },
+        "1": {
+          "name": "WalkLeft",
+          "width": 32,
+          "height": 40,
+          "frames": 4,
+          "baseline": 28,
+          "scale": 3,
+          "bounds": [
+            [
+              5,
+              0,
+              32,
+              28
+            ],
+            [
+              5,
+              1,
+              32,
+              28
+            ],
+            [
+              5,
+              0,
+              32,
+              28
+            ],
+            [
+              5,
+              1,
+              32,
+              28
+            ]
+          ]
+        },
+        "2": {
+          "name": "WalkRight",
+          "width": 32,
+          "height": 40,
+          "frames": 4,
+          "baseline": 28,
+          "scale": 3,
+          "bounds": [
+            [
+              0,
+              0,
+              27,
+              28
+            ],
+            [
+              0,
+              1,
+              27,
+              28
+            ],
+            [
+              0,
+              0,
+              27,
+              28
+            ],
+            [
+              0,
+              1,
+              27,
+              28
+            ]
+          ]
+        },
+        "3": {
+          "name": "Sleep",
+          "width": 32,
+          "height": 40,
+          "frames": 2,
+          "baseline": 29,
+          "scale": 3,
+          "bounds": [
+            [
+              2,
+              2,
+              29,
+              29
+            ],
+            [
+              1,
+              2,
+              29,
+              29
+            ]
+          ]
+        },
+        "5": {
+          "name": "Hurt",
+          "width": 40,
+          "height": 40,
+          "frames": 2,
+          "baseline": 21,
+          "scale": 3,
+          "bounds": [
+            [
+              8,
+              1,
+              32,
+              21
+            ],
+            [
+              8,
+              0,
+              32,
+              20
+            ]
+          ]
+        },
+        "6": {
+          "name": "Attack",
+          "width": 64,
+          "height": 72,
+          "frames": 13,
+          "baseline": 62,
+          "scale": 1,
+          "bounds": [
+            [
+              19,
+              16,
+              45,
+              40
+            ],
+            [
+              19,
+              15,
+              45,
+              39
+            ],
+            [
+              18,
+              15,
+              44,
+              39
+            ],
+            [
+              19,
+              15,
+              45,
+              39
+            ],
+            [
+              18,
+              15,
+              44,
+              39
+            ],
+            [
+              19,
+              15,
+              45,
+              39
+            ],
+            [
+              18,
+              15,
+              44,
+              39
+            ],
+            [
+              19,
+              22,
+              45,
+              48
+            ],
+            [
+              19,
+              28,
+              45,
+              54
+            ],
+            [
+              19,
+              36,
+              45,
+              62
+            ],
+            [
+              20,
+              36,
+              46,
+              62
+            ],
+            [
+              19,
+              27,
+              45,
+              51
+            ],
+            [
+              19,
+              20,
+              45,
+              46
+            ]
+          ]
+        },
+        "8": {
+          "name": "Hop",
+          "width": 32,
+          "height": 88,
+          "frames": 10,
+          "baseline": 49,
+          "scale": 2,
+          "bounds": [
+            [
+              2,
+              26,
+              30,
+              49
+            ],
+            [
+              3,
+              15,
+              29,
+              39
+            ],
+            [
+              3,
+              9,
+              29,
+              33
+            ],
+            [
+              3,
+              5,
+              29,
+              29
+            ],
+            [
+              3,
+              4,
+              29,
+              28
+            ],
+            [
+              2,
+              3,
+              30,
+              26
+            ],
+            [
+              2,
+              4,
+              30,
+              27
+            ],
+            [
+              2,
+              8,
+              30,
+              31
+            ],
+            [
+              2,
+              14,
+              30,
+              37
+            ],
+            [
+              3,
+              25,
+              29,
+              49
+            ]
+          ]
+        }
+      },
+      "missing_actions": [
+        4,
+        7,
+        9,
+        10,
+        11
+      ],
+      "fallback_action": 0
+    },
+    {
+      "dex": 10,
+      "name": "Caterpie",
+      "family": 10,
+      "binary": {
+        "path": "assets/p010.bin",
+        "url": "https://raw.githubusercontent.com/socquique/TamaPoke/a441be28270b6d48cc922454df11618fe04d1e45/tools/sdcard/mons/p010.bin",
+        "bytes": 87309,
+        "sha256": "0c07a820b354912ae1c2fc49f6c812adb1734ad73cc2fe8649925563f5301b8e",
+        "verified_against_pinned_source": true
+      },
+      "credits": {
+        "path": "assets/Caterpie-credits.txt",
+        "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/72b906e7dae9a4c2f1477e7c538c8f2fd8c225a5/sprite/0010/credits.txt",
+        "bytes": 130,
+        "sha256": "cef72539781e8f44564f1ffcdca300821f37094f9fcc4bf5ea59009f7a4cdfba",
+        "verified_against_pinned_source": true
+      },
+      "actions": {
+        "0": {
+          "name": "Idle",
+          "width": 32,
+          "height": 32,
+          "frames": 10,
+          "baseline": 23,
+          "scale": 3,
+          "bounds": [
+            [
+              10,
+              3,
+              22,
+              22
+            ],
+            [
+              10,
+              4,
+              22,
+              23
+            ],
+            [
+              10,
+              3,
+              22,
+              22
+            ],
+            [
+              10,
+              4,
+              22,
+              23
+            ],
+            [
+              10,
+              3,
+              22,
+              22
+            ],
+            [
+              10,
+              4,
+              22,
+              23
+            ],
+            [
+              10,
+              3,
+              22,
+              22
+            ],
+            [
+              10,
+              4,
+              22,
+              21
+            ],
+            [
+              10,
+              3,
+              22,
+              20
+            ],
+            [
+              10,
+              4,
+              22,
+              21
+            ]
+          ]
+        },
+        "1": {
+          "name": "WalkLeft",
+          "width": 32,
+          "height": 32,
+          "frames": 3,
+          "baseline": 21,
+          "scale": 3,
+          "bounds": [
+            [
+              5,
+              4,
+              28,
+              21
+            ],
+            [
+              3,
+              5,
+              27,
+              21
+            ],
+            [
+              4,
+              5,
+              25,
+              21
+            ]
+          ]
+        },
+        "2": {
+          "name": "WalkRight",
+          "width": 32,
+          "height": 32,
+          "frames": 3,
+          "baseline": 21,
+          "scale": 3,
+          "bounds": [
+            [
+              4,
+              4,
+              27,
+              21
+            ],
+            [
+              5,
+              5,
+              29,
+              21
+            ],
+            [
+              7,
+              5,
+              28,
+              21
+            ]
+          ]
+        },
+        "3": {
+          "name": "Sleep",
+          "width": 24,
+          "height": 24,
+          "frames": 2,
+          "baseline": 18,
+          "scale": 3,
+          "bounds": [
+            [
+              2,
+              3,
+              22,
+              18
+            ],
+            [
+              2,
+              4,
+              23,
+              18
+            ]
+          ]
+        },
+        "5": {
+          "name": "Hurt",
+          "width": 48,
+          "height": 56,
+          "frames": 2,
+          "baseline": 31,
+          "scale": 3,
+          "bounds": [
+            [
+              16,
+              1,
+              32,
+              31
+            ],
+            [
+              16,
+              0,
+              32,
+              30
+            ]
+          ]
+        },
+        "6": {
+          "name": "Attack",
+          "width": 64,
+          "height": 64,
+          "frames": 11,
+          "baseline": 53,
+          "scale": 2,
+          "bounds": [
+            [
+              26,
+              19,
+              38,
+              38
+            ],
+            [
+              26,
+              19,
+              38,
+              38
+            ],
+            [
+              26,
+              18,
+              38,
+              37
+            ],
+            [
+              26,
+              19,
+              38,
+              40
+            ],
+            [
+              26,
+              23,
+              38,
+              44
+            ],
+            [
+              26,
+              31,
+              38,
+              48
+            ],
+            [
+              26,
+              34,
+              38,
+              53
+            ],
+            [
+              27,
+              34,
+              39,
+              53
+            ],
+            [
+              26,
+              34,
+              38,
+              53
+            ],
+            [
+              27,
+              34,
+              39,
+              53
+            ],
+            [
+              26,
+              25,
+              38,
+              44
+            ]
+          ]
+        },
+        "8": {
+          "name": "Hop",
+          "width": 24,
+          "height": 80,
+          "frames": 10,
+          "baseline": 46,
+          "scale": 2,
+          "bounds": [
+            [
+              6,
+              29,
+              18,
+              46
+            ],
+            [
+              6,
+              16,
+              18,
+              35
+            ],
+            [
+              6,
+              10,
+              18,
+              29
+            ],
+            [
+              6,
+              6,
+              18,
+              25
+            ],
+            [
+              6,
+              5,
+              18,
+              24
+            ],
+            [
+              6,
+              4,
+              18,
+              23
+            ],
+            [
+              6,
+              5,
+              18,
+              24
+            ],
+            [
+              6,
+              9,
+              18,
+              28
+            ],
+            [
+              6,
+              15,
+              18,
+              34
+            ],
+            [
+              6,
+              29,
+              18,
+              46
+            ]
+          ]
+        }
+      },
+      "missing_actions": [
+        4,
+        7,
+        9,
+        10,
+        11
+      ],
+      "fallback_action": 0
+    },
+    {
+      "dex": 11,
+      "name": "Metapod",
+      "family": 10,
+      "binary": {
+        "path": "assets/p011.bin",
+        "url": "https://raw.githubusercontent.com/socquique/TamaPoke/a441be28270b6d48cc922454df11618fe04d1e45/tools/sdcard/mons/p011.bin",
+        "bytes": 126485,
+        "sha256": "fe4175beae5e5b7d77c990d27b173fcc4c71d150a9a667d76736300343a3a883",
+        "verified_against_pinned_source": true
+      },
+      "credits": {
+        "path": "assets/Metapod-credits.txt",
+        "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/72b906e7dae9a4c2f1477e7c538c8f2fd8c225a5/sprite/0011/credits.txt",
+        "bytes": 133,
+        "sha256": "ce7ff557dcf4204f93401b3e2d2d05d400c25de4b502c9b02a1d67325d04661b",
+        "verified_against_pinned_source": true
+      },
+      "actions": {
+        "0": {
+          "name": "Idle",
+          "width": 32,
+          "height": 40,
+          "frames": 4,
+          "baseline": 28,
+          "scale": 3,
+          "bounds": [
+            [
+              7,
+              7,
+              24,
+              28
+            ],
+            [
+              6,
+              6,
+              25,
+              28
+            ],
+            [
+              7,
+              7,
+              24,
+              28
+            ],
+            [
+              7,
+              5,
+              24,
+              27
+            ]
+          ]
+        },
+        "1": {
+          "name": "WalkLeft",
+          "width": 32,
+          "height": 48,
+          "frames": 10,
+          "baseline": 30,
+          "scale": 3,
+          "bounds": [
+            [
+              6,
+              9,
+              30,
+              30
+            ],
+            [
+              4,
+              11,
+              31,
+              30
+            ],
+            [
+              5,
+              11,
+              32,
+              30
+            ],
+            [
+              4,
+              11,
+              31,
+              30
+            ],
+            [
+              5,
+              11,
+              32,
+              30
+            ],
+            [
+              6,
+              5,
+              29,
+              28
+            ],
+            [
+              6,
+              3,
+              29,
+              26
+            ],
+            [
+              6,
+              2,
+              29,
+              25
+            ],
+            [
+              6,
+              5,
+              30,
+              26
+            ],
+            [
+              6,
+              7,
+              30,
+              28
+            ]
+          ]
+        },
+        "2": {
+          "name": "WalkRight",
+          "width": 32,
+          "height": 48,
+          "frames": 10,
+          "baseline": 30,
+          "scale": 3,
+          "bounds": [
+            [
+              2,
+              9,
+              26,
+              30
+            ],
+            [
+              1,
+              11,
+              28,
+              30
+            ],
+            [
+              0,
+              11,
+              27,
+              30
+            ],
+            [
+              1,
+              11,
+              28,
+              30
+            ],
+            [
+              0,
+              11,
+              27,
+              30
+            ],
+            [
+              3,
+              5,
+              26,
+              28
+            ],
+            [
+              3,
+              3,
+              26,
+              26
+            ],
+            [
+              3,
+              2,
+              26,
+              25
+            ],
+            [
+              2,
+              5,
+              26,
+              26
+            ],
+            [
+              2,
+              7,
+              26,
+              28
+            ]
+          ]
+        },
+        "3": {
+          "name": "Sleep",
+          "width": 24,
+          "height": 24,
+          "frames": 2,
+          "baseline": 21,
+          "scale": 3,
+          "bounds": [
+            [
+              0,
+              1,
+              23,
+              20
+            ],
+            [
+              0,
+              2,
+              22,
+              21
+            ]
+          ]
+        },
+        "5": {
+          "name": "Hurt",
+          "width": 48,
+          "height": 64,
+          "frames": 2,
+          "baseline": 33,
+          "scale": 3,
+          "bounds": [
+            [
+              14,
+              3,
+              36,
+              33
+            ],
+            [
+              14,
+              2,
+              36,
+              32
+            ]
+          ]
+        },
+        "6": {
+          "name": "Attack",
+          "width": 72,
+          "height": 80,
+          "frames": 10,
+          "baseline": 69,
+          "scale": 1,
+          "bounds": [
+            [
+              27,
+              22,
+              44,
+              44
+            ],
+            [
+              27,
+              21,
+              44,
+              43
+            ],
+            [
+              27,
+              25,
+              44,
+              46
+            ],
+            [
+              25,
+              33,
+              46,
+              55
+            ],
+            [
+              25,
+              39,
+              46,
+              61
+            ],
+            [
+              25,
+              47,
+              46,
+              69
+            ],
+            [
+              28,
+              47,
+              45,
+              68
+            ],
+            [
+              27,
+              47,
+              44,
+              68
+            ],
+            [
+              28,
+              47,
+              45,
+              68
+            ],
+            [
+              27,
+              31,
+              44,
+              52
+            ]
+          ]
+        },
+        "8": {
+          "name": "Hop",
+          "width": 32,
+          "height": 80,
+          "frames": 10,
+          "baseline": 50,
+          "scale": 2,
+          "bounds": [
+            [
+              7,
+              25,
+              24,
+              46
+            ],
+            [
+              7,
+              13,
+              24,
+              35
+            ],
+            [
+              7,
+              7,
+              24,
+              29
+            ],
+            [
+              7,
+              3,
+              24,
+              25
+            ],
+            [
+              7,
+              2,
+              24,
+              24
+            ],
+            [
+              7,
+              2,
+              24,
+              23
+            ],
+            [
+              6,
+              4,
+              25,
+              26
+            ],
+            [
+              6,
+              10,
+              25,
+              32
+            ],
+            [
+              6,
+              16,
+              25,
+              38
+            ],
+            [
+              6,
+              28,
+              25,
+              50
+            ]
+          ]
+        }
+      },
+      "missing_actions": [
+        4,
+        7,
+        9,
+        10,
+        11
+      ],
+      "fallback_action": 0
+    },
+    {
+      "dex": 12,
+      "name": "Butterfree",
+      "family": 10,
+      "binary": {
+        "path": "assets/p012.bin",
+        "url": "https://raw.githubusercontent.com/socquique/TamaPoke/a441be28270b6d48cc922454df11618fe04d1e45/tools/sdcard/mons/p012.bin",
+        "bytes": 171819,
+        "sha256": "c10ccef4df0f72cd5fa7af211fafd255db77ac177a7a7f0c7df9048688fd7199",
+        "verified_against_pinned_source": true
+      },
+      "credits": {
+        "path": "assets/Butterfree-credits.txt",
+        "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/72b906e7dae9a4c2f1477e7c538c8f2fd8c225a5/sprite/0012/credits.txt",
+        "bytes": 135,
+        "sha256": "8bf440ca74ce2ddb7f907216f15d8e73638fe3d18890b3fa670683380bac0717",
+        "verified_against_pinned_source": true
+      },
+      "actions": {
+        "0": {
+          "name": "Idle",
+          "width": 32,
+          "height": 56,
+          "frames": 4,
+          "baseline": 29,
+          "scale": 3,
+          "bounds": [
+            [
+              4,
+              6,
+              28,
+              29
+            ],
+            [
+              2,
+              7,
+              30,
+              28
+            ],
+            [
+              4,
+              4,
+              28,
+              27
+            ],
+            [
+              6,
+              3,
+              26,
+              28
+            ]
+          ]
+        },
+        "1": {
+          "name": "WalkLeft",
+          "width": 32,
+          "height": 56,
+          "frames": 12,
+          "baseline": 30,
+          "scale": 3,
+          "bounds": [
+            [
+              4,
+              4,
+              25,
+              28
+            ],
+            [
+              1,
+              4,
+              22,
+              30
+            ],
+            [
+              3,
+              6,
+              24,
+              30
+            ],
+            [
+              6,
+              6,
+              28,
+              30
+            ],
+            [
+              4,
+              5,
+              25,
+              29
+            ],
+            [
+              1,
+              3,
+              22,
+              29
+            ],
+            [
+              3,
+              3,
+              24,
+              27
+            ],
+            [
+              5,
+              3,
+              27,
+              27
+            ],
+            [
+              3,
+              4,
+              24,
+              28
+            ],
+            [
+              2,
+              4,
+              23,
+              30
+            ],
+            [
+              5,
+              5,
+              26,
+              29
+            ],
+            [
+              7,
+              4,
+              29,
+              28
+            ]
+          ]
+        },
+        "2": {
+          "name": "WalkRight",
+          "width": 32,
+          "height": 56,
+          "frames": 12,
+          "baseline": 30,
+          "scale": 3,
+          "bounds": [
+            [
+              8,
+              4,
+              29,
+              28
+            ],
+            [
+              11,
+              4,
+              32,
+              30
+            ],
+            [
+              9,
+              6,
+              30,
+              30
+            ],
+            [
+              5,
+              6,
+              27,
+              30
+            ],
+            [
+              8,
+              5,
+              29,
+              29
+            ],
+            [
+              11,
+              3,
+              32,
+              29
+            ],
+            [
+              9,
+              3,
+              30,
+              27
+            ],
+            [
+              6,
+              3,
+              28,
+              27
+            ],
+            [
+              9,
+              4,
+              30,
+              28
+            ],
+            [
+              10,
+              4,
+              31,
+              30
+            ],
+            [
+              7,
+              5,
+              28,
+              29
+            ],
+            [
+              4,
+              4,
+              26,
+              28
+            ]
+          ]
+        },
+        "3": {
+          "name": "Sleep",
+          "width": 32,
+          "height": 32,
+          "frames": 2,
+          "baseline": 24,
+          "scale": 3,
+          "bounds": [
+            [
+              0,
+              0,
+              27,
+              24
+            ],
+            [
+              0,
+              1,
+              27,
+              24
+            ]
+          ]
+        },
+        "5": {
+          "name": "Hurt",
+          "width": 56,
+          "height": 72,
+          "frames": 2,
+          "baseline": 33,
+          "scale": 2,
+          "bounds": [
+            [
+              12,
+              3,
+              44,
+              33
+            ],
+            [
+              12,
+              2,
+              44,
+              32
+            ]
+          ]
+        },
+        "6": {
+          "name": "Attack",
+          "width": 72,
+          "height": 80,
+          "frames": 14,
+          "baseline": 66,
+          "scale": 1,
+          "bounds": [
+            [
+              22,
+              19,
+              50,
+              40
+            ],
+            [
+              24,
+              13,
+              48,
+              36
+            ],
+            [
+              26,
+              10,
+              46,
+              35
+            ],
+            [
+              22,
+              14,
+              50,
+              35
+            ],
+            [
+              26,
+              10,
+              46,
+              35
+            ],
+            [
+              26,
+              16,
+              46,
+              41
+            ],
+            [
+              26,
+              20,
+              46,
+              45
+            ],
+            [
+              26,
+              26,
+              46,
+              51
+            ],
+            [
+              22,
+              45,
+              50,
+              66
+            ],
+            [
+              23,
+              45,
+              51,
+              66
+            ],
+            [
+              22,
+              45,
+              50,
+              66
+            ],
+            [
+              27,
+              41,
+              47,
+              66
+            ],
+            [
+              22,
+              34,
+              50,
+              55
+            ],
+            [
+              24,
+              24,
+              48,
+              47
+            ]
+          ]
+        },
+        "8": {
+          "name": "Hop",
+          "width": 32,
+          "height": 96,
+          "frames": 10,
+          "baseline": 53,
+          "scale": 2,
+          "bounds": [
+            [
+              4,
+              26,
+              28,
+              49
+            ],
+            [
+              2,
+              18,
+              30,
+              37
+            ],
+            [
+              2,
+              12,
+              30,
+              31
+            ],
+            [
+              2,
+              8,
+              30,
+              27
+            ],
+            [
+              2,
+              7,
+              30,
+              26
+            ],
+            [
+              1,
+              9,
+              31,
+              27
+            ],
+            [
+              1,
+              10,
+              31,
+              28
+            ],
+            [
+              1,
+              16,
+              31,
+              34
+            ],
+            [
+              1,
+              23,
+              31,
+              41
+            ],
+            [
+              4,
+              30,
+              28,
+              53
+            ]
+          ]
+        }
+      },
+      "missing_actions": [
+        4,
+        7,
+        9,
+        10,
+        11
+      ],
+      "fallback_action": 0
+    },
+    {
+      "dex": 13,
+      "name": "Weedle",
+      "family": 13,
+      "binary": {
+        "path": "assets/p013.bin",
+        "url": "https://raw.githubusercontent.com/socquique/TamaPoke/a441be28270b6d48cc922454df11618fe04d1e45/tools/sdcard/mons/p013.bin",
+        "bytes": 92287,
+        "sha256": "ff583e74e0e6fc5368a02dfe79a58c6bcf6f04ceabae8068e13eebe798f0336f",
+        "verified_against_pinned_source": true
+      },
+      "credits": {
+        "path": "assets/Weedle-credits.txt",
+        "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/72b906e7dae9a4c2f1477e7c538c8f2fd8c225a5/sprite/0013/credits.txt",
+        "bytes": 128,
+        "sha256": "77d3d4c7301ca66d7cede0604649516d7d191a8d2b4031f6455503c7c57baaf8",
+        "verified_against_pinned_source": true
+      },
+      "actions": {
+        "0": {
+          "name": "Idle",
+          "width": 32,
+          "height": 40,
+          "frames": 4,
+          "baseline": 25,
+          "scale": 3,
+          "bounds": [
+            [
+              10,
+              6,
+              21,
+              25
+            ],
+            [
+              10,
+              7,
+              21,
+              25
+            ],
+            [
+              10,
+              6,
+              21,
+              25
+            ],
+            [
+              10,
+              7,
+              21,
+              25
+            ]
+          ]
+        },
+        "1": {
+          "name": "WalkLeft",
+          "width": 32,
+          "height": 40,
+          "frames": 3,
+          "baseline": 25,
+          "scale": 3,
+          "bounds": [
+            [
+              3,
+              5,
+              25,
+              25
+            ],
+            [
+              3,
+              4,
+              25,
+              25
+            ],
+            [
+              2,
+              6,
+              24,
+              24
+            ]
+          ]
+        },
+        "2": {
+          "name": "WalkRight",
+          "width": 32,
+          "height": 40,
+          "frames": 3,
+          "baseline": 25,
+          "scale": 3,
+          "bounds": [
+            [
+              6,
+              5,
+              28,
+              25
+            ],
+            [
+              6,
+              4,
+              28,
+              25
+            ],
+            [
+              7,
+              6,
+              29,
+              24
+            ]
+          ]
+        },
+        "3": {
+          "name": "Sleep",
+          "width": 24,
+          "height": 32,
+          "frames": 2,
+          "baseline": 20,
+          "scale": 3,
+          "bounds": [
+            [
+              4,
+              3,
+              18,
+              20
+            ],
+            [
+              3,
+              4,
+              18,
+              20
+            ]
+          ]
+        },
+        "5": {
+          "name": "Hurt",
+          "width": 56,
+          "height": 64,
+          "frames": 2,
+          "baseline": 34,
+          "scale": 2,
+          "bounds": [
+            [
+              18,
+              4,
+              36,
+              34
+            ],
+            [
+              18,
+              3,
+              36,
+              33
+            ]
+          ]
+        },
+        "6": {
+          "name": "Attack",
+          "width": 64,
+          "height": 64,
+          "frames": 11,
+          "baseline": 59,
+          "scale": 1,
+          "bounds": [
+            [
+              26,
+              18,
+              37,
+              37
+            ],
+            [
+              26,
+              17,
+              37,
+              36
+            ],
+            [
+              26,
+              16,
+              37,
+              35
+            ],
+            [
+              26,
+              20,
+              37,
+              37
+            ],
+            [
+              26,
+              22,
+              37,
+              45
+            ],
+            [
+              26,
+              28,
+              37,
+              51
+            ],
+            [
+              26,
+              36,
+              37,
+              59
+            ],
+            [
+              27,
+              36,
+              38,
+              59
+            ],
+            [
+              26,
+              36,
+              37,
+              59
+            ],
+            [
+              27,
+              36,
+              38,
+              59
+            ],
+            [
+              26,
+              25,
+              37,
+              43
+            ]
+          ]
+        },
+        "8": {
+          "name": "Hop",
+          "width": 32,
+          "height": 80,
+          "frames": 10,
+          "baseline": 46,
+          "scale": 2,
+          "bounds": [
+            [
+              10,
+              28,
+              21,
+              45
+            ],
+            [
+              10,
+              16,
+              21,
+              35
+            ],
+            [
+              10,
+              10,
+              21,
+              29
+            ],
+            [
+              10,
+              6,
+              21,
+              25
+            ],
+            [
+              10,
+              5,
+              21,
+              24
+            ],
+            [
+              10,
+              3,
+              21,
+              26
+            ],
+            [
+              10,
+              4,
+              21,
+              27
+            ],
+            [
+              10,
+              8,
+              21,
+              31
+            ],
+            [
+              10,
+              14,
+              21,
+              37
+            ],
+            [
+              10,
+              23,
+              21,
+              46
+            ]
+          ]
+        }
+      },
+      "missing_actions": [
+        4,
+        7,
+        9,
+        10,
+        11
+      ],
+      "fallback_action": 0
+    },
+    {
+      "dex": 14,
+      "name": "Kakuna",
+      "family": 13,
+      "binary": {
+        "path": "assets/p014.bin",
+        "url": "https://raw.githubusercontent.com/socquique/TamaPoke/a441be28270b6d48cc922454df11618fe04d1e45/tools/sdcard/mons/p014.bin",
+        "bytes": 106507,
+        "sha256": "4e1ac6f31385c30042acf1af93940c016b64b9521f28561bad6dc9d901134098",
+        "verified_against_pinned_source": true
+      },
+      "credits": {
+        "path": "assets/Kakuna-credits.txt",
+        "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/72b906e7dae9a4c2f1477e7c538c8f2fd8c225a5/sprite/0014/credits.txt",
+        "bytes": 130,
+        "sha256": "f049fa651c26aa0a4cb5500671275460969bfd1ee68c9cb59da78bbe643dd50a",
+        "verified_against_pinned_source": true
+      },
+      "actions": {
+        "0": {
+          "name": "Idle",
+          "width": 24,
+          "height": 40,
+          "frames": 6,
+          "baseline": 24,
+          "scale": 3,
+          "bounds": [
+            [
+              5,
+              3,
+              19,
+              24
+            ],
+            [
+              5,
+              2,
+              19,
+              23
+            ],
+            [
+              5,
+              1,
+              19,
+              22
+            ],
+            [
+              5,
+              0,
+              19,
+              21
+            ],
+            [
+              5,
+              1,
+              19,
+              22
+            ],
+            [
+              5,
+              2,
+              19,
+              23
+            ]
+          ]
+        },
+        "1": {
+          "name": "WalkLeft",
+          "width": 24,
+          "height": 40,
+          "frames": 5,
+          "baseline": 25,
+          "scale": 3,
+          "bounds": [
+            [
+              4,
+              3,
+              19,
+              24
+            ],
+            [
+              4,
+              1,
+              19,
+              22
+            ],
+            [
+              4,
+              0,
+              19,
+              21
+            ],
+            [
+              4,
+              1,
+              19,
+              22
+            ],
+            [
+              3,
+              5,
+              18,
+              25
+            ]
+          ]
+        },
+        "2": {
+          "name": "WalkRight",
+          "width": 24,
+          "height": 40,
+          "frames": 5,
+          "baseline": 25,
+          "scale": 3,
+          "bounds": [
+            [
+              5,
+              3,
+              20,
+              24
+            ],
+            [
+              5,
+              1,
+              20,
+              22
+            ],
+            [
+              5,
+              0,
+              20,
+              21
+            ],
+            [
+              5,
+              1,
+              20,
+              22
+            ],
+            [
+              6,
+              5,
+              21,
+              25
+            ]
+          ]
+        },
+        "3": {
+          "name": "Sleep",
+          "width": 24,
+          "height": 40,
+          "frames": 2,
+          "baseline": 24,
+          "scale": 3,
+          "bounds": [
+            [
+              4,
+              2,
+              19,
+              23
+            ],
+            [
+              3,
+              4,
+              19,
+              24
+            ]
+          ]
+        },
+        "5": {
+          "name": "Hurt",
+          "width": 48,
+          "height": 56,
+          "frames": 2,
+          "baseline": 30,
+          "scale": 3,
+          "bounds": [
+            [
+              14,
+              4,
+              35,
+              30
+            ],
+            [
+              14,
+              3,
+              35,
+              29
+            ]
+          ]
+        },
+        "6": {
+          "name": "Attack",
+          "width": 64,
+          "height": 72,
+          "frames": 14,
+          "baseline": 60,
+          "scale": 1,
+          "bounds": [
+            [
+              29,
+              21,
+              44,
+              40
+            ],
+            [
+              25,
+              21,
+              39,
+              40
+            ],
+            [
+              20,
+              21,
+              35,
+              40
+            ],
+            [
+              25,
+              22,
+              39,
+              40
+            ],
+            [
+              29,
+              21,
+              44,
+              40
+            ],
+            [
+              25,
+              21,
+              39,
+              40
+            ],
+            [
+              25,
+              18,
+              39,
+              39
+            ],
+            [
+              25,
+              20,
+              39,
+              38
+            ],
+            [
+              25,
+              20,
+              39,
+              39
+            ],
+            [
+              22,
+              20,
+              42,
+              47
+            ],
+            [
+              22,
+              33,
+              42,
+              60
+            ],
+            [
+              26,
+              41,
+              40,
+              60
+            ],
+            [
+              25,
+              41,
+              39,
+              60
+            ],
+            [
+              26,
+              41,
+              40,
+              60
+            ]
+          ]
+        },
+        "8": {
+          "name": "Hop",
+          "width": 24,
+          "height": 80,
+          "frames": 10,
+          "baseline": 44,
+          "scale": 2,
+          "bounds": [
+            [
+              5,
+              23,
+              19,
+              44
+            ],
+            [
+              5,
+              16,
+              19,
+              34
+            ],
+            [
+              5,
+              10,
+              19,
+              28
+            ],
+            [
+              5,
+              6,
+              19,
+              24
+            ],
+            [
+              5,
+              5,
+              19,
+              23
+            ],
+            [
+              5,
+              2,
+              19,
+              21
+            ],
+            [
+              5,
+              3,
+              19,
+              22
+            ],
+            [
+              5,
+              7,
+              19,
+              26
+            ],
+            [
+              5,
+              13,
+              19,
+              32
+            ],
+            [
+              5,
+              25,
+              19,
+              44
+            ]
+          ]
+        }
+      },
+      "missing_actions": [
+        4,
+        7,
+        9,
+        10,
+        11
+      ],
+      "fallback_action": 0
+    },
+    {
+      "dex": 15,
+      "name": "Beedrill",
+      "family": 13,
+      "binary": {
+        "path": "assets/p015.bin",
+        "url": "https://raw.githubusercontent.com/socquique/TamaPoke/a441be28270b6d48cc922454df11618fe04d1e45/tools/sdcard/mons/p015.bin",
+        "bytes": 155673,
+        "sha256": "01b1fb5cc1e3d15b26b7bf24647dbec0fcacd195251317fcff8818028d492d69",
+        "verified_against_pinned_source": true
+      },
+      "credits": {
+        "path": "assets/Beedrill-credits.txt",
+        "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/72b906e7dae9a4c2f1477e7c538c8f2fd8c225a5/sprite/0015/credits.txt",
+        "bytes": 127,
+        "sha256": "1a9a06986a6895ec217513479bdf125d483c010624d63117aabad77cc2011dff",
+        "verified_against_pinned_source": true
+      },
+      "actions": {
+        "0": {
+          "name": "Idle",
+          "width": 32,
+          "height": 48,
+          "frames": 4,
+          "baseline": 28,
+          "scale": 3,
+          "bounds": [
+            [
+              4,
+              3,
+              27,
+              27
+            ],
+            [
+              4,
+              3,
+              27,
+              28
+            ],
+            [
+              4,
+              3,
+              27,
+              27
+            ],
+            [
+              3,
+              4,
+              28,
+              26
+            ]
+          ]
+        },
+        "1": {
+          "name": "WalkLeft",
+          "width": 32,
+          "height": 48,
+          "frames": 4,
+          "baseline": 28,
+          "scale": 3,
+          "bounds": [
+            [
+              2,
+              2,
+              27,
+              26
+            ],
+            [
+              3,
+              2,
+              27,
+              28
+            ],
+            [
+              2,
+              2,
+              27,
+              26
+            ],
+            [
+              3,
+              2,
+              26,
+              25
+            ]
+          ]
+        },
+        "2": {
+          "name": "WalkRight",
+          "width": 32,
+          "height": 48,
+          "frames": 4,
+          "baseline": 28,
+          "scale": 3,
+          "bounds": [
+            [
+              4,
+              2,
+              29,
+              26
+            ],
+            [
+              4,
+              2,
+              28,
+              28
+            ],
+            [
+              4,
+              2,
+              29,
+              26
+            ],
+            [
+              5,
+              2,
+              28,
+              25
+            ]
+          ]
+        },
+        "3": {
+          "name": "Sleep",
+          "width": 24,
+          "height": 56,
+          "frames": 6,
+          "baseline": 33,
+          "scale": 3,
+          "bounds": [
+            [
+              3,
+              4,
+              24,
+              32
+            ],
+            [
+              3,
+              3,
+              24,
+              31
+            ],
+            [
+              3,
+              2,
+              24,
+              30
+            ],
+            [
+              3,
+              3,
+              24,
+              31
+            ],
+            [
+              3,
+              4,
+              24,
+              32
+            ],
+            [
+              3,
+              5,
+              24,
+              33
+            ]
+          ]
+        },
+        "5": {
+          "name": "Hurt",
+          "width": 48,
+          "height": 64,
+          "frames": 2,
+          "baseline": 34,
+          "scale": 3,
+          "bounds": [
+            [
+              13,
+              6,
+              36,
+              34
+            ],
+            [
+              13,
+              5,
+              36,
+              33
+            ]
+          ]
+        },
+        "6": {
+          "name": "Attack",
+          "width": 64,
+          "height": 80,
+          "frames": 18,
+          "baseline": 66,
+          "scale": 1,
+          "bounds": [
+            [
+              19,
+              19,
+              44,
+              41
+            ],
+            [
+              19,
+              17,
+              44,
+              39
+            ],
+            [
+              19,
+              16,
+              44,
+              38
+            ],
+            [
+              20,
+              15,
+              43,
+              39
+            ],
+            [
+              20,
+              15,
+              43,
+              40
+            ],
+            [
+              20,
+              15,
+              43,
+              39
+            ],
+            [
+              19,
+              16,
+              44,
+              38
+            ],
+            [
+              20,
+              15,
+              43,
+              39
+            ],
+            [
+              20,
+              15,
+              43,
+              40
+            ],
+            [
+              20,
+              21,
+              43,
+              47
+            ],
+            [
+              20,
+              26,
+              43,
+              52
+            ],
+            [
+              20,
+              40,
+              43,
+              66
+            ],
+            [
+              21,
+              40,
+              44,
+              66
+            ],
+            [
+              20,
+              40,
+              43,
+              66
+            ],
+            [
+              21,
+              40,
+              44,
+              66
+            ],
+            [
+              20,
+              40,
+              43,
+              66
+            ],
+            [
+              19,
+              31,
+              44,
+              53
+            ],
+            [
+              19,
+              25,
+              44,
+              47
+            ]
+          ]
+        },
+        "8": {
+          "name": "Hop",
+          "width": 32,
+          "height": 96,
+          "frames": 10,
+          "baseline": 59,
+          "scale": 1,
+          "bounds": [
+            [
+              4,
+              27,
+              27,
+              51
+            ],
+            [
+              3,
+              18,
+              28,
+              40
+            ],
+            [
+              3,
+              12,
+              28,
+              34
+            ],
+            [
+              3,
+              8,
+              28,
+              30
+            ],
+            [
+              3,
+              7,
+              28,
+              29
+            ],
+            [
+              4,
+              6,
+              27,
+              32
+            ],
+            [
+              4,
+              7,
+              27,
+              33
+            ],
+            [
+              4,
+              11,
+              27,
+              37
+            ],
+            [
+              4,
+              17,
+              27,
+              43
+            ],
+            [
+              4,
+              33,
+              27,
+              59
+            ]
+          ]
+        }
+      },
+      "missing_actions": [
+        4,
+        7,
+        9,
+        10,
+        11
+      ],
+      "fallback_action": 0
+    },
+    {
+      "dex": 16,
+      "name": "Pidgey",
+      "family": 16,
+      "binary": {
+        "path": "assets/p016.bin",
+        "url": "https://raw.githubusercontent.com/socquique/TamaPoke/a441be28270b6d48cc922454df11618fe04d1e45/tools/sdcard/mons/p016.bin",
+        "bytes": 117585,
+        "sha256": "1c6252240cf66de01e5ea58fc4358f3e63bb36b5d8d79a7c5f9107f365ddb841",
+        "verified_against_pinned_source": true
+      },
+      "credits": {
+        "path": "assets/Pidgey-credits.txt",
+        "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/72b906e7dae9a4c2f1477e7c538c8f2fd8c225a5/sprite/0016/credits.txt",
+        "bytes": 562,
+        "sha256": "6481b0d0dc5fe5867e138f25a8f7fbe29e642f67bd14af1c258b46a7bcbdbcd0",
+        "verified_against_pinned_source": true
+      },
+      "actions": {
+        "0": {
+          "name": "Idle",
+          "width": 24,
+          "height": 40,
+          "frames": 5,
+          "baseline": 27,
+          "scale": 3,
+          "bounds": [
+            [
+              5,
+              10,
+              18,
+              27
+            ],
+            [
+              5,
+              6,
+              18,
+              24
+            ],
+            [
+              5,
+              5,
+              18,
+              23
+            ],
+            [
+              5,
+              6,
+              18,
+              24
+            ],
+            [
+              5,
+              10,
+              18,
+              27
+            ]
+          ]
+        },
+        "1": {
+          "name": "WalkLeft",
+          "width": 32,
+          "height": 32,
+          "frames": 5,
+          "baseline": 23,
+          "scale": 3,
+          "bounds": [
+            [
+              6,
+              5,
+              25,
+              23
+            ],
+            [
+              5,
+              2,
+              25,
+              22
+            ],
+            [
+              3,
+              0,
+              23,
+              20
+            ],
+            [
+              2,
+              7,
+              22,
+              22
+            ],
+            [
+              3,
+              8,
+              23,
+              23
+            ]
+          ]
+        },
+        "2": {
+          "name": "WalkRight",
+          "width": 32,
+          "height": 32,
+          "frames": 5,
+          "baseline": 23,
+          "scale": 3,
+          "bounds": [
+            [
+              7,
+              5,
+              26,
+              23
+            ],
+            [
+              7,
+              2,
+              27,
+              22
+            ],
+            [
+              9,
+              0,
+              29,
+              20
+            ],
+            [
+              10,
+              7,
+              30,
+              22
+            ],
+            [
+              9,
+              8,
+              29,
+              23
+            ]
+          ]
+        },
+        "3": {
+          "name": "Sleep",
+          "width": 24,
+          "height": 16,
+          "frames": 2,
+          "baseline": 14,
+          "scale": 3,
+          "bounds": [
+            [
+              3,
+              0,
+              19,
+              14
+            ],
+            [
+              3,
+              1,
+              19,
+              14
+            ]
+          ]
+        },
+        "4": {
+          "name": "Eat",
+          "width": 24,
+          "height": 24,
+          "frames": 4,
+          "baseline": 19,
+          "scale": 3,
+          "bounds": [
+            [
+              5,
+              1,
+              18,
+              19
+            ],
+            [
+              5,
+              4,
+              18,
+              19
+            ],
+            [
+              5,
+              1,
+              18,
+              19
+            ],
+            [
+              5,
+              4,
+              18,
+              19
+            ]
+          ]
+        },
+        "5": {
+          "name": "Hurt",
+          "width": 48,
+          "height": 48,
+          "frames": 2,
+          "baseline": 29,
+          "scale": 3,
+          "bounds": [
+            [
+              15,
+              4,
+              33,
+              29
+            ],
+            [
+              15,
+              3,
+              33,
+              28
+            ]
+          ]
+        },
+        "6": {
+          "name": "Attack",
+          "width": 64,
+          "height": 72,
+          "frames": 14,
+          "baseline": 62,
+          "scale": 1,
+          "bounds": [
+            [
+              23,
+              20,
+              40,
+              39
+            ],
+            [
+              21,
+              18,
+              42,
+              36
+            ],
+            [
+              23,
+              17,
+              40,
+              36
+            ],
+            [
+              21,
+              17,
+              42,
+              35
+            ],
+            [
+              20,
+              29,
+              43,
+              44
+            ],
+            [
+              20,
+              37,
+              43,
+              52
+            ],
+            [
+              20,
+              47,
+              43,
+              62
+            ],
+            [
+              21,
+              47,
+              44,
+              62
+            ],
+            [
+              20,
+              47,
+              43,
+              62
+            ],
+            [
+              21,
+              47,
+              44,
+              62
+            ],
+            [
+              20,
+              47,
+              43,
+              62
+            ],
+            [
+              21,
+              47,
+              44,
+              62
+            ],
+            [
+              21,
+              32,
+              42,
+              50
+            ],
+            [
+              21,
+              27,
+              42,
+              45
+            ]
+          ]
+        },
+        "7": {
+          "name": "Pose",
+          "width": 24,
+          "height": 24,
+          "frames": 3,
+          "baseline": 19,
+          "scale": 3,
+          "bounds": [
+            [
+              5,
+              4,
+              18,
+              19
+            ],
+            [
+              2,
+              1,
+              18,
+              19
+            ],
+            [
+              2,
+              1,
+              18,
+              19
+            ]
+          ]
+        },
+        "8": {
+          "name": "Hop",
+          "width": 24,
+          "height": 80,
+          "frames": 10,
+          "baseline": 48,
+          "scale": 2,
+          "bounds": [
+            [
+              5,
+              33,
+              18,
+              48
+            ],
+            [
+              3,
+              16,
+              20,
+              35
+            ],
+            [
+              3,
+              10,
+              20,
+              29
+            ],
+            [
+              3,
+              6,
+              20,
+              25
+            ],
+            [
+              3,
+              5,
+              20,
+              24
+            ],
+            [
+              1,
+              3,
+              22,
+              21
+            ],
+            [
+              1,
+              4,
+              22,
+              22
+            ],
+            [
+              1,
+              8,
+              22,
+              26
+            ],
+            [
+              1,
+              14,
+              22,
+              32
+            ],
+            [
+              5,
+              33,
+              18,
+              48
+            ]
+          ]
+        },
+        "9": {
+          "name": "Nod",
+          "width": 32,
+          "height": 24,
+          "frames": 3,
+          "baseline": 19,
+          "scale": 3,
+          "bounds": [
+            [
+              9,
+              2,
+              22,
+              19
+            ],
+            [
+              9,
+              4,
+              22,
+              19
+            ],
+            [
+              9,
+              2,
+              22,
+              19
+            ]
+          ]
+        },
+        "10": {
+          "name": "DeepBreath",
+          "width": 24,
+          "height": 24,
+          "frames": 9,
+          "baseline": 19,
+          "scale": 3,
+          "bounds": [
+            [
+              5,
+              4,
+              18,
+              19
+            ],
+            [
+              5,
+              1,
+              18,
+              19
+            ],
+            [
+              4,
+              1,
+              17,
+              19
+            ],
+            [
+              5,
+              1,
+              18,
+              19
+            ],
+            [
+              4,
+              1,
+              17,
+              19
+            ],
+            [
+              5,
+              1,
+              18,
+              19
+            ],
+            [
+              4,
+              1,
+              17,
+              19
+            ],
+            [
+              5,
+              1,
+              18,
+              19
+            ],
+            [
+              5,
+              2,
+              18,
+              19
+            ]
+          ]
+        },
+        "11": {
+          "name": "Sit",
+          "width": 24,
+          "height": 24,
+          "frames": 3,
+          "baseline": 20,
+          "scale": 3,
+          "bounds": [
+            [
+              5,
+              0,
+              18,
+              18
+            ],
+            [
+              5,
+              1,
+              18,
+              19
+            ],
+            [
+              5,
+              4,
+              18,
+              20
+            ]
+          ]
+        }
+      },
+      "missing_actions": [],
+      "fallback_action": 0
+    },
+    {
+      "dex": 17,
+      "name": "Pidgeotto",
+      "family": 16,
+      "binary": {
+        "path": "assets/p017.bin",
+        "url": "https://raw.githubusercontent.com/socquique/TamaPoke/a441be28270b6d48cc922454df11618fe04d1e45/tools/sdcard/mons/p017.bin",
+        "bytes": 124045,
+        "sha256": "dea95bbac61fa583679abc8a25bef53b6d64dd169524c6ec4a6eae4d14d882b3",
+        "verified_against_pinned_source": true
+      },
+      "credits": {
+        "path": "assets/Pidgeotto-credits.txt",
+        "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/72b906e7dae9a4c2f1477e7c538c8f2fd8c225a5/sprite/0017/credits.txt",
+        "bytes": 135,
+        "sha256": "7a6f0a9716dfa4cfb66b16cfae4354f20986d2df3490744d887f3ffbb8b5b9f8",
+        "verified_against_pinned_source": true
+      },
+      "actions": {
+        "0": {
+          "name": "Idle",
+          "width": 32,
+          "height": 48,
+          "frames": 4,
+          "baseline": 30,
+          "scale": 3,
+          "bounds": [
+            [
+              7,
+              8,
+              24,
+              30
+            ],
+            [
+              7,
+              6,
+              24,
+              28
+            ],
+            [
+              7,
+              5,
+              24,
+              27
+            ],
+            [
+              7,
+              6,
+              24,
+              28
+            ]
+          ]
+        },
+        "1": {
+          "name": "WalkLeft",
+          "width": 32,
+          "height": 40,
+          "frames": 4,
+          "baseline": 26,
+          "scale": 3,
+          "bounds": [
+            [
+              3,
+              4,
+              27,
+              26
+            ],
+            [
+              2,
+              5,
+              28,
+              26
+            ],
+            [
+              3,
+              4,
+              27,
+              26
+            ],
+            [
+              2,
+              5,
+              27,
+              26
+            ]
+          ]
+        },
+        "2": {
+          "name": "WalkRight",
+          "width": 32,
+          "height": 40,
+          "frames": 4,
+          "baseline": 26,
+          "scale": 3,
+          "bounds": [
+            [
+              4,
+              4,
+              28,
+              26
+            ],
+            [
+              3,
+              5,
+              29,
+              26
+            ],
+            [
+              4,
+              4,
+              28,
+              26
+            ],
+            [
+              4,
+              5,
+              29,
+              26
+            ]
+          ]
+        },
+        "3": {
+          "name": "Sleep",
+          "width": 24,
+          "height": 32,
+          "frames": 2,
+          "baseline": 22,
+          "scale": 3,
+          "bounds": [
+            [
+              2,
+              1,
+              23,
+              22
+            ],
+            [
+              2,
+              2,
+              23,
+              22
+            ]
+          ]
+        },
+        "5": {
+          "name": "Hurt",
+          "width": 48,
+          "height": 64,
+          "frames": 2,
+          "baseline": 36,
+          "scale": 3,
+          "bounds": [
+            [
+              9,
+              4,
+              39,
+              36
+            ],
+            [
+              9,
+              3,
+              39,
+              35
+            ]
+          ]
+        },
+        "6": {
+          "name": "Attack",
+          "width": 64,
+          "height": 80,
+          "frames": 14,
+          "baseline": 66,
+          "scale": 1,
+          "bounds": [
+            [
+              21,
+              22,
+              42,
+              45
+            ],
+            [
+              18,
+              19,
+              45,
+              42
+            ],
+            [
+              21,
+              19,
+              42,
+              42
+            ],
+            [
+              18,
+              18,
+              45,
+              41
+            ],
+            [
+              18,
+              26,
+              45,
+              48
+            ],
+            [
+              18,
+              34,
+              45,
+              56
+            ],
+            [
+              18,
+              44,
+              45,
+              66
+            ],
+            [
+              19,
+              44,
+              46,
+              66
+            ],
+            [
+              18,
+              44,
+              45,
+              66
+            ],
+            [
+              19,
+              44,
+              46,
+              66
+            ],
+            [
+              18,
+              44,
+              45,
+              66
+            ],
+            [
+              19,
+              44,
+              46,
+              66
+            ],
+            [
+              18,
+              33,
+              45,
+              56
+            ],
+            [
+              18,
+              28,
+              45,
+              51
+            ]
+          ]
+        },
+        "8": {
+          "name": "Hop",
+          "width": 32,
+          "height": 88,
+          "frames": 10,
+          "baseline": 50,
+          "scale": 2,
+          "bounds": [
+            [
+              7,
+              28,
+              24,
+              50
+            ],
+            [
+              5,
+              18,
+              26,
+              41
+            ],
+            [
+              5,
+              12,
+              26,
+              35
+            ],
+            [
+              5,
+              8,
+              26,
+              31
+            ],
+            [
+              5,
+              7,
+              26,
+              30
+            ],
+            [
+              2,
+              4,
+              29,
+              27
+            ],
+            [
+              2,
+              5,
+              29,
+              28
+            ],
+            [
+              2,
+              9,
+              29,
+              32
+            ],
+            [
+              2,
+              15,
+              29,
+              38
+            ],
+            [
+              7,
+              28,
+              24,
+              50
+            ]
+          ]
+        }
+      },
+      "missing_actions": [
+        4,
+        7,
+        9,
+        10,
+        11
+      ],
+      "fallback_action": 0
+    },
+    {
+      "dex": 18,
+      "name": "Pidgeot",
+      "family": 16,
+      "binary": {
+        "path": "assets/p018.bin",
+        "url": "https://raw.githubusercontent.com/socquique/TamaPoke/a441be28270b6d48cc922454df11618fe04d1e45/tools/sdcard/mons/p018.bin",
+        "bytes": 128529,
+        "sha256": "43402b5d44c626c81e78af7306bb52d95a612fa85f6c4176868fde52f11c7b26",
+        "verified_against_pinned_source": true
+      },
+      "credits": {
+        "path": "assets/Pidgeot-credits.txt",
+        "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/72b906e7dae9a4c2f1477e7c538c8f2fd8c225a5/sprite/0018/credits.txt",
+        "bytes": 135,
+        "sha256": "93e2662ad74a1803c0b00082b078fbeae092478d7ac23694713dbfa8075799b0",
+        "verified_against_pinned_source": true
+      },
+      "actions": {
+        "0": {
+          "name": "Idle",
+          "width": 32,
+          "height": 48,
+          "frames": 4,
+          "baseline": 30,
+          "scale": 3,
+          "bounds": [
+            [
+              7,
+              6,
+              24,
+              30
+            ],
+            [
+              7,
+              4,
+              24,
+              28
+            ],
+            [
+              7,
+              3,
+              24,
+              27
+            ],
+            [
+              7,
+              4,
+              24,
+              28
+            ]
+          ]
+        },
+        "1": {
+          "name": "WalkLeft",
+          "width": 32,
+          "height": 40,
+          "frames": 4,
+          "baseline": 26,
+          "scale": 3,
+          "bounds": [
+            [
+              3,
+              2,
+              29,
+              26
+            ],
+            [
+              2,
+              3,
+              28,
+              26
+            ],
+            [
+              3,
+              2,
+              29,
+              26
+            ],
+            [
+              2,
+              3,
+              28,
+              26
+            ]
+          ]
+        },
+        "2": {
+          "name": "WalkRight",
+          "width": 32,
+          "height": 40,
+          "frames": 4,
+          "baseline": 26,
+          "scale": 3,
+          "bounds": [
+            [
+              2,
+              2,
+              28,
+              26
+            ],
+            [
+              3,
+              3,
+              29,
+              26
+            ],
+            [
+              2,
+              2,
+              28,
+              26
+            ],
+            [
+              3,
+              3,
+              29,
+              26
+            ]
+          ]
+        },
+        "3": {
+          "name": "Sleep",
+          "width": 24,
+          "height": 32,
+          "frames": 2,
+          "baseline": 22,
+          "scale": 3,
+          "bounds": [
+            [
+              0,
+              0,
+              22,
+              22
+            ],
+            [
+              0,
+              2,
+              22,
+              22
+            ]
+          ]
+        },
+        "5": {
+          "name": "Hurt",
+          "width": 56,
+          "height": 64,
+          "frames": 2,
+          "baseline": 34,
+          "scale": 2,
+          "bounds": [
+            [
+              13,
+              2,
+              44,
+              34
+            ],
+            [
+              13,
+              1,
+              44,
+              33
+            ]
+          ]
+        },
+        "6": {
+          "name": "Attack",
+          "width": 72,
+          "height": 72,
+          "frames": 14,
+          "baseline": 62,
+          "scale": 1,
+          "bounds": [
+            [
+              24,
+              16,
+              47,
+              40
+            ],
+            [
+              21,
+              12,
+              50,
+              37
+            ],
+            [
+              24,
+              13,
+              47,
+              37
+            ],
+            [
+              21,
+              11,
+              50,
+              36
+            ],
+            [
+              20,
+              22,
+              51,
+              44
+            ],
+            [
+              20,
+              30,
+              51,
+              52
+            ],
+            [
+              20,
+              40,
+              51,
+              62
+            ],
+            [
+              21,
+              40,
+              52,
+              62
+            ],
+            [
+              20,
+              40,
+              51,
+              62
+            ],
+            [
+              21,
+              40,
+              52,
+              62
+            ],
+            [
+              20,
+              40,
+              51,
+              62
+            ],
+            [
+              21,
+              40,
+              52,
+              62
+            ],
+            [
+              21,
+              26,
+              50,
+              51
+            ],
+            [
+              21,
+              21,
+              50,
+              46
+            ]
+          ]
+        },
+        "8": {
+          "name": "Hop",
+          "width": 32,
+          "height": 96,
+          "frames": 10,
+          "baseline": 54,
+          "scale": 2,
+          "bounds": [
+            [
+              7,
+              30,
+              24,
+              54
+            ],
+            [
+              4,
+              20,
+              27,
+              44
+            ],
+            [
+              4,
+              14,
+              27,
+              38
+            ],
+            [
+              4,
+              10,
+              27,
+              34
+            ],
+            [
+              4,
+              9,
+              27,
+              33
+            ],
+            [
+              1,
+              5,
+              30,
+              30
+            ],
+            [
+              1,
+              6,
+              30,
+              31
+            ],
+            [
+              1,
+              10,
+              30,
+              35
+            ],
+            [
+              1,
+              16,
+              30,
+              41
+            ],
+            [
+              7,
+              30,
+              24,
+              54
+            ]
+          ]
+        }
+      },
+      "missing_actions": [
+        4,
+        7,
+        9,
+        10,
+        11
+      ],
+      "fallback_action": 0
+    },
+    {
+      "dex": 25,
+      "name": "Pikachu",
+      "family": 25,
+      "binary": {
+        "path": "assets/p025.bin",
+        "url": "https://raw.githubusercontent.com/socquique/TamaPoke/a441be28270b6d48cc922454df11618fe04d1e45/tools/sdcard/mons/p025.bin",
+        "bytes": 159043,
+        "sha256": "fe5b34f8923dc18b00b7404bbbe90f7eff1749fdc985ad66ee4317e5c9d0b0db",
+        "verified_against_pinned_source": true
+      },
+      "credits": {
+        "path": "assets/Pikachu-credits.txt",
+        "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/72b906e7dae9a4c2f1477e7c538c8f2fd8c225a5/sprite/0025/credits.txt",
+        "bytes": 287,
+        "sha256": "e5868696fdb34c89de896f1b6b0c4e7c874281ce8de8e1853186e44b337860e9",
+        "verified_against_pinned_source": true
+      },
+      "actions": {
+        "0": {
+          "name": "Idle",
+          "width": 40,
+          "height": 56,
+          "frames": 6,
+          "baseline": 33,
+          "scale": 3,
+          "bounds": [
+            [
+              12,
+              8,
+              31,
+              33
+            ],
+            [
+              11,
+              5,
+              28,
+              27
+            ],
+            [
+              11,
+              4,
+              28,
+              26
+            ],
+            [
+              11,
+              3,
+              28,
+              25
+            ],
+            [
+              11,
+              4,
+              28,
+              26
+            ],
+            [
+              11,
+              5,
+              28,
+              27
+            ]
+          ]
+        },
+        "1": {
+          "name": "WalkLeft",
+          "width": 32,
+          "height": 40,
+          "frames": 4,
+          "baseline": 26,
+          "scale": 3,
+          "bounds": [
+            [
+              8,
+              2,
+              30,
+              26
+            ],
+            [
+              8,
+              4,
+              29,
+              26
+            ],
+            [
+              8,
+              2,
+              30,
+              26
+            ],
+            [
+              8,
+              2,
+              29,
+              26
+            ]
+          ]
+        },
+        "2": {
+          "name": "WalkRight",
+          "width": 32,
+          "height": 40,
+          "frames": 4,
+          "baseline": 26,
+          "scale": 3,
+          "bounds": [
+            [
+              2,
+              2,
+              24,
+              26
+            ],
+            [
+              3,
+              4,
+              24,
+              26
+            ],
+            [
+              2,
+              2,
+              24,
+              26
+            ],
+            [
+              3,
+              2,
+              24,
+              26
+            ]
+          ]
+        },
+        "3": {
+          "name": "Sleep",
+          "width": 32,
+          "height": 40,
+          "frames": 2,
+          "baseline": 27,
+          "scale": 3,
+          "bounds": [
+            [
+              8,
+              3,
+              32,
+              27
+            ],
+            [
+              8,
+              3,
+              32,
+              27
+            ]
+          ]
+        },
+        "4": {
+          "name": "Eat",
+          "width": 24,
+          "height": 48,
+          "frames": 4,
+          "baseline": 29,
+          "scale": 3,
+          "bounds": [
+            [
+              3,
+              3,
+              23,
+              29
+            ],
+            [
+              3,
+              5,
+              24,
+              29
+            ],
+            [
+              3,
+              3,
+              23,
+              29
+            ],
+            [
+              2,
+              3,
+              22,
+              29
+            ]
+          ]
+        },
+        "5": {
+          "name": "Hurt",
+          "width": 48,
+          "height": 64,
+          "frames": 2,
+          "baseline": 33,
+          "scale": 3,
+          "bounds": [
+            [
+              14,
+              3,
+              35,
+              33
+            ],
+            [
+              14,
+              2,
+              35,
+              32
+            ]
+          ]
+        },
+        "6": {
+          "name": "Attack",
+          "width": 80,
+          "height": 80,
+          "frames": 10,
+          "baseline": 65,
+          "scale": 1,
+          "bounds": [
+            [
+              32,
+              19,
+              51,
+              44
+            ],
+            [
+              32,
+              18,
+              51,
+              43
+            ],
+            [
+              29,
+              20,
+              48,
+              44
+            ],
+            [
+              31,
+              23,
+              48,
+              45
+            ],
+            [
+              31,
+              29,
+              48,
+              51
+            ],
+            [
+              31,
+              43,
+              48,
+              65
+            ],
+            [
+              32,
+              43,
+              49,
+              65
+            ],
+            [
+              31,
+              43,
+              48,
+              65
+            ],
+            [
+              32,
+              43,
+              49,
+              65
+            ],
+            [
+              32,
+              26,
+              51,
+              51
+            ]
+          ]
+        },
+        "7": {
+          "name": "Pose",
+          "width": 32,
+          "height": 40,
+          "frames": 3,
+          "baseline": 26,
+          "scale": 3,
+          "bounds": [
+            [
+              7,
+              1,
+              30,
+              26
+            ],
+            [
+              5,
+              0,
+              26,
+              26
+            ],
+            [
+              6,
+              0,
+              26,
+              26
+            ]
+          ]
+        },
+        "8": {
+          "name": "Hop",
+          "width": 40,
+          "height": 88,
+          "frames": 10,
+          "baseline": 49,
+          "scale": 2,
+          "bounds": [
+            [
+              12,
+              24,
+              31,
+              49
+            ],
+            [
+              9,
+              12,
+              28,
+              36
+            ],
+            [
+              9,
+              6,
+              28,
+              30
+            ],
+            [
+              11,
+              3,
+              28,
+              25
+            ],
+            [
+              11,
+              2,
+              28,
+              24
+            ],
+            [
+              11,
+              0,
+              28,
+              22
+            ],
+            [
+              11,
+              1,
+              28,
+              23
+            ],
+            [
+              11,
+              5,
+              28,
+              27
+            ],
+            [
+              11,
+              11,
+              28,
+              33
+            ],
+            [
+              12,
+              24,
+              31,
+              49
+            ]
+          ]
+        },
+        "9": {
+          "name": "Nod",
+          "width": 32,
+          "height": 48,
+          "frames": 3,
+          "baseline": 29,
+          "scale": 3,
+          "bounds": [
+            [
+              8,
+              4,
+              27,
+              29
+            ],
+            [
+              7,
+              2,
+              27,
+              29
+            ],
+            [
+              8,
+              4,
+              27,
+              29
+            ]
+          ]
+        },
+        "10": {
+          "name": "DeepBreath",
+          "width": 24,
+          "height": 48,
+          "frames": 9,
+          "baseline": 29,
+          "scale": 3,
+          "bounds": [
+            [
+              4,
+              3,
+              20,
+              29
+            ],
+            [
+              1,
+              4,
+              21,
+              29
+            ],
+            [
+              0,
+              4,
+              20,
+              29
+            ],
+            [
+              1,
+              4,
+              21,
+              29
+            ],
+            [
+              0,
+              4,
+              20,
+              29
+            ],
+            [
+              1,
+              4,
+              21,
+              29
+            ],
+            [
+              0,
+              4,
+              20,
+              29
+            ],
+            [
+              1,
+              4,
+              21,
+              29
+            ],
+            [
+              4,
+              4,
+              23,
+              29
+            ]
+          ]
+        },
+        "11": {
+          "name": "Sit",
+          "width": 32,
+          "height": 40,
+          "frames": 3,
+          "baseline": 31,
+          "scale": 3,
+          "bounds": [
+            [
+              3,
+              2,
+              24,
+              26
+            ],
+            [
+              2,
+              6,
+              26,
+              28
+            ],
+            [
+              1,
+              10,
+              26,
+              31
+            ]
+          ]
+        }
+      },
+      "missing_actions": [],
+      "fallback_action": 0
+    },
+    {
+      "dex": 26,
+      "name": "Raichu",
+      "family": 25,
+      "binary": {
+        "path": "assets/p026.bin",
+        "url": "https://raw.githubusercontent.com/socquique/TamaPoke/a441be28270b6d48cc922454df11618fe04d1e45/tools/sdcard/mons/p026.bin",
+        "bytes": 165451,
+        "sha256": "082bc8d6899d4da9ab9079b1048b6155d6ee4983bccc7a2a3969b8408c569caf",
+        "verified_against_pinned_source": true
+      },
+      "credits": {
+        "path": "assets/Raichu-credits.txt",
+        "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/72b906e7dae9a4c2f1477e7c538c8f2fd8c225a5/sprite/0026/credits.txt",
+        "bytes": 438,
+        "sha256": "08c60c70039e35d247d06e181bc9f800bd932c518faf085741f1174bde12927a",
+        "verified_against_pinned_source": true
+      },
+      "actions": {
+        "0": {
+          "name": "Idle",
+          "width": 40,
+          "height": 56,
+          "frames": 6,
+          "baseline": 34,
+          "scale": 3,
+          "bounds": [
+            [
+              4,
+              8,
+              33,
+              34
+            ],
+            [
+              4,
+              7,
+              32,
+              32
+            ],
+            [
+              4,
+              6,
+              32,
+              31
+            ],
+            [
+              4,
+              4,
+              33,
+              30
+            ],
+            [
+              6,
+              6,
+              32,
+              31
+            ],
+            [
+              6,
+              7,
+              32,
+              32
+            ]
+          ]
+        },
+        "1": {
+          "name": "WalkLeft",
+          "width": 40,
+          "height": 48,
+          "frames": 4,
+          "baseline": 31,
+          "scale": 3,
+          "bounds": [
+            [
+              11,
+              2,
+              36,
+              30
+            ],
+            [
+              10,
+              4,
+              35,
+              31
+            ],
+            [
+              11,
+              2,
+              36,
+              30
+            ],
+            [
+              10,
+              3,
+              36,
+              30
+            ]
+          ]
+        },
+        "2": {
+          "name": "WalkRight",
+          "width": 40,
+          "height": 48,
+          "frames": 4,
+          "baseline": 32,
+          "scale": 3,
+          "bounds": [
+            [
+              4,
+              2,
+              29,
+              30
+            ],
+            [
+              5,
+              3,
+              30,
+              32
+            ],
+            [
+              4,
+              2,
+              29,
+              30
+            ],
+            [
+              4,
+              4,
+              30,
+              31
+            ]
+          ]
+        },
+        "3": {
+          "name": "Sleep",
+          "width": 32,
+          "height": 40,
+          "frames": 2,
+          "baseline": 29,
+          "scale": 3,
+          "bounds": [
+            [
+              5,
+              1,
+              31,
+              29
+            ],
+            [
+              5,
+              2,
+              31,
+              29
+            ]
+          ]
+        },
+        "4": {
+          "name": "Eat",
+          "width": 32,
+          "height": 48,
+          "frames": 4,
+          "baseline": 30,
+          "scale": 3,
+          "bounds": [
+            [
+              0,
+              4,
+              29,
+              30
+            ],
+            [
+              0,
+              3,
+              29,
+              30
+            ],
+            [
+              0,
+              4,
+              29,
+              30
+            ],
+            [
+              0,
+              3,
+              27,
+              30
+            ]
+          ]
+        },
+        "5": {
+          "name": "Hurt",
+          "width": 56,
+          "height": 64,
+          "frames": 2,
+          "baseline": 35,
+          "scale": 2,
+          "bounds": [
+            [
+              11,
+              4,
+              40,
+              35
+            ],
+            [
+              11,
+              3,
+              40,
+              34
+            ]
+          ]
+        },
+        "6": {
+          "name": "Attack",
+          "width": 72,
+          "height": 80,
+          "frames": 10,
+          "baseline": 67,
+          "scale": 1,
+          "bounds": [
+            [
+              20,
+              19,
+              49,
+              45
+            ],
+            [
+              20,
+              18,
+              49,
+              44
+            ],
+            [
+              20,
+              23,
+              48,
+              48
+            ],
+            [
+              20,
+              22,
+              48,
+              47
+            ],
+            [
+              20,
+              29,
+              48,
+              54
+            ],
+            [
+              20,
+              42,
+              48,
+              67
+            ],
+            [
+              21,
+              42,
+              49,
+              67
+            ],
+            [
+              20,
+              42,
+              48,
+              67
+            ],
+            [
+              21,
+              42,
+              49,
+              67
+            ],
+            [
+              20,
+              26,
+              49,
+              52
+            ]
+          ]
+        },
+        "7": {
+          "name": "Pose",
+          "width": 32,
+          "height": 48,
+          "frames": 3,
+          "baseline": 33,
+          "scale": 3,
+          "bounds": [
+            [
+              2,
+              7,
+              28,
+              33
+            ],
+            [
+              0,
+              3,
+              30,
+              30
+            ],
+            [
+              0,
+              3,
+              30,
+              30
+            ]
+          ]
+        },
+        "8": {
+          "name": "Hop",
+          "width": 40,
+          "height": 96,
+          "frames": 10,
+          "baseline": 54,
+          "scale": 2,
+          "bounds": [
+            [
+              4,
+              28,
+              33,
+              54
+            ],
+            [
+              4,
+              20,
+              33,
+              44
+            ],
+            [
+              4,
+              14,
+              33,
+              38
+            ],
+            [
+              4,
+              10,
+              33,
+              34
+            ],
+            [
+              4,
+              9,
+              33,
+              33
+            ],
+            [
+              4,
+              4,
+              32,
+              29
+            ],
+            [
+              4,
+              5,
+              32,
+              30
+            ],
+            [
+              4,
+              9,
+              32,
+              34
+            ],
+            [
+              4,
+              15,
+              32,
+              40
+            ],
+            [
+              4,
+              28,
+              33,
+              54
+            ]
+          ]
+        },
+        "9": {
+          "name": "Nod",
+          "width": 32,
+          "height": 48,
+          "frames": 3,
+          "baseline": 30,
+          "scale": 3,
+          "bounds": [
+            [
+              0,
+              4,
+              29,
+              30
+            ],
+            [
+              0,
+              7,
+              29,
+              30
+            ],
+            [
+              0,
+              4,
+              29,
+              30
+            ]
+          ]
+        },
+        "10": {
+          "name": "DeepBreath",
+          "width": 32,
+          "height": 40,
+          "frames": 9,
+          "baseline": 26,
+          "scale": 3,
+          "bounds": [
+            [
+              0,
+              4,
+              28,
+              26
+            ],
+            [
+              1,
+              2,
+              29,
+              26
+            ],
+            [
+              0,
+              2,
+              28,
+              26
+            ],
+            [
+              1,
+              2,
+              29,
+              26
+            ],
+            [
+              0,
+              2,
+              28,
+              26
+            ],
+            [
+              1,
+              2,
+              29,
+              26
+            ],
+            [
+              0,
+              2,
+              28,
+              26
+            ],
+            [
+              1,
+              2,
+              29,
+              26
+            ],
+            [
+              0,
+              0,
+              29,
+              26
+            ]
+          ]
+        },
+        "11": {
+          "name": "Sit",
+          "width": 32,
+          "height": 40,
+          "frames": 3,
+          "baseline": 33,
+          "scale": 3,
+          "bounds": [
+            [
+              2,
+              2,
+              32,
+              29
+            ],
+            [
+              2,
+              5,
+              32,
+              30
+            ],
+            [
+              1,
+              7,
+              32,
+              33
+            ]
+          ]
+        }
+      },
+      "missing_actions": [],
+      "fallback_action": 0
+    },
+    {
+      "dex": 92,
+      "name": "Gastly",
+      "family": 92,
+      "binary": {
+        "path": "assets/p092.bin",
+        "url": "https://raw.githubusercontent.com/socquique/TamaPoke/a441be28270b6d48cc922454df11618fe04d1e45/tools/sdcard/mons/p092.bin",
+        "bytes": 224435,
+        "sha256": "15450be197643b3ab7a8c9ca3c42da071945891cb006892fd809a3ed8d60a042",
+        "verified_against_pinned_source": true
+      },
+      "credits": {
+        "path": "assets/Gastly-credits.txt",
+        "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/72b906e7dae9a4c2f1477e7c538c8f2fd8c225a5/sprite/0092/credits.txt",
+        "bytes": 129,
+        "sha256": "7c23ffa99b6376d5650df4b47ba248844e4dd93046b09cef19c021d99a1dacca",
+        "verified_against_pinned_source": true
+      },
+      "actions": {
+        "0": {
+          "name": "Idle",
+          "width": 48,
+          "height": 56,
+          "frames": 6,
+          "baseline": 31,
+          "scale": 3,
+          "bounds": [
+            [
+              11,
+              2,
+              36,
+              30
+            ],
+            [
+              12,
+              1,
+              38,
+              31
+            ],
+            [
+              11,
+              0,
+              37,
+              30
+            ],
+            [
+              11,
+              2,
+              36,
+              30
+            ],
+            [
+              10,
+              1,
+              36,
+              31
+            ],
+            [
+              9,
+              0,
+              35,
+              30
+            ]
+          ]
+        },
+        "1": {
+          "name": "WalkLeft",
+          "width": 48,
+          "height": 64,
+          "frames": 12,
+          "baseline": 38,
+          "scale": 2,
+          "bounds": [
+            [
+              15,
+              7,
+              44,
+              35
+            ],
+            [
+              15,
+              7,
+              46,
+              34
+            ],
+            [
+              15,
+              4,
+              46,
+              34
+            ],
+            [
+              15,
+              4,
+              44,
+              32
+            ],
+            [
+              15,
+              6,
+              46,
+              33
+            ],
+            [
+              15,
+              5,
+              46,
+              35
+            ],
+            [
+              15,
+              7,
+              44,
+              35
+            ],
+            [
+              15,
+              9,
+              46,
+              36
+            ],
+            [
+              15,
+              8,
+              46,
+              38
+            ],
+            [
+              15,
+              10,
+              44,
+              38
+            ],
+            [
+              15,
+              10,
+              46,
+              37
+            ],
+            [
+              15,
+              7,
+              46,
+              37
+            ]
+          ]
+        },
+        "2": {
+          "name": "WalkRight",
+          "width": 48,
+          "height": 64,
+          "frames": 12,
+          "baseline": 38,
+          "scale": 2,
+          "bounds": [
+            [
+              4,
+              7,
+              33,
+              35
+            ],
+            [
+              2,
+              7,
+              33,
+              34
+            ],
+            [
+              2,
+              4,
+              33,
+              34
+            ],
+            [
+              4,
+              4,
+              33,
+              32
+            ],
+            [
+              2,
+              6,
+              33,
+              33
+            ],
+            [
+              2,
+              5,
+              33,
+              35
+            ],
+            [
+              4,
+              7,
+              33,
+              35
+            ],
+            [
+              2,
+              9,
+              33,
+              36
+            ],
+            [
+              2,
+              8,
+              33,
+              38
+            ],
+            [
+              4,
+              10,
+              33,
+              38
+            ],
+            [
+              2,
+              10,
+              33,
+              37
+            ],
+            [
+              2,
+              7,
+              33,
+              37
+            ]
+          ]
+        },
+        "3": {
+          "name": "Sleep",
+          "width": 24,
+          "height": 56,
+          "frames": 8,
+          "baseline": 31,
+          "scale": 3,
+          "bounds": [
+            [
+              0,
+              4,
+              24,
+              30
+            ],
+            [
+              0,
+              3,
+              24,
+              29
+            ],
+            [
+              0,
+              2,
+              24,
+              28
+            ],
+            [
+              0,
+              2,
+              24,
+              27
+            ],
+            [
+              0,
+              3,
+              24,
+              28
+            ],
+            [
+              0,
+              4,
+              24,
+              29
+            ],
+            [
+              0,
+              5,
+              24,
+              30
+            ],
+            [
+              0,
+              5,
+              24,
+              31
+            ]
+          ]
+        },
+        "5": {
+          "name": "Hurt",
+          "width": 56,
+          "height": 64,
+          "frames": 2,
+          "baseline": 32,
+          "scale": 2,
+          "bounds": [
+            [
+              15,
+              1,
+              46,
+              32
+            ],
+            [
+              15,
+              0,
+              46,
+              31
+            ]
+          ]
+        },
+        "6": {
+          "name": "Attack",
+          "width": 64,
+          "height": 80,
+          "frames": 13,
+          "baseline": 66,
+          "scale": 1,
+          "bounds": [
+            [
+              19,
+              14,
+              44,
+              42
+            ],
+            [
+              19,
+              12,
+              45,
+              42
+            ],
+            [
+              18,
+              9,
+              44,
+              39
+            ],
+            [
+              19,
+              11,
+              44,
+              39
+            ],
+            [
+              19,
+              10,
+              45,
+              40
+            ],
+            [
+              18,
+              12,
+              44,
+              42
+            ],
+            [
+              19,
+              18,
+              44,
+              46
+            ],
+            [
+              19,
+              24,
+              45,
+              54
+            ],
+            [
+              18,
+              35,
+              44,
+              65
+            ],
+            [
+              20,
+              37,
+              45,
+              65
+            ],
+            [
+              19,
+              36,
+              45,
+              66
+            ],
+            [
+              19,
+              35,
+              45,
+              65
+            ],
+            [
+              19,
+              22,
+              44,
+              50
+            ]
+          ]
+        },
+        "8": {
+          "name": "Hop",
+          "width": 48,
+          "height": 104,
+          "frames": 10,
+          "baseline": 58,
+          "scale": 1,
+          "bounds": [
+            [
+              11,
+              26,
+              36,
+              54
+            ],
+            [
+              11,
+              20,
+              38,
+              46
+            ],
+            [
+              12,
+              10,
+              38,
+              42
+            ],
+            [
+              12,
+              6,
+              38,
+              38
+            ],
+            [
+              12,
+              5,
+              38,
+              37
+            ],
+            [
+              10,
+              1,
+              36,
+              31
+            ],
+            [
+              11,
+              4,
+              36,
+              32
+            ],
+            [
+              11,
+              9,
+              37,
+              39
+            ],
+            [
+              10,
+              16,
+              36,
+              46
+            ],
+            [
+              11,
+              30,
+              36,
+              58
+            ]
+          ]
+        }
+      },
+      "missing_actions": [
+        4,
+        7,
+        9,
+        10,
+        11
+      ],
+      "fallback_action": 0
+    },
+    {
+      "dex": 93,
+      "name": "Haunter",
+      "family": 92,
+      "binary": {
+        "path": "assets/p093.bin",
+        "url": "https://raw.githubusercontent.com/socquique/TamaPoke/a441be28270b6d48cc922454df11618fe04d1e45/tools/sdcard/mons/p093.bin",
+        "bytes": 158883,
+        "sha256": "5f8b9d84311c02241c94cedc899bfdfba341dd1aa36bd1696cfa5516ae5b7d92",
+        "verified_against_pinned_source": true
+      },
+      "credits": {
+        "path": "assets/Haunter-credits.txt",
+        "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/72b906e7dae9a4c2f1477e7c538c8f2fd8c225a5/sprite/0093/credits.txt",
+        "bytes": 134,
+        "sha256": "9739f3b33b30a7697acf7ba7bcb9502d3ed28dbd35050721ba47b0df6eccb143",
+        "verified_against_pinned_source": true
+      },
+      "actions": {
+        "0": {
+          "name": "Idle",
+          "width": 32,
+          "height": 56,
+          "frames": 4,
+          "baseline": 31,
+          "scale": 3,
+          "bounds": [
+            [
+              4,
+              8,
+              28,
+              31
+            ],
+            [
+              4,
+              7,
+              28,
+              31
+            ],
+            [
+              4,
+              6,
+              28,
+              30
+            ],
+            [
+              4,
+              7,
+              28,
+              30
+            ]
+          ]
+        },
+        "1": {
+          "name": "WalkLeft",
+          "width": 32,
+          "height": 56,
+          "frames": 10,
+          "baseline": 35,
+          "scale": 3,
+          "bounds": [
+            [
+              3,
+              5,
+              29,
+              32
+            ],
+            [
+              3,
+              6,
+              29,
+              33
+            ],
+            [
+              3,
+              7,
+              29,
+              34
+            ],
+            [
+              3,
+              8,
+              29,
+              35
+            ],
+            [
+              3,
+              6,
+              29,
+              34
+            ],
+            [
+              3,
+              5,
+              28,
+              35
+            ],
+            [
+              3,
+              4,
+              28,
+              34
+            ],
+            [
+              3,
+              3,
+              28,
+              33
+            ],
+            [
+              3,
+              2,
+              28,
+              32
+            ],
+            [
+              3,
+              4,
+              29,
+              32
+            ]
+          ]
+        },
+        "2": {
+          "name": "WalkRight",
+          "width": 32,
+          "height": 56,
+          "frames": 10,
+          "baseline": 35,
+          "scale": 3,
+          "bounds": [
+            [
+              3,
+              5,
+              29,
+              32
+            ],
+            [
+              3,
+              6,
+              29,
+              33
+            ],
+            [
+              3,
+              7,
+              29,
+              34
+            ],
+            [
+              3,
+              8,
+              29,
+              35
+            ],
+            [
+              3,
+              6,
+              29,
+              34
+            ],
+            [
+              4,
+              5,
+              29,
+              35
+            ],
+            [
+              4,
+              4,
+              29,
+              34
+            ],
+            [
+              4,
+              3,
+              29,
+              33
+            ],
+            [
+              4,
+              2,
+              29,
+              32
+            ],
+            [
+              3,
+              4,
+              29,
+              32
+            ]
+          ]
+        },
+        "3": {
+          "name": "Sleep",
+          "width": 32,
+          "height": 56,
+          "frames": 6,
+          "baseline": 35,
+          "scale": 3,
+          "bounds": [
+            [
+              1,
+              5,
+              27,
+              35
+            ],
+            [
+              1,
+              4,
+              27,
+              34
+            ],
+            [
+              1,
+              3,
+              27,
+              33
+            ],
+            [
+              0,
+              4,
+              27,
+              33
+            ],
+            [
+              0,
+              5,
+              27,
+              34
+            ],
+            [
+              0,
+              6,
+              27,
+              35
+            ]
+          ]
+        },
+        "5": {
+          "name": "Hurt",
+          "width": 40,
+          "height": 64,
+          "frames": 2,
+          "baseline": 34,
+          "scale": 3,
+          "bounds": [
+            [
+              7,
+              3,
+              33,
+              34
+            ],
+            [
+              7,
+              2,
+              33,
+              33
+            ]
+          ]
+        },
+        "6": {
+          "name": "Attack",
+          "width": 72,
+          "height": 80,
+          "frames": 12,
+          "baseline": 65,
+          "scale": 1,
+          "bounds": [
+            [
+              24,
+              20,
+              48,
+              43
+            ],
+            [
+              24,
+              18,
+              48,
+              42
+            ],
+            [
+              24,
+              16,
+              48,
+              40
+            ],
+            [
+              24,
+              15,
+              48,
+              39
+            ],
+            [
+              24,
+              20,
+              48,
+              42
+            ],
+            [
+              24,
+              24,
+              48,
+              46
+            ],
+            [
+              24,
+              30,
+              48,
+              52
+            ],
+            [
+              24,
+              43,
+              48,
+              65
+            ],
+            [
+              25,
+              43,
+              49,
+              65
+            ],
+            [
+              24,
+              43,
+              48,
+              65
+            ],
+            [
+              25,
+              43,
+              49,
+              65
+            ],
+            [
+              24,
+              28,
+              48,
+              51
+            ]
+          ]
+        },
+        "8": {
+          "name": "Hop",
+          "width": 32,
+          "height": 96,
+          "frames": 10,
+          "baseline": 56,
+          "scale": 1,
+          "bounds": [
+            [
+              4,
+              28,
+              28,
+              51
+            ],
+            [
+              4,
+              18,
+              28,
+              40
+            ],
+            [
+              4,
+              12,
+              28,
+              34
+            ],
+            [
+              4,
+              8,
+              28,
+              30
+            ],
+            [
+              4,
+              7,
+              28,
+              29
+            ],
+            [
+              4,
+              5,
+              28,
+              29
+            ],
+            [
+              4,
+              6,
+              28,
+              30
+            ],
+            [
+              4,
+              10,
+              28,
+              34
+            ],
+            [
+              4,
+              19,
+              28,
+              43
+            ],
+            [
+              4,
+              33,
+              28,
+              56
+            ]
+          ]
+        }
+      },
+      "missing_actions": [
+        4,
+        7,
+        9,
+        10,
+        11
+      ],
+      "fallback_action": 0
+    },
+    {
+      "dex": 94,
+      "name": "Gengar",
+      "family": 92,
+      "binary": {
+        "path": "assets/p094.bin",
+        "url": "https://raw.githubusercontent.com/socquique/TamaPoke/a441be28270b6d48cc922454df11618fe04d1e45/tools/sdcard/mons/p094.bin",
+        "bytes": 145229,
+        "sha256": "ae557051c23cc184e92c2b0989172be3d0d7b1c67a8cba5f9bb395b1c230ba96",
+        "verified_against_pinned_source": true
+      },
+      "credits": {
+        "path": "assets/Gengar-credits.txt",
+        "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/72b906e7dae9a4c2f1477e7c538c8f2fd8c225a5/sprite/0094/credits.txt",
+        "bytes": 353,
+        "sha256": "b585d7d7c723801ec276f228f44610d390c42d04f873985d6ffe83303d89ef47",
+        "verified_against_pinned_source": true
+      },
+      "actions": {
+        "0": {
+          "name": "Idle",
+          "width": 32,
+          "height": 40,
+          "frames": 8,
+          "baseline": 30,
+          "scale": 3,
+          "bounds": [
+            [
+              3,
+              4,
+              28,
+              26
+            ],
+            [
+              3,
+              6,
+              28,
+              28
+            ],
+            [
+              3,
+              5,
+              28,
+              30
+            ],
+            [
+              4,
+              5,
+              29,
+              30
+            ],
+            [
+              3,
+              5,
+              28,
+              30
+            ],
+            [
+              4,
+              5,
+              29,
+              30
+            ],
+            [
+              3,
+              5,
+              28,
+              30
+            ],
+            [
+              3,
+              6,
+              28,
+              28
+            ]
+          ]
+        },
+        "1": {
+          "name": "WalkLeft",
+          "width": 32,
+          "height": 40,
+          "frames": 4,
+          "baseline": 28,
+          "scale": 3,
+          "bounds": [
+            [
+              6,
+              2,
+              27,
+              27
+            ],
+            [
+              6,
+              3,
+              26,
+              28
+            ],
+            [
+              6,
+              2,
+              27,
+              27
+            ],
+            [
+              6,
+              3,
+              26,
+              27
+            ]
+          ]
+        },
+        "2": {
+          "name": "WalkRight",
+          "width": 32,
+          "height": 40,
+          "frames": 4,
+          "baseline": 28,
+          "scale": 3,
+          "bounds": [
+            [
+              4,
+              2,
+              25,
+              27
+            ],
+            [
+              5,
+              3,
+              25,
+              28
+            ],
+            [
+              4,
+              2,
+              25,
+              27
+            ],
+            [
+              5,
+              3,
+              25,
+              27
+            ]
+          ]
+        },
+        "3": {
+          "name": "Sleep",
+          "width": 32,
+          "height": 40,
+          "frames": 2,
+          "baseline": 30,
+          "scale": 3,
+          "bounds": [
+            [
+              5,
+              3,
+              29,
+              30
+            ],
+            [
+              5,
+              4,
+              28,
+              30
+            ]
+          ]
+        },
+        "4": {
+          "name": "Eat",
+          "width": 32,
+          "height": 32,
+          "frames": 4,
+          "baseline": 22,
+          "scale": 3,
+          "bounds": [
+            [
+              3,
+              1,
+              28,
+              22
+            ],
+            [
+              3,
+              1,
+              26,
+              22
+            ],
+            [
+              3,
+              1,
+              28,
+              22
+            ],
+            [
+              5,
+              1,
+              28,
+              22
+            ]
+          ]
+        },
+        "5": {
+          "name": "Hurt",
+          "width": 48,
+          "height": 56,
+          "frames": 2,
+          "baseline": 31,
+          "scale": 3,
+          "bounds": [
+            [
+              9,
+              3,
+              38,
+              31
+            ],
+            [
+              9,
+              2,
+              38,
+              30
+            ]
+          ]
+        },
+        "6": {
+          "name": "Attack",
+          "width": 72,
+          "height": 80,
+          "frames": 11,
+          "baseline": 65,
+          "scale": 1,
+          "bounds": [
+            [
+              23,
+              24,
+              48,
+              46
+            ],
+            [
+              23,
+              23,
+              48,
+              45
+            ],
+            [
+              23,
+              22,
+              48,
+              44
+            ],
+            [
+              23,
+              25,
+              49,
+              47
+            ],
+            [
+              22,
+              29,
+              48,
+              51
+            ],
+            [
+              23,
+              35,
+              49,
+              57
+            ],
+            [
+              22,
+              43,
+              48,
+              65
+            ],
+            [
+              23,
+              43,
+              49,
+              65
+            ],
+            [
+              22,
+              43,
+              48,
+              65
+            ],
+            [
+              23,
+              43,
+              49,
+              65
+            ],
+            [
+              23,
+              30,
+              48,
+              52
+            ]
+          ]
+        },
+        "7": {
+          "name": "Pose",
+          "width": 32,
+          "height": 40,
+          "frames": 4,
+          "baseline": 28,
+          "scale": 3,
+          "bounds": [
+            [
+              6,
+              3,
+              26,
+              26
+            ],
+            [
+              5,
+              3,
+              27,
+              28
+            ],
+            [
+              0,
+              3,
+              28,
+              27
+            ],
+            [
+              0,
+              3,
+              28,
+              26
+            ]
+          ]
+        },
+        "8": {
+          "name": "Hop",
+          "width": 32,
+          "height": 80,
+          "frames": 10,
+          "baseline": 50,
+          "scale": 2,
+          "bounds": [
+            [
+              3,
+              24,
+              28,
+              46
+            ],
+            [
+              3,
+              14,
+              28,
+              36
+            ],
+            [
+              3,
+              8,
+              28,
+              30
+            ],
+            [
+              3,
+              4,
+              28,
+              26
+            ],
+            [
+              3,
+              3,
+              28,
+              25
+            ],
+            [
+              3,
+              3,
+              28,
+              25
+            ],
+            [
+              3,
+              4,
+              28,
+              26
+            ],
+            [
+              3,
+              8,
+              28,
+              30
+            ],
+            [
+              3,
+              14,
+              28,
+              36
+            ],
+            [
+              3,
+              25,
+              28,
+              50
+            ]
+          ]
+        },
+        "9": {
+          "name": "Nod",
+          "width": 32,
+          "height": 40,
+          "frames": 3,
+          "baseline": 26,
+          "scale": 3,
+          "bounds": [
+            [
+              3,
+              4,
+              28,
+              26
+            ],
+            [
+              3,
+              6,
+              28,
+              26
+            ],
+            [
+              3,
+              4,
+              28,
+              26
+            ]
+          ]
+        },
+        "10": {
+          "name": "DeepBreath",
+          "width": 32,
+          "height": 40,
+          "frames": 9,
+          "baseline": 26,
+          "scale": 3,
+          "bounds": [
+            [
+              3,
+              6,
+              28,
+              26
+            ],
+            [
+              1,
+              3,
+              30,
+              26
+            ],
+            [
+              0,
+              3,
+              29,
+              26
+            ],
+            [
+              1,
+              3,
+              30,
+              26
+            ],
+            [
+              0,
+              3,
+              29,
+              26
+            ],
+            [
+              1,
+              3,
+              30,
+              26
+            ],
+            [
+              0,
+              3,
+              29,
+              26
+            ],
+            [
+              1,
+              3,
+              30,
+              26
+            ],
+            [
+              3,
+              4,
+              28,
+              26
+            ]
+          ]
+        },
+        "11": {
+          "name": "Sit",
+          "width": 32,
+          "height": 32,
+          "frames": 3,
+          "baseline": 23,
+          "scale": 3,
+          "bounds": [
+            [
+              3,
+              0,
+              28,
+              23
+            ],
+            [
+              3,
+              2,
+              28,
+              22
+            ],
+            [
+              4,
+              3,
+              27,
+              23
+            ]
+          ]
+        }
+      },
+      "missing_actions": [],
+      "fallback_action": 0
+    }
+  ]
+}

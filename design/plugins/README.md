@@ -1,79 +1,94 @@
 # Plugin browser studies — 640 × 172
 
-Open `index.html` directly. It is self-contained, with embedded firmware bitmap fonts and actual Charmander animation frames; no network resources are needed to render or interact. The three device faces remain landscape-only 640 × 172 canvases, scaled proportionally in narrow windows. All provider data and pet state are explicitly **sample browser simulation**, not working firmware integrations.
+**Browser prototype only**, not firmware, a deployed site or a device installation. Open built **`index.html`** directly after the build below. `prototype.html` is the editable template; fonts, authentic sprite frames and `species.json` are embedded by `build.py`. No runtime network is needed.
 
-## Experiences
+## Preserved experiences
 
-- **Spotify:** now playing, sample pause/play/next, playlist browser. Fictional sample tracks and original abstract sleeve art. Device speaker playback remains **EXPERIMENTAL / unverified**, and the prototype produces no audio.
-- **Stocks:** the existing eight-symbol paginated sample watchlist, quote selection/detail, fresh/stale switching, and page wraparound. No real market feed or investment claims.
-- **Charmander:** an immersive, edge-to-edge pixel habitat, with actual downloaded TamaPoke / PMDCollab sprites. Idle, timed left/right wandering, sleep, eat, nod/petting, and pose animations use source frames. The habitat has no permanent heading, meters, care buttons, status bar or theme chrome. A subtle middle-right edge mark is the only persistent affordance.
+- **Spotify:** fictional sample tracks, playlist browser and local pause/play/next; **no audio**. Device speaker playback remains EXPERIMENTAL / unverified.
+- **Stocks:** DIS, GOOGL, NVDA, TSLA, AAPL, MSFT, AMZN, META; sample pagination/detail and fresh/stale states. No live feed or invented provider integration.
+- **Pokémon:** ambient landscape, no permanent need meters or care toolbar. Four existing Phosphor machine styles: VFD / C64 / Amiga / Atari. Original indexed pixels, nearest-neighbor integer scaling, real action frames with authentic idle fallback when an action is unavailable.
 
-### Pet touch paths
+## Eight independent families / 23 forms
 
-- Touch the creature: pet it (+8 sample joy); a brief HAPPY response disappears after 1.8 seconds.
-- Touch terrain (y ≥ 112): set a walking destination, bounded to the habitat.
-- Touch lower terrain (y ≥ 142): drop a snack; Charmander walks there, then eats (+20 sample food). Needs do not change until it reaches the snack.
-- Tap the middle-right edge (x ≥ 596, y 55–117): open a **separate stats/care screen**. Same edge returns to the habitat.
-- Care screen: 44px-high Feed, Play, Sleep/Wake and Clean regions. Sleeping blocks other care; wake it from care. Actions animate source frames and update illustrative needs.
-- Keyboard with the canvas focused: C / Escape toggles care; arrows choose destinations; P pets; F drops food. Reset sample habitat is outside the device face.
+The outside-device **Family** selector starts or resumes a family without overwriting the others. Only the selected family accumulates active simulation time. Scene details include a water-edge pond, ghost mist, grass/forest canopy, distant birds, hanging silk and insect meadow accents. Style chrome, pixel fonts and the original Charmander landscape remain intact.
 
-This is a browser-only progression prototype, not a device integration. Fresh habitat has **zero unlocked props**. Active simulation time unlocks grass at **120 s**, flowers at **300 s**, mushrooms at **600 s**. Independently, levels **2 / 3 / 4** unlock a stump / pond / shelter at total **30 / 60 / 90 XP**. Level 1 starts at zero XP; maximum level is 4. The finite six-prop list is derived from thresholds, so crossing/repeating/reloading cannot duplicate objects. Props use each landscape's palette; foreground props sit below the foot line, and the far-bank shelter is left of the creature's walking bounds (96–568). Native sprite frames and actual painted-prop bounds are checked for non-overlap.
+| Family | Explicit evolution sequence |
+| --- | --- |
+| Bulbasaur | Ivysaur at level 16 → Venusaur at level 32 |
+| Charmander | Charmeleon at level 16 → Charizard at level 36 |
+| Squirtle | Wartortle at level 16 → Blastoise at level 36 |
+| Pikachu | Raichu using **Thunder Stone**; no level threshold |
+| Gastly | Haunter at level 25 → Gengar via **simulated trade**; no invented trade level |
+| Pidgey | Pidgeotto at level 18 → Pidgeot at level 36 |
+| Caterpie | Metapod at level 7 → Butterfree at level 10 |
+| Weedle | Kakuna at level 7 → Beedrill at level 10 |
 
-Meaningful care that improves a need (pet joy, feeding on snack arrival or Feed, Play joy, Clean hygiene, going to sleep for energy) awards **10 XP**, with one **global 30-active-second cooldown** across all actions. Walking, food placement alone, waking, blocked sleeping actions, and already-full needs award nothing. No need decay or evolution is implied. The outside-device **DEMO +2 active minutes / +1 level** controls bypass waiting/XP for review, use the same progression, and persist their changes; they are not live data.
+Reaching eligibility never changes species. Stats **EVOLVE >**, keyboard E, or the outside review action opens **WITNESS / LATER**. Item and trade prompts explicitly label **USE THUNDER STONE / SIMULATE TRADE**; the labeled witness action performs that local simulation. No item inventory, battle rules or networking is implied. Later keeps the source and defers the transient hint until the next level; manual review remains available. Every transition requires separate consent, even after a level jump. Accepted targets survive reload and family switching; the already-consented reveal restarts from its source, without skipping stages.
 
-Progression saves under versioned localStorage key `phosphor.habitat.v1`: validated version, bounded elapsed simulation seconds, XP, and cooldown position. Props are derived, not trusted serialized objects. Saves occur at unlock/care/demo changes, about once per active second, and on page hide. Reload retains habitat progress but resets illustrative care values, sleeping, position and animation. **No offline progression**: no wall-clock timestamps are used; hidden tabs pause, returning starts a new frame baseline, and live frame deltas cap at 0.1 s rather than catching up after stalls. Malformed/unsupported storage starts fresh; denied/quota storage runs in memory and reports the limitation outside the device. Reset intentionally removes saved progression/props; if storage removal is denied, it reports that only this tab reset.
+The reveal lasts 2.4 active seconds, with slow silhouette changes and small sparkles, not full-screen flashing. Reduced motion uses a 0.25-second static reveal. Final animation uses an available real source action or idle.
 
-## Sprite provenance / licenses
+## Moves: visual play, not a battle simulator
 
-See **[CREDITS.md](CREDITS.md)** and preserved notices in `assets/`.
+The outside **Move** selector and **Perform move — no XP** button are keyboard/screen-reader controls. In stats, the 44-pixel **MOVES** target opens a separate menu of the current form's catalog moves. Touching the creature still pets it; petting and care gestures were not replaced.
 
-`assets/p004.bin` is the unmodified TPK2 Charmander asset from [socquique/TamaPoke](https://github.com/socquique/TamaPoke/blob/a441be28270b6d48cc922454df11618fe04d1e45/tools/sdcard/mons/p004.bin). Its original source is [PMDCollab/SpriteCollab sprite/0004](https://github.com/PMDCollab/SpriteCollab/tree/master/sprite/0004), whose per-species record credits **CHUNSOFT**. SpriteCollab publishes CC BY-NC 4.0 terms; TamaPoke code has separate CC BY-NC-SA 4.0 terms. Underlying Pokémon rights remain with their respective owners; these notices do not establish permission for all underlying IP.
+The catalog dispatches vine, water, electric, ghost, gust, silk, poison, fire and harden effects: local animated particles, projectiles, vine strokes, lightning, wind arcs, silk threads, poison bubbles and a hardened outline. Effects last **2.4 active seconds**, have a **5-active-second cooldown**, do not change needs or award XP, and never flash the whole display. Reduced motion uses a **1.2-second static effect**. Move names come from each form's metadata; this is a small illustrative move selection, not a complete canonical learnset or combat engine.
 
-No TamaPoke gameplay code was copied. `build.py` independently decodes the binary's documented palette/frames/durations. All 12 action groups / 59 source frames are embedded; rendering preserves the original RGB565 palette and pixel silhouette at integer 3× nearest-neighbor scale. No handmade substitute is used.
+## Care and habitat
 
-These noncommercial sprite assets, sprite-bearing HTML and exports are **prototype-only, not GPL firmware assets**. Firmware licensing is unchanged; no compatibility or production-distribution clearance is claimed.
+Touch the creature to pet (+8 sample joy); terrain at y ≥ 112 to walk; lower terrain at y ≥ 142 drops a snack. Redirection preserves the snack at its original location. Food and XP change only on actual arrival there, once. The middle-right edge (x ≥ 596, y 55–117) opens separate stats/care and returns. Feed, Play, Sleep/Wake and Clean retain 44px-high targets; sleeping blocks other care. Keyboard: C / Escape toggles care, arrows move, P pets, F drops food; E reviews evolution, Enter witnesses and Escape defers a prompt.
 
-## Build and verify
+Active time independently unlocks grass / flowers / mushrooms at **120 / 300 / 600 seconds**. Levels **2 / 3 / 4 / 5 / 6** unlock stump / pond / shelter / well / windmill at **30 / 60 / 90 / 120 / 150 total XP**. Props are a finite derived set of eight, not serialized or appended. Windmill animation freezes with reduced motion. Bounds checks cover every species/action/frame over the full **132–516** walking interval, props and the edge control.
+
+Meaningfully improving a need earns **10 XP**, at most once per **30 active seconds globally within the selected family**. Walking, move play, snack placement, waking, blocked care and full needs earn nothing. Each level takes **30 XP**, through **level 100 / 2970 XP**. The original brief LEVEL UP celebration remains separate from species evolution. No need decay or offline catch-up.
+
+Outside **DEMO** controls persist changes: +2 active minutes, exactly one level, or jump to the next **level-based** evolution threshold. Threshold jump is disabled for item/trade/final forms, so it cannot invent a canonical level. Demo use sets the selected family's `demo` marker. **Reset all saved families** intentionally clears the entire existing key and resets the selected family to Charmander.
+
+## Persistence / compatibility
+
+The original localStorage key **`phosphor.habitat.v1`** is retained. Schema **version 3** keeps active fields directly accessible:
+
+`{version:3, family, elapsed, xp, lastCare, species, evolution, deferredLevel, demo, records}`
+
+`records` holds independent inactive family snapshots keyed by base dex. Switching snapshots the old family and resumes the chosen record or a fresh base. XP, species, elapsed time, cooldown, accepted evolution, deferral and demo marker remain independent. Position, illustrative needs, sleeping, move effects and transient prompts are intentionally not saved.
+
+Valid v1 (through 150 XP) and v2 Charmander-family saves migrate without losing XP, elapsed time, cooldown, species, consent, deferral or demo marker. Only v1 lacks species/consent/demo fields and receives their original defaults. Normal saving writes version 3 back to the same key. Validation rejects malformed JSON, unsupported versions, impossible/mixed-family species, out-of-bounds fields, invalid adjacent targets and malformed inactive records. Invalid data starts fresh; storage read/write/quota denial leaves a usable in-memory simulation. Failed reset removal reports a tab-only reset, not a claim that saved data was erased.
+
+Hidden tabs pause, frame deltas cap at 0.1 seconds, no wall-clock/offline progression. Saves occur on changes, approximately every active second, and page hide.
+
+## Build and verification
 
 From repository root:
 
 ```sh
 python3 design/plugins/build.py
-# One-time browser verification dependencies in a chosen venv:
-python -m pip install playwright pillow
-python -m playwright install chromium
-python design/plugins/verify-browser.py
 node design/plugins/verify-progression.mjs
+/Users/tom/.hermes/cache/scratch/phosphor-render-venv/bin/python design/plugins/verify-browser.py
 node design/plugins/verify.mjs
 open design/plugins/index.html
 ```
 
-`prototype.html` is the editable source template, not the runnable artifact. `build.py` embeds actual VFD/C64/Amiga firmware glyphs and the TPK2 asset into `index.html`. No other repo paths are changed.
+- **`verify-progression.mjs`** checks catalog's exact 23 forms, all level boundaries, item/trade eligibility without fabricated levels, separate consent/defer/adjacent completion, switching/reload, v1/v2 migration, malformed inactive records, care cooldown/finite props/storage denial, every catalog move's effect, expiry, cooldown and static alternative. While catalog integration is pending, it can use a clearly labeled explicit contract fixture; that is model evidence, not sprite/browser evidence.
+- **`verify.mjs`** exercises integrated UI, move-menu/dispatch, stats, care, original snack redirection, Spotify/stocks, all supplied sprite actions/frames against bounds, asset hashes, output dimensions and stale browser/source/export rejection. It rejects unresolved catalog/build placeholders.
+- **`verify-browser.py`** runs actual Chromium animation, touch/scaled mapping, persistence and evolution/move controls. It exports actual canvas pixels and refreshes existing evidence plus the new family sheets/GIF. Dependencies: Playwright Chromium and Pillow in the rendering environment above.
 
-`verify-progression.mjs`: **31 deterministic model checks** covering exact time and level boundaries, independent routes, global care cooldown, meaningful changes only, finite unique props and placements, simulation partition invariance, versioned reload, malformed/unsupported storage and quota/read failures.
+**Integration checkpoint:** the UI/model change was developed alongside the independent asset/build change. A build must embed **both `__SPECIES_CATALOG__` as CATALOG and all 23 real `__SPRITE_DATA__` entries**. If those producer files are not yet ready, do not treat the template or unresolved built HTML as runnable, do not fabricate missing sprites, and do not reuse stale render hashes as fresh evidence. Run all commands above once integrated and visually inspect the sheets before delivery.
 
-`verify.mjs`: **80 state/behavior checks**, including redirected-snack preservation and food/XP only on actual snack arrival, actual painted prop bounds and sprite-pixel non-overlap along the entire walking range, demo controls, all stock rows/pages, care isolation and edge boundaries, timed movement/frame selection/sleep, pet/terrain/food responses, transient expiry, care actions, reset, keyboard paths, and no permanent habitat text. It also checks the asset SHA-256, self-contained HTML, exact 24-native-export matrix, derived image dimensions, GIF presence, and browser evidence matching the built HTML hash.
+## Actual-canvas artifacts
 
-`verify-browser.py`: **41 real Chromium checks**, using touchscreen input (including scaled narrow-window hit mapping), actual requestAnimationFrame progression/wandering, all themes, care open/back, all care actions, petting, snack arrival/eating, feedback expiry, Spotify and stock regression paths, demo time/levels, real localStorage reload, malformed data, cooldown and denied/quota storage. Errors are collected; successful output records zero runtime/console errors in `renders/browser-verification.json`. The export tab alone freezes animation for deterministic captures; the live test tab does not.
+All frames come from the built browser renderer, never independently redrawn:
 
-## Actual canvas exports
+- **`renders/family-contact-sheet.png`** — all 23 labeled real forms, 1984 × 1756.
+- **`renders/family-evolutions.png`** — seven new family lines with level/item/trade labels, 1984 × 1530.
+- **`renders/moves-demo.gif`** — seven new families' signature effects, 1280 × 374; 224 source frames.
+- **`renders/family-captures.json`** — collected species/family/source-frame counts, asserted 23 forms and seven new families by Python.
+- Existing `evolution-comparison.png`, `evolution-stats-comparison.png`, `evolution-demo.gif` preserve Charmander-line four-theme evidence.
+- Existing `contact-sheet.png`, habitat/stats 2× and comparison PNGs; habitat progression PNG/GIF; well/windmill/level-up PNGs and GIFs; animated habitat GIF are all re-exported by the same script.
+- `export-manifest.json`: exact 36 native theme/plugin/state mappings. `browser-verification.json`: executed checks, console errors, source/HTML/artifact hashes and dynamic source-frame totals.
 
-All native PNGs and GIF frames come from the built browser's `canvas.toDataURL('image/png')`, not a separate drawing script.
+These paths describe the exporter outputs, **not a substitute for successful current-run verification**. Check the current report hashes and commands before claiming completion.
 
-- `renders/{theme}-{spotify,stocks,pet}.png`: 12 first screens; pet is the habitat.
-- `renders/*-alternate.png`: 12 alternate screens; playlists, stale stock detail, **separate pet stats/care**.
-- `renders/contact-sheet.png`: 1984 × 882, four theme rows × three plugin columns.
-- `renders/pet-habitat-stats-comparison.png`: 2608 × 1576, all four themes, habitat versus care at **2× nearest-neighbor**.
-- `renders/pet-habitat-2x.png`, `pet-stats-2x.png`: individual 1280 × 344 VFD views.
-- `renders/pet-habitat-animated.gif`: 1280 × 344, eight-second canvas sequence demonstrating idle, walking, and pet response (80 source frames).
-- `renders/habitat-progression.png`: 1984 × 882, all four themes × fresh / 10-active-minute level-1 / 10-active-minute level-4 habitats. Generated from 12 actual canvas captures.
-- `renders/habitat-progression.gif`: 1280 × 374, ten-second progression demo (100 source frames) with clearly labeled time/level skips above, not inside, the device canvas.
-- `renders/export-manifest.json`: exact 24 native files, theme/plugin/state/dimensions.
+## Artwork / scope
 
-The comparison and first-screen contact sheet were visually inspected for actual sprite silhouette, landscape composition, text legibility and clipping. Rebuild **and rerun browser exports** after source changes; state verification rejects stale browser evidence by HTML hash.
+See **[CREDITS.md](CREDITS.md)** and original per-species asset credits for pinned URLs, binary hashes and notices. SpriteCollab art is CC BY-NC 4.0; TamaPoke project code has separate CC BY-NC-SA 4.0 notices. Decoder reuse is limited to indexed asset data, not gameplay. Pokémon rights remain with Nintendo / Game Freak / The Pokémon Company; unofficial, noncommercial fan prototype, not endorsed. These are **prototype-only assets, not GPL firmware assets**. No commercial/underlying-IP clearance or root-license change is implied.
 
-## Visual audit
-
-Pet: **Explore**, secondary care/inspect. Spotify/stocks retain their existing monitor/operate compositions. No hero, generic feature tile grid, glass, gradients, monument stats or decorative icon toppers: anti-slop score 0/10. Habitat themes change terrain/sky palettes, not the sprite's authentic pixel artwork. Firmware glyphs remain theme-specific on care and the other plugins; permanent C64 borders and Amiga window chrome are deliberately absent from the immersive habitat.
-
-No commits, pushes, device writes, firmware changes, or root-license changes are part of this prototype revision.
+Primary surface is an ambient **Monitor**, secondary care/inspect. No hero, card grid or permanent care dashboard. No commits, pushes, deployments, device writes or firmware modifications are included.

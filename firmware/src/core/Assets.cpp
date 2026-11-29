@@ -23,6 +23,7 @@ const esp_partition_t *part = nullptr;
 const uint8_t *base = nullptr;
 esp_partition_mmap_handle_t map_handle;
 bool mapped = false;
+uint32_t mapping_generation = 0;
 
 size_t w_done = 0, w_erased = 0;
 bool w_ok = false;
@@ -41,9 +42,12 @@ bool valid(const Header &h, size_t room)
 
 void unmap()
 {
-  if (mapped) esp_partition_munmap(map_handle);
+  bool was_mapped = mapped;
+  if (was_mapped) ++mapping_generation;
   mapped = false;
   base = nullptr;
+  // Publish invalidation before the platform releases the borrowed bytes.
+  if (was_mapped) esp_partition_munmap(map_handle);
 }
 
 }  // namespace
@@ -68,11 +72,13 @@ bool begin()
   }
   base = (const uint8_t *)ptr;
   mapped = true;
+  ++mapping_generation;
   Serial.printf("assets: %u items, %u bytes, version %.16s\n", h.count, (unsigned)h.total, h.version);
   return true;
 }
 
 bool ok() { return mapped; }
+uint32_t generation() { return mapping_generation; }
 
 const char *version()
 {

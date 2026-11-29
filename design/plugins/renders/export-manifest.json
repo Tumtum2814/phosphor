@@ -190,5 +190,101 @@
     "filename": "atari-pet-alternate.png",
     "width": 640,
     "height": 172
+  },
+  {
+    "theme": "vfd",
+    "plugin": "pet",
+    "state": "well",
+    "filename": "vfd-pet-well.png",
+    "width": 640,
+    "height": 172
+  },
+  {
+    "theme": "vfd",
+    "plugin": "pet",
+    "state": "windmill",
+    "filename": "vfd-pet-windmill.png",
+    "width": 640,
+    "height": 172
+  },
+  {
+    "theme": "vfd",
+    "plugin": "pet",
+    "state": "level-up",
+    "filename": "vfd-pet-level-up.png",
+    "width": 640,
+    "height": 172
+  },
+  {
+    "theme": "c64",
+    "plugin": "pet",
+    "state": "well",
+    "filename": "c64-pet-well.png",
+    "width": 640,
+    "height": 172
+  },
+  {
+    "theme": "c64",
+    "plugin": "pet",
+    "state": "windmill",
+    "filename": "c64-pet-windmill.png",
+    "width": 640,
+    "height": 172
+  },
+  {
+    "theme": "c64",
+    "plugin": "pet",
+    "state": "level-up",
+    "filename": "c64-pet-level-up.png",
+    "width": 640,
+    "height": 172
+  },
+  {
+    "theme": "amiga",
+    "plugin": "pet",
+    "state": "well",
+    "filename": "amiga-pet-well.png",
+    "width": 640,
+    "height": 172
+  },
+  {
+    "theme": "amiga",
+    "plugin": "pet",
+    "state": "windmill",
+    "filename": "amiga-pet-windmill.png",
+    "width": 640,
+    "height": 172
+  },
+  {
+    "theme": "amiga",
+    "plugin": "pet",
+    "state": "level-up",
+    "filename": "amiga-pet-level-up.png",
+    "width": 640,
+    "height": 172
+  },
+  {
+    "theme": "atari",
+    "plugin": "pet",
+    "state": "well",
+    "filename": "atari-pet-well.png",
+    "width": 640,
+    "height": 172
+  },
+  {
+    "theme": "atari",
+    "plugin": "pet",
+    "state": "windmill",
+    "filename": "atari-pet-windmill.png",
+    "width": 640,
+    "height": 172
+  },
+  {
+    "theme": "atari",
+    "plugin": "pet",
+    "state": "level-up",
+    "filename": "atari-pet-level-up.png",
+    "width": 640,
+    "height": 172
   }
 ]

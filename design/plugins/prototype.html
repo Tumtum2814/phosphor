@@ -2,11 +2,12 @@
 <html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Phosphor / plugin first screens</title>
 <style>
 :root{color-scheme:dark;font:13px 'Courier New',monospace;background:#121414;color:#c9ceca}*{box-sizing:border-box}body{margin:0;padding:30px 36px 50px}header{max-width:1080px;border-bottom:1px solid #3a4240;padding-bottom:18px;margin-bottom:24px}h1{font-size:22px;letter-spacing:3px;margin:0 0 10px;color:#e5e9e4}p{line-height:1.6;color:#94a09b;margin:6px 0}nav{display:flex;gap:6px;flex-wrap:wrap;margin:18px 0 0}button{font:12px 'Courier New',monospace;color:#b9c5be;background:#1c2421;border:1px solid #435048;padding:10px 14px;cursor:pointer;min-height:38px}button:hover,button[aria-pressed=true]{color:#0d1815;background:#8debd1;border-color:#8debd1}button:focus-visible{outline:2px solid #fff;outline-offset:3px}.row{margin-bottom:26px;width:fit-content;max-width:100%}.caption{display:flex;justify-content:space-between;gap:20px;align-items:baseline;margin:0 0 9px}h2{font-size:13px;font-weight:normal;letter-spacing:2px;margin:0;color:#e3e7e3}.tag{font-size:10px;color:#8e9b93}.device{padding:14px 20px;background:#090c0b;border:1px solid #353c38;border-radius:13px;box-shadow:0 8px 0 #070908,0 13px 24px #0005;position:relative}.device:before,.device:after{content:'';position:absolute;width:4px;height:4px;border-radius:50%;background:#4b504c;top:50%}.device:before{left:7px}.device:after{right:7px}a{color:#8debd1}canvas{touch-action:manipulation;display:block;width:640px;height:172px;image-rendering:pixelated;max-width:100%;object-fit:contain}.controls{display:flex;gap:6px;margin-top:17px;flex-wrap:wrap}.note{max-width:680px;font-size:11px;margin-top:10px}.footer{border-top:1px solid #3a4240;padding-top:16px;max-width:1080px}#message{color:#8debd1;min-height:20px}body.sheet{padding:20px}.sheet header,.sheet .controls,.sheet .note,.sheet .footer{display:none}.sheet .row{margin-bottom:20px}.sheet .device{padding:0;border:0;box-shadow:none;border-radius:0}.sheet .device:before,.sheet .device:after{display:none}@media(max-width:730px){body{padding:18px 12px}.device{padding:8px}canvas{height:auto}.tag{display:none}}
+select{font:12px 'Courier New',monospace;background:#1c2421;color:#c9ceca;border:1px solid #435048;min-height:44px;padding:8px}label{align-self:center}button{min-height:44px}button:disabled{opacity:.45;cursor:default}select:focus-visible{outline:2px solid #fff;outline-offset:3px}
 </style>
 <header><h1>PHOSPHOR / PLUGIN STUDIES</h1><p>01—03 · First-screen directions · 640 × 172 native pixels</p><p>SAMPLE DATA throughout. Local interactions only; no Spotify account or market feed. Habitat progression saves in this browser.</p><nav aria-label="Display theme"><button data-theme="vfd" aria-pressed="true">VFD</button><button data-theme="c64" aria-pressed="false">C64</button><button data-theme="amiga" aria-pressed="false">Amiga</button><button data-theme="atari" aria-pressed="false">Atari 2600</button></nav></header>
 <section class="row"><div class="caption"><h2>01 / SPOTIFY</h2><span class="tag">ON-DEVICE PLAYBACK: EXPERIMENTAL / UNVERIFIED</span></div><div class="device"><canvas id="spotify" width="640" height="172" aria-label="Spotify sample playback display, experimental and unverified"></canvas></div><div class="controls"><button id="musicView">Show playlists</button><button id="play">Pause sample</button><button id="next">Next sample track</button></div><p class="note">On-device speaker playback is EXPERIMENTAL / unverified: no working audio implementation yet. Transport only changes local sample state and produces no sound. Abstract sleeve art is original; track and playlist names are fictional.</p></section>
 <section class="row"><div class="caption"><h2>02 / STOCKS</h2><span class="tag">WATCHLIST + QUOTE INSPECTOR</span></div><div class="device"><canvas id="stocks" width="640" height="172" aria-label="Sample stock watchlist"></canvas></div><div class="controls"><button id="stockView">Inspect AAPL</button><button id="stockPage">Next watchlist page</button><button id="fresh">Simulate stale quote</button></div><p class="note">8-symbol SAMPLE watchlist: DIS, GOOGL, NVDA, TSLA, AAPL, MSFT, AMZN, META. Fresh = sample quote age 12 seconds. Stale = age 18 minutes, retained last-known values, chart dimmed. No live prices; not financial advice.</p></section>
-<section class="row"><div class="caption"><h2>03 / CHARMANDER HABITAT</h2><span class="tag">SAMPLE BROWSER SIMULATION · LANDSCAPE ONLY</span></div><div class="device"><canvas id="pet" width="640" height="172" aria-label="Charmander habitat. Touch creature to pet, terrain to move, low terrain to drop food. Tap middle right edge for care or back." tabindex="0"></canvas></div><div class="controls"><button id="reset">Reset saved habitat</button><button id="demoTime">DEMO: +2 active minutes</button><button id="demoLevel">DEMO: +1 level</button></div><p class="note">SAMPLE browser simulation only. Touch Charmander to pet; touch ground to walk; touch lower ground to drop a snack. Tap the subtle middle-right edge for needs/care; tap the same edge to return. Keyboard: C or Escape toggles care, arrows move, P pets, F drops food. Browser-only progression: grass / flowers / mushrooms at 2 / 5 / 10 active minutes; stump / pond / shelter at levels 2 / 3 / 4 (30 / 60 / 90 XP). Changed needs earn 10 XP, at most once per 30 active seconds across all care. Saved locally; no offline progress, need decay, or device integration. DEMO controls skip time/levels for review and save those changes. Reset intentionally clears saved progression/props.</p><p class="note">Actual Charmander frames: <a href="https://github.com/socquique/TamaPoke">TamaPoke</a> / <a href="https://github.com/PMDCollab/SpriteCollab/tree/master/sprite/0004">PMDCollab SpriteCollab</a>, species credit CHUNSOFT. Sprites: CC BY-NC 4.0; TamaPoke project: CC BY-NC-SA 4.0. Prototype-only noncommercial assets, not GPL firmware assets. Pokémon © Nintendo / Game Freak / The Pokémon Company; not affiliated or endorsed. See <a href="CREDITS.md">full credits and license distinctions</a>.</p><p id="message" role="status">Sample habitat · animation and care are local demonstrations.</p></section>
+<section class="row"><div class="caption"><h2>03 / POKEMON HABITAT</h2><span class="tag">SAMPLE BROWSER SIMULATION · LANDSCAPE ONLY</span></div><div class="device"><canvas id="pet" width="640" height="172" aria-label="Charmander habitat. Touch creature to pet, terrain to move, low terrain to drop food. Tap middle right edge for care or back." tabindex="0"></canvas></div><div class="controls"><label for="family">Family</label><select id="family" aria-label="Choose Pokémon family"></select><label for="move">Move</label><select id="move" aria-label="Choose current form move"></select><button id="useMove">Perform move — no XP</button><button id="reset">Reset all saved families</button><button id="demoTime">DEMO: +2 active minutes</button><button id="demoLevel">Level up (demo)</button><button id="demoEvolution">DEMO: jump to next evolution level</button><button id="evolution" hidden>Review pending evolution</button><button id="witness" hidden>Witness evolution</button><button id="defer" hidden>Later — keep current species</button></div><p class="note">SAMPLE browser simulation only. Choose a family; touch its creature to pet; touch ground to walk; touch lower ground to drop a snack. Tap the subtle middle-right edge for needs/care; tap the same edge to return. Keyboard: C or Escape toggles care, arrows move, P pets, F drops food. Browser-only progression: grass / flowers / mushrooms at 2 / 5 / 10 active minutes; stump / pond / shelter / well / windmill at levels 2 / 3 / 4 / 5 / 6 (30 / 60 / 90 / 120 / 150 XP). Level crossings celebrate briefly with LEVEL UP, a source sprite pose and sparkles. 30 XP per level, through level 100. Charmander can evolve at level 16 (450 XP); Charmeleon at level 36 (1050 XP). Tap the brief EVOLUTION READY hint or the stats EVOLVE button, then WITNESS or LATER. Deferral keeps the current species and re-offers next level; the stats action stays available. Each evolution is witnessed in order, even after a demo jump. Keyboard E reviews evolution, Enter witnesses, Escape defers. Reduced-motion uses a brief static reveal. Changed needs earn 10 XP, at most once per 30 active seconds across all care. Saved locally; no offline progress, need decay, or device integration. DEMO controls skip time/levels for review and save those changes. Family progress is saved independently. MOVES in stats or the outside Move selector plays form-specific visual effects, with 5-second cooldown and no XP. Pikachu uses Thunder Stone and Haunter a simulated trade, each with explicit WITNESS / LATER; no networking. Reset intentionally clears all saved families.</p><p class="note">Actual indexed Pokémon frames across 23 forms: <a href="https://github.com/socquique/TamaPoke">TamaPoke</a> / <a href="https://github.com/PMDCollab/SpriteCollab/tree/master/sprite/0004">PMDCollab SpriteCollab</a>, per-species source credit records retained under assets/. Sprites: CC BY-NC 4.0; TamaPoke project: CC BY-NC-SA 4.0. Prototype-only noncommercial assets, not GPL firmware assets. Pokémon © Nintendo / Game Freak / The Pokémon Company; not affiliated or endorsed. See <a href="CREDITS.md">full credits and license distinctions</a>.</p><p id="message" role="status">Sample habitat · animation and care are local demonstrations.</p></section>
 <div class="footer"><p>Theme palettes: firmware Theme.cpp · Pixel glyphs: VfdFont.h / ThemeFonts.h.<br>C64 keeps its 6px frame; Amiga uses Workbench-blue chrome; Atari uses chunky terrain bands; VFD keeps dotted light and a one-pixel halo.</p></div>
 <script>
 const FONTS=__FONT_DATA__;
@@ -30,59 +31,102 @@ const quotes=[['DIS','112.42','+0.84%'],['GOOGL','176.80','-0.38%'],['NVDA','141
 function spark(x,y,w,h,color){let values=[.70,.65,.74,.58,.63,.35,.48,.42,.54,.31,.37,.22,.27,.08,.19];for(let i=1;i<values.length;i++)line(Math.round(x+(i-1)*w/14),Math.round(y+values[i-1]*h),Math.round(x+i*w/14),Math.round(y+values[i]*h),color)}
 function stocks(){base('stocks','STOCKS / '+(detail?quotes[selectedQuote][0]+' DETAIL':'WATCHLIST'),stale?'STALE / LAST KNOWN 14:12:00':'FRESH / SAMPLE 14:29:48');if(detail){text(quotes[selectedQuote][0],16,41,2);text(quotes[selectedQuote][1],16,70,3);text(quotes[selectedQuote][2],17,106,1,stale?P.dim:P.green);small('USD / SAMPLE QUOTE',17,128);line(272,39,272,140,P.dim);for(let yy=50;yy<126;yy+=25)line(292,yy,620,yy,P.ghost);spark(295,48,320,72,stale?P.dim:P.green);small('1D',293,131,P.hot);right('09:30             14:30',621,131,1,P.dim)}else{small('SYMBOL',17,39);right('LAST / USD',286,39,1,P.dim);right('CHANGE',391,39,1,P.dim);small('INTRADAY',453,39);quotes.slice(stockPage*3,stockPage*3+3).forEach((q,i)=>{const y=58+i*28; if(i===0)frame(12,y-5,616,25,P.halo);text(q[0],18,y,2);right(q[1],286,y,2);right(q[2],391,y+3,1,stale?P.dim:q[2].startsWith('-')?P.hot:P.green);spark(452,y-1,164,19,stale?P.dim:q[2].startsWith('-')?P.hot:P.green)});small('8 SYMBOLS / PAGE '+(stockPage+1)+'/3',17,136);right('NEXT >',620,136,1,P.hot)}rect(320,149,304,13,P.bg);right(stale?'! STALE 18 MIN':'FRESH 12 SEC',623,151,1,stale?P.hot:P.green)}
 // Original indexed frames from TamaPoke / PMDCollab; prototype-only NC assets.
-const PMD=__SPRITE_DATA__;
+const SPECIES=__SPRITE_DATA__;
+const CATALOG=__SPECIES_CATALOG__;
+const PMD=SPECIES[4]; // compatibility reference; rendering always selects the saved species
+const speciesName=()=>SPECIES[habitat.species].name.toUpperCase();
 __PROGRESSION_CODE__
 let habitatStorage;try{habitatStorage=globalThis.localStorage}catch{}
 let habitat=Progression.load(habitatStorage),lastSave=habitat.elapsed;
 function saveHabitat(){const ok=Progression.save(habitatStorage,habitat);if(!ok)document.getElementById('message').textContent='Sample habitat · storage unavailable; progress lasts this tab only.';lastSave=habitat.elapsed}
-function progressChange(change){const before=Progression.props(habitat).length;change();if(Progression.props(habitat).length>before)notice('HABITAT GREW');saveHabitat()}
+function progressChange(change){const before=Progression.props(habitat).length,level=Progression.level(habitat);change();if(Progression.level(habitat)>level){petState.levelUp=Progression.level(habitat);petState.levelUpUntil=petState.time+2.4;notice(Progression.offer(habitat)?'EVOLUTION READY':'LEVEL UP!');if(Progression.offer(habitat)){petState.noticeUntil=petState.time+6;petState.evolutionHintUntil=petState.time+6}}else if(Progression.props(habitat).length>before)notice('HABITAT GREW');saveHabitat()}
 function gainCare(changed){progressChange(()=>Progression.reward(habitat,changed))}
-function freshPet(){return {x:310,target:310,time:0,nextWander:2,action:0,frame:0,until:0,food:null,notice:'',noticeUntil:0}}
+function freshPet(){return {x:310,target:310,time:0,nextWander:2,action:0,frame:0,until:0,food:null,notice:'',noticeUntil:0,levelUp:0,levelUpUntil:0,evolutionHintUntil:0}}
 let petState=freshPet();
+let evolutionPrompt=false,evolutionStart=0,moveFx=null;
+function switchFamily(id){habitat=Progression.switchFamily(habitat,id);lastSave=habitat.elapsed;petState=freshPet();evolutionPrompt=false;evolutionStart=0;moveFx=null;petView='habitat';sleeping=false;care={food:64,joy:82,energy:46,hygiene:72};saveHabitat();render()}
+function useMove(id){if(sleeping||evolutionPrompt)return false;const fx=Progression.move(habitat,id,petState.time,reducedMotion());if(!fx){notice('MOVE COOLING DOWN');return false}moveFx={...fx,x:petState.x};petState.target=petState.x;petState.action=SPECIES[habitat.species].actions[5]?5:0;petState.until=petState.time+fx.duration;petView='habitat';notice(fx.name.toUpperCase());render();return true}
+function evolutionMethod(){const e=CATALOG[habitat.species].evolution;return e?.kind==='item'?'USE THUNDER STONE':e?.kind==='trade'?'SIMULATE TRADE':'WITNESS'}
+function drawMoves(){g=document.getElementById('pet').getContext('2d');P=palettes[theme];rect(0,0,640,172,P.bg);text(speciesName()+' / MOVES',22,14,1,P.hot);small('VISUAL PLAY ONLY / NO BATTLE OR XP',22,32);CATALOG[habitat.species].moves.forEach((m,i)=>{const x=22+(i%2)*280,y=52+Math.floor(i/2)*54;frame(x,y,264,46,P.dim);text(m.name.toUpperCase(),x+10,y+17,1,P.lit)});edge()}
+function drawMoveEffect(){
+ if(!Progression.moveActive(moveFx,petState.time)){moveFx=null;return}const f=moveFx,t=f.static ? .55 : (petState.time-f.start)/f.duration,x=Math.max(100,Math.min(420,f.x)),y=105,reach=100*t,c={vine:'#69b67d',water:'#77cced',electric:'#ffe18a',ghost:'#bca4df',gust:'#c3ddd7',silk:'#e4e1cc',poison:'#c797d8',fire:'#ffb267',harden:'#e4e5db'}[f.effect];
+ // Local, bounded particles and strokes: no full-screen overlays or flashing.
+ if(f.id==='razor-leaf'){for(let i=0;i<7;i++){const lx=x+25+((t+i/7)%1)*105,ly=y+Math.sin(i+t*5)*20;line(lx,ly,lx+10,ly-5,c);line(lx+10,ly-5,lx+6,ly+3,c)}}
+ else if(f.effect==='vine'){for(const dy of [-12,12]){for(let i=0;i<8;i++)line(x+i*reach/8,y+dy+Math.sin(i*.8+t*4)*7,x+(i+1)*reach/8,y+dy+Math.sin((i+1)*.8+t*4)*7,c);rect(x+reach,y+dy,8,4,c)}}
+ else if(f.effect==='electric'){let px=x,py=y;for(let i=1;i<=8;i++){const nx=x+i*14,ny=y+(i%2? -15:12)+Math.sin(t*6+i)*4;line(px,py,nx,ny,c);line(px+1,py,nx+1,ny,c);px=nx;py=ny}}
+ else if(f.effect==='silk'){for(let i=0;i<4;i++)line(x,y,x+50+reach,y-28+i*17,c);for(let i=0;i<5;i++)line(x+30+i*20,y-15,x+30+i*20,y+16,c)}
+ else if(f.effect==='harden'){const inset=f.static?0:Math.floor(t*3);frame(x-30+inset,64+inset,60-inset*2,80-inset*2,c);frame(x-34,60,68,88,P.dim);for(const dy of [60,140]){line(x-35,dy,x-24,dy-7,c);line(x+24,dy-7,x+35,dy,c)}}
+ else if(f.id==='lick'){line(x,y,x+25+reach,y+4,c);line(x,y+2,x+25+reach,y+6,c);rect(x+25+reach,y,9,9,c)}
+ else if(f.id==='water-gun'||f.id==='flamethrower'||f.id==='hydro-pump'){const streams=f.id==='hydro-pump'?5:f.id==='flamethrower'?4:2;for(let i=0;i<streams;i++){const py=y+(i-streams/2)*5;line(x+16,py,x+35+reach,py+Math.sin(t*5+i)*3,c);rect(x+35+reach,py-2,6,5,c)}}
+ else for(let i=0;i<12;i++){const phase=(t+i/12)%1,px=x+28+phase*115,py=y+Math.sin(i*2.4+phase*5)*18;if(f.effect==='gust'){line(px,py,px+20,py-6,c);line(px+20,py-6,px+25,py-2,c)}else if(f.effect==='ghost'||f.effect==='poison'){frame(px,py,8+i%3*2,8+i%3*2,c);if(f.effect==='ghost')rect(px+3,py+3,2,2,P.bg)}else{rect(px,py,5+i%3,5+i%3,c);if(f.effect==='fire')rect(px+2,py-4,3,7,'#e87555')}}
+}
+function openEvolution(){if(Progression.pending(habitat)&&!habitat.evolution){evolutionPrompt=true;petState.levelUp=0;petView='habitat';render()}}
+function chooseEvolution(accept){
+ if(accept){if(Progression.accept(habitat)){moveFx=null;evolutionStart=petState.time;petState.target=petState.x;petState.levelUp=0;sleeping=false;petView='habitat'}}
+ else Progression.defer(habitat);
+ evolutionPrompt=false;saveHabitat();render();
+}
 function notice(s){petState.notice=s;petState.noticeUntil=petState.time+1.8;document.getElementById('message').textContent=s+' · sample browser simulation.'}
 function tickPet(dt){
  petState.time+=dt;
+ if(habitat.evolution){
+  if(petState.time-evolutionStart>=(reducedMotion()?.25:2.4)){Progression.finish(habitat);petState.action=SPECIES[habitat.species].actions[7]?7:SPECIES[habitat.species].actions[5]?5:0;petState.frame=0;petState.until=petState.time+1.8;notice(speciesName()+'!');saveHabitat()}
+  else return;
+ }
  const count=Progression.props(habitat).length;Progression.advance(habitat,dt);
  if(Progression.props(habitat).length>count){notice('HABITAT GREW');saveHabitat()}
  if(habitat.elapsed-lastSave>=1)saveHabitat();
  if(petState.time>=petState.noticeUntil)petState.notice='';
- if(sleeping)petState.action=3;
+ if(petState.time>=petState.levelUpUntil)petState.levelUp=0;
+ if(petState.levelUp){} // brief source-pose celebration pauses wandering, not care state
+ else if(sleeping)petState.action=3;
  else if(petState.time<petState.until){} // finish a brief pet/eat response
  else {
   const dx=petState.target-petState.x;
   if(Math.abs(dx)>1){petState.action=dx<0?1:2;petState.x+=Math.sign(dx)*Math.min(Math.abs(dx),dt*32)}
   else if(petState.food!==null&&Math.abs(petState.food-petState.x)<=1){petState.food=null;gainCare(care.food<100);care.food=Math.min(100,care.food+20);petState.action=4;petState.until=petState.time+2;notice('YUM')}
-  else {petState.action=0;if(petState.time>=petState.nextWander){petState.target=100+((Math.floor(petState.time)*83)%420);petState.nextWander=petState.time+6}}
+  else {petState.action=0;if(petState.time>=petState.nextWander){petState.target=132+((Math.floor(petState.time)*83)%384);petState.nextWander=petState.time+6}}
  }
- const a=PMD.actions[petState.action];let ms=(petState.time*1000)%a.ms.reduce((s,v)=>s+v,0),i=0;
+ const actions=SPECIES[habitat.species].actions,a=actions[petState.levelUp?7:petState.action]||actions[0];let ms=(petState.time*1000)%a.ms.reduce((s,v)=>s+v,0),i=0;
  while(ms>=a.ms[i]&&i<a.ms.length-1){ms-=a.ms[i];i++}petState.frame=i;
 }
 function touchPet(x,y){
+ if(habitat.evolution)return;
+ if(evolutionPrompt){if(y>=112&&y<=160){if(x>=144&&x<310)chooseEvolution(true);else if(x>=330&&x<=496)chooseEvolution(false)}return}
+ if(petView==='moves'){if(x>=596&&y>=55&&y<=117){petView='stats';return}const i=Math.floor((y-52)/54)*2+Math.floor((x-22)/280),m=CATALOG[habitat.species].moves[i];if(x>=22&&x<582&&y>=52&&y<158&&m)useMove(m.id);return}
+ if(petView==='stats'&&x>=548&&x<592&&y>=116&&y<=160){petView='moves';return}
+ if(petView==='stats'&&Progression.pending(habitat)&&x>=20&&x<212&&y>=38&&y<=82){openEvolution();return}
+ if(petView==='habitat'&&Progression.offer(habitat)&&petState.time<petState.evolutionHintUntil&&y>=20&&y<70){openEvolution();return}
  if(x>=596&&y>=55&&y<=117){petView=petView==='habitat'?'stats':'habitat';return}
- if(petView==='stats'){if(y>=116&&y<=160&&x>=224&&x<592){const i=Math.floor((x-224)/92);if((x-224)%92<84)careAction(['feed','play','sleep','clean'][i])}return}
+ if(petView==='stats'){if(y>=116&&y<=160&&x>=224&&x<592){const i=Math.floor((x-224)/82);if(i<4&&(x-224)%82<76)careAction(['feed','play','sleep','clean'][i])}return}
  if(sleeping){notice('RESTING');return}
  if(Math.abs(x-petState.x)<40&&y>=65&&y<=148){gainCare(care.joy<100);care.joy=Math.min(100,care.joy+8);petState.target=petState.x;petState.action=9;petState.until=petState.time+1.2;notice('HAPPY');return}
- if(y>=112){petState.target=Math.max(96,Math.min(568,x));petState.until=0;petState.nextWander=petState.time+8;if(y>=142){petState.food=petState.target;notice('SNACK')}else notice('ON MY WAY')}
+ if(y>=112){petState.target=Math.max(132,Math.min(516,x));petState.until=0;petState.nextWander=petState.time+8;if(y>=142){petState.food=petState.target;notice('SNACK')}else notice('ON MY WAY')}
 }
 let lastPetTime;
 function animatePet(now){if(lastPetTime!==undefined&&!document.hidden)tickPet(Math.min((now-lastPetTime)/1000,0.1));lastPetTime=now;pet();requestAnimationFrame(animatePet)}
 if(typeof requestAnimationFrame==='function')requestAnimationFrame(animatePet);
-function drawCreature(x,ground,action=0,frameIndex=0){
- const a=PMD.actions[action]||PMD.actions[0],pixels=a.frames[frameIndex%a.frames.length],scale=3;
- pixels.forEach((v,i)=>{if(v!==255)rect(Math.round(x-a.w*scale/2)+(i%a.w)*scale,ground-a.baseline*scale+Math.floor(i/a.w)*scale,scale,scale,PMD.palette[v])});
+function drawCreature(x,ground,action=0,frameIndex=0,species=habitat.species,maxScale=3){
+ const data=SPECIES[species],a=data.actions[action]||data.actions[0],pixels=a.frames[frameIndex%a.frames.length],scale=Math.min(a.scale,maxScale,ground===154?Math.max(1,Math.floor(70/a.baseline)):3);
+ pixels.forEach((v,i)=>{if(v!==255)rect(Math.round(x-a.w*scale/2)+(i%a.w)*scale,ground-a.baseline*scale+Math.floor(i/a.w)*scale,scale,scale,data.palette[v])});
 }
 function edge(){rect(628,75,2,22,P.dim);rect(625,82,2,8,P.dim)}
 function petStats(){
  g=document.getElementById('pet').getContext('2d');P=palettes[theme];rect(0,0,640,172,P.bg);
- text('CHARMANDER',22,17,2);small(sleeping?'RESTING':'CURIOUS',24,45,P.hot);small('LV '+Progression.level(habitat)+' / XP '+habitat.xp+'/90',24,61,P.lit);drawCreature(115,154,petState.action,petState.frame);
+ text(speciesName(),22,10,1);small('LV '+Progression.level(habitat)+' / XP '+habitat.xp,24,26,P.lit);drawCreature(115,154,petState.levelUp?7:petState.action,petState.frame,habitat.species,Progression.pending(habitat)?2:3);frame(548,116,44,44,P.dim);text('MOVES',552,133,1,P.lit);
+ if(Progression.pending(habitat)){frame(20,38,192,44,P.hot);text('EVOLVE >',32,55,1,P.hot)}
  Object.entries(care).forEach(([k,v],i)=>{let y=20+i*22;text(k.toUpperCase(),232,y,1,theme==='amiga'?P.lit:P.dim);rect(330,y,214,8,P.ghost);rect(330,y,Math.round(v*2.14),8,v<50?P.hot:P.lit);right(String(v),575,y,1,P.lit)});
  const nextTime=Progression.list.find(o=>o.seconds>habitat.elapsed),nextLevel=Progression.list.find(o=>o.level>Progression.level(habitat));
  small(nextTime?nextTime.id+' IN '+Math.ceil(nextTime.seconds-habitat.elapsed)+'S':'TIME GARDEN COMPLETE',232,98,P.lit);
  small(nextLevel?nextLevel.id+' AT LV '+nextLevel.level:'LEVEL GARDEN COMPLETE',232,108,P.hot);
- ['FEED','PLAY','SLEEP','CLEAN'].forEach((s,i)=>{let x=224+i*92;frame(x,116,84,44,P.dim);text(s,x+10,138,1,P.lit)});edge();
+ ['FEED','PLAY','SLEEP','CLEAN'].forEach((s,i)=>{let x=224+i*82;frame(x,116,76,44,P.dim);text(s,x+8,138,1,P.lit)});if(petState.levelUp)drawLevelUp(112,79);edge();
 }
 function landscape(){
  const env={vfd:['#000b0e','#08262a','#103b3c','#185050','#082d2c','#0c3a35','#267868','#42958c'],c64:['#352879','#483d8b','#6c5eb5','#76709e','#344e36','#405d39','#588d43','#b8c76f'],amiga:['#183a66','#355b87','#567e97','#86a6ad','#244f41','#396448','#729753','#d7bd77'],atari:['#181a50','#383878','#7060a0','#b090b0','#283c20','#405c28','#5c8030','#b8b060']}[theme];
+ const family=habitat.family;
+ if(family===7){env[1]='#204956';env[2]='#396c79';env[4]='#244a49';env[6]='#7da9a1'}
+ if(family===92){env[0]=theme==='vfd'?'#080d19':'#24243c';env[1]='#303447';env[2]='#4d5265';env[4]='#303d3c';env[6]='#768383'}
+ if(family===25){env[3]='#b8b88b';env[7]='#d4c381'}
  rect(0,0,640,172,env[0]);
  // Discrete stepped silhouettes: no antialiasing, no display chrome.
  for(let x=0;x<640;x+=4){let h=Math.round(60+22*Math.sin(x/78)+12*Math.sin(x/31));rect(x,h,4,132-h,env[1]);let near=Math.round(93+14*Math.sin(x/92+1)+7*Math.sin(x/27));rect(x,near,4,132-near,env[2])}
@@ -96,6 +140,13 @@ function landscape(){
  for(let y=143;y<172;y+=3){let w=76+Math.round((y-143)*1.7);rect(0,y,w,3,env[2]);rect(8+(y%13)*3,y,w/2,1,env[3])}
  for(let i=0;i<51;i++){let x=(i*97+19)%640,y=128+(i*17)%42;if(x<130&&y>142)continue;rect(x,y,3,1,env[6]);if(i%3===0)rect(x+1,y-3,1,4,env[6]);if(i%11===0){rect(x,y-3,2,2,env[7])}}
  rect(548,133,21,7,env[1]);rect(552,129,12,7,env[2]);
+ if([1,10,13,16].includes(family)){for(const x of [56,174,300,540]){rect(x,0,66,9,env[1]);rect(x+6,9,50,7,env[1]);rect(x+17,16,30,5,env[2])}}
+ if(family===1){rect(562,157,24,5,env[6]);rect(568,151,8,6,env[7])}
+ if(family===7){for(let y=150;y<172;y+=4){rect(535,y,62,3,env[2]);rect(543+(y%3)*6,y,24,1,env[3])}}
+ if(family===92){const drift=reducedMotion()?0:Math.floor(petState.time*.7)%12;for(let i=0;i<4;i++)rect(70+i*137+drift,73+i%2*13,66,2,env[2]);rect(568,156,13,10,env[2]);rect(571,151,7,5,env[2])}
+ if(family===16){line(548,38,554,41,env[3]);line(554,41,560,38,env[3]);line(565,30,570,33,env[3]);line(570,33,575,30,env[3])}
+ if(family===10){line(577,18,577,58,env[3]);rect(573,56,8,5,env[3])}
+ if(family===13){rect(571,159,20,3,env[6]);rect(581,153,4,6,env[7])}
  drawProps(env);
 }
 function drawProps(e){
@@ -106,18 +157,69 @@ function drawProps(e){
   if(id==='mushrooms'){for(let i=0;i<2;i++){rect(x+3+i*12,y+6+i*2,3,8-i*2,wood);rect(x+i*12,y+3+i*2,10,4,light);rect(x+2+i*12,y+i*2,6,3,light);rect(x+2+i*12,y+3+i*2,2,2,dark)}}
   if(id==='stump'){rect(x+3,y+5,22,15,dark);rect(x,y+2,28,6,wood);rect(x+4,y,20,3,light);rect(x+7,y+3,14,2,dark);rect(x+7,y+10,2,8,wood);rect(x+20,y+8,2,11,wood)}
   if(id==='pond'){rect(x+6,y,w-12,h,e[2]);rect(x,y+4,w,h-8,e[2]);rect(x+9,y+4,25,2,wood);rect(x+19,y+10,20,2,wood);rect(x+3,y+12,6,3,leaf)}
+  if(id==='well'){rect(x+4,y+12,24,9,wood);rect(x,y+10,32,4,light);rect(x+6,y+11,20,3,dark);rect(x+3,y+1,3,10,wood);rect(x+26,y+1,3,10,wood);rect(x+1,y,30,3,light);rect(x+15,y+2,2,7,dark);rect(x+12,y+7,8,3,light);rect(x+9,y+16,2,4,dark);rect(x+21,y+15,2,5,dark)}
+  if(id==='windmill'){
+   rect(x+13,y+25,18,43,wood);rect(x+16,y+21,12,5,dark);rect(x+11,y+28,22,4,light);rect(x+19,y+53,6,15,dark);rect(x+18,y+36,8,9,dark);rect(x+20,y+37,3,6,light);
+   const angle=reducedMotion()?0:petState.time*.9,cx=x+22,cy=y+22;
+   for(let blade=0;blade<4;blade++){const a=angle+blade*Math.PI/2;for(let r=4;r<=18;r+=3){const bx=Math.round(cx+Math.cos(a)*r),by=Math.round(cy+Math.sin(a)*r);rect(bx-2,by-2,4,4,r<10?dark:light)}}
+   rect(cx-3,cy-3,6,6,dark);rect(cx-1,cy-1,2,2,light);
+  }
   if(id==='shelter'){rect(x+5,y+19,32,29,wood);for(let i=0;i<6;i++)rect(x+3+i*3,y+16-i*3,36-i*6,4,dark);rect(x+14,y+29,14,19,dark);rect(x+4,y+44,34,4,leaf);rect(x+7,y+22,28,2,light)}
  }
 }
+function drawLevelUp(x,y){
+ const label='LEVEL UP!',level='LEVEL '+petState.levelUp;
+ rect(x-71,y-6,142,38,P.bg);text(label,x-width(label)/2,y,1,P.hot);text(level,x-width(level)/2,y+17,1,P.lit);
+ const phase=reducedMotion()?0:Math.floor(petState.time*5)%3;
+ for(const [dx,dy] of [[-81,4],[78,3],[-55,43],[53,47]]){const sy=y+dy-phase*2;rect(x+dx-3,sy,8,2,P.hot);rect(x+dx,sy-3,2,8,P.hot)}
+}
+function drawEvolution(){
+ g=document.getElementById('pet').getContext('2d');g.imageSmoothingEnabled=false;P=palettes[theme];landscape();
+ const target=habitat.evolution||Progression.pending(habitat);
+ if(evolutionPrompt){
+  rect(116,10,408,152,P.bg);frame(116,10,408,152,P.dim);
+  text('READY TO EVOLVE?',142,23,1,P.hot);
+  text(speciesName()+' > '+SPECIES[target].name.toUpperCase(),142,43,1,P.lit);
+  small('YOUR CHOICE. NO CHANGE UNTIL YOU TAP.',142,63,P.dim);
+  small('LATER KEEPS YOUR CURRENT POKEMON.',142,83,P.dim);
+  frame(144,112,166,44,P.hot);text('WITNESS',178,130,1,P.hot);
+  small(evolutionMethod(),142,98,P.hot);
+  frame(330,112,166,44,P.dim);text('LATER',378,130,1,P.lit);
+ }else{
+  const t=petState.time-evolutionStart;
+  // Two slow silhouette changes in 2.4s, no screen flashes or strobing.
+  const shown=reducedMotion()?habitat.species:t<.8?habitat.species:t<1.6?target:t<2?habitat.species:target;
+  drawCreature(320,148,0,Math.floor(t*5),shown);
+  rect(154,14,332,24,P.bg);text('EVOLVING / '+SPECIES[target].name.toUpperCase(),170,22,1,P.hot);
+  for(const [dx,dy] of [[-85,-45],[83,-24],[-66,10],[65,16]]){const y=85+dy+(reducedMotion()?0:Math.floor(t*2)%2*2);rect(320+dx,y,6,2,P.hot);rect(322+dx,y-2,2,6,P.hot)}
+ }
+}
+function reducedMotion(){return typeof matchMedia==='function'&&matchMedia('(prefers-reduced-motion: reduce)').matches}
 function pet(){
+ document.getElementById('pet').setAttribute('aria-label',speciesName()+' habitat. C: care; E: evolution; Enter: witness; Escape: later.');
+ document.getElementById('evolution').hidden=!Progression.pending(habitat)||!!habitat.evolution;
+ document.getElementById('witness').hidden=!evolutionPrompt;
+ document.getElementById('witness').textContent='Witness evolution — '+evolutionMethod();
+ document.getElementById('evolution').textContent=CATALOG[habitat.species].evolution?.kind==='level'?'Review pending evolution':evolutionMethod()+' — review';
+ document.getElementById('demoEvolution').disabled=CATALOG[habitat.species].evolution?.kind!=='level';
+ syncSelectors();
+ document.getElementById('defer').hidden=!evolutionPrompt;
+ if(habitat.evolution||evolutionPrompt){drawEvolution();return}
+ if(petView==='moves'){drawMoves();return}
  if(petView==='stats'){petStats();return}
  g=document.getElementById('pet').getContext('2d');g.imageSmoothingEnabled=false;P=palettes[theme];landscape();
  rect(Math.round(petState.x)-21,148,42,3,P.bg);
  if(petState.food!==null){let x=Math.round(petState.food);rect(x-5,144,10,8,P.hot);rect(x-3,142,6,2,P.hot);rect(x,139,2,4,P.green)}
- drawCreature(petState.x,148,petState.action,petState.frame);
- if(petState.notice){let x=Math.max(10,Math.min(500,petState.x-24));rect(x-5,48,width(petState.notice)+10,18,P.bg);text(petState.notice,x,53,1,P.lit)}edge();
+ drawCreature(petState.x,148,petState.levelUp?7:petState.action,petState.frame);
+ drawMoveEffect();
+ if(petState.levelUp)drawLevelUp(Math.max(90,Math.min(510,petState.x)),27);
+ const hint=Progression.offer(habitat)&&petState.time<petState.evolutionHintUntil?'EVOLUTION READY':petState.notice;
+ if(hint&&!petState.levelUp){let x=Math.max(10,Math.min(470,petState.x-24));rect(x-5,48,width(hint)+10,18,P.bg);text(hint,x,53,1,P.lit)}edge();
 }
 function render(){music();stocks();pet();document.querySelectorAll('[data-theme]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.theme===theme));document.getElementById('musicView').textContent=musicView?'Show now playing':'Show playlists';document.getElementById('play').textContent=playing?'Pause sample':'Play sample';document.getElementById('stockView').textContent=detail?'Show watchlist':'Inspect '+quotes[selectedQuote][0];document.getElementById('stockPage').textContent='Next watchlist page ('+(stockPage+1)+'/3)';document.getElementById('fresh').textContent=stale?'Simulate fresh quote':'Simulate stale quote'}
+function syncSelectors(){const f=document.getElementById('family'),m=document.getElementById('move');if(!f.innerHTML)f.innerHTML=Progression.families.map(id=>'<option value="'+id+'">'+CATALOG[id].name+'</option>').join('');f.value=String(habitat.family);if(m.dataset.species!==String(habitat.species)){m.innerHTML=CATALOG[habitat.species].moves.map(v=>'<option value="'+v.id+'">'+v.name+'</option>').join('');m.dataset.species=String(habitat.species);m.value=CATALOG[habitat.species].moves[0].id}}
+document.getElementById('family').onchange=e=>switchFamily(Number(e.target.value));
+document.getElementById('useMove').onclick=()=>useMove(document.getElementById('move').value);
 function setTheme(t){theme=t;render()}
 document.querySelectorAll('[data-theme]').forEach(b=>b.onclick=()=>setTheme(b.dataset.theme));document.getElementById('musicView').onclick=()=>{musicView=!musicView;render()};document.getElementById('play').onclick=()=>{playing=!playing;render()};document.getElementById('next').onclick=()=>{track=(track+1)%3;render()};document.getElementById('stockView').onclick=()=>{detail=!detail;render()};document.getElementById('stockPage').onclick=()=>{stockPage=(stockPage+1)%3;detail=false;render()};document.getElementById('fresh').onclick=()=>{stale=!stale;render()};
 function careAction(a){
@@ -131,11 +233,15 @@ function careAction(a){
   feedback={feed:'YUM',play:'HAPPY',clean:'SPARKLING'}[a];
  }notice(feedback);render();
 }
-document.getElementById('reset').onclick=()=>{const cleared=Progression.clear(habitatStorage);habitat=Progression.fresh();lastSave=0;care={food:64,joy:82,energy:46,hygiene:72};sleeping=false;feedback='A LITTLE HUNGRY';petView='habitat';petState=freshPet();render();document.getElementById('message').textContent=cleared?'Sample reset · saved progression and props cleared.':'Sample reset in this tab · could not clear browser storage.'};
-document.getElementById('demoTime').onclick=()=>{progressChange(()=>Progression.advance(habitat,120));render()};
-document.getElementById('demoLevel').onclick=()=>{progressChange(()=>{habitat.xp=Math.min(90,(Math.floor(habitat.xp/30)+1)*30)});render()};
+document.getElementById('reset').onclick=()=>{const cleared=Progression.clear(habitatStorage);habitat=Progression.fresh();lastSave=0;care={food:64,joy:82,energy:46,hygiene:72};sleeping=false;feedback='A LITTLE HUNGRY';petView='habitat';petState=freshPet();evolutionPrompt=false;evolutionStart=0;moveFx=null;render();document.getElementById('message').textContent=cleared?'Sample reset · saved progression and props cleared.':'Sample reset in this tab · could not clear browser storage.'};
+document.getElementById('demoTime').onclick=()=>{progressChange(()=>{habitat.demo=true;Progression.advance(habitat,120)});render()};
+document.getElementById('demoLevel').onclick=()=>{if(habitat.evolution)return;progressChange(()=>{habitat.demo=true;habitat.xp=Math.min(2970,(Math.floor(habitat.xp/30)+1)*30)});render()};
+document.getElementById('demoEvolution').onclick=()=>{if(habitat.evolution)return;progressChange(()=>{habitat.demo=true;const e=CATALOG[habitat.species].evolution;if(e?.kind==='level')habitat.xp=Math.max(habitat.xp,(e.level-1)*30)});render()};
+document.getElementById('evolution').onclick=openEvolution;
+document.getElementById('witness').onclick=()=>chooseEvolution(true);
+document.getElementById('defer').onclick=()=>chooseEvolution(false);
 if(typeof addEventListener==='function'){addEventListener('pagehide',saveHabitat);document.addEventListener('visibilitychange',()=>{lastPetTime=undefined;if(document.hidden)saveHabitat()})}
 document.querySelectorAll('canvas').forEach(c=>{c.style.cursor='pointer';c.onclick=e=>{const b=c.getBoundingClientRect(),x=(e.clientX-b.left)*640/b.width,y=(e.clientY-b.top)*172/b.height;if(c.id==='spotify'){if(musicView&&x<420&&y>=36&&y<126){track=Math.min(2,Math.floor((y-36)/30));musicView=false}else if(y>=119&&y<=142){if(x>=343)musicView=true;else if(x>=184&&x<241)playing=!playing;else if(x>=119&&x<306)track=(track+(x<184?2:1))%3}}if(c.id==='stocks'){if(!detail&&y>=129&&y<146&&x>440){stockPage=(stockPage+1)%3}else if(!detail&&y>=53&&y<137){const row=Math.floor((y-53)/28),idx=stockPage*3+row;if(idx<quotes.length){selectedQuote=idx;detail=true}}else if(detail)detail=false;}if(c.id==='pet')touchPet(x,y);render()}});
-document.getElementById('pet').onkeydown=e=>{const k=e.key.toLowerCase();if(!['c','escape','arrowleft','arrowright','p','f'].includes(k))return;e.preventDefault();if(k==='c'||k==='escape')touchPet(620,86);else if(petView==='habitat'){if(k==='p')touchPet(petState.x,100);if(k==='f')touchPet(Math.min(568,petState.x+65),155);if(k==='arrowleft'||k==='arrowright')touchPet(petState.x+(k==='arrowleft'?-65:65),124)}render()};
+document.getElementById('pet').onkeydown=e=>{const k=e.key.toLowerCase();if(k==='e'){e.preventDefault();openEvolution();return}if(evolutionPrompt&&(k==='enter'||k==='escape')){e.preventDefault();chooseEvolution(k==='enter');return}if(!['c','escape','arrowleft','arrowright','p','f'].includes(k))return;e.preventDefault();if(k==='c'||k==='escape')touchPet(620,86);else if(petView==='habitat'){if(k==='p')touchPet(petState.x,100);if(k==='f')touchPet(Math.min(568,petState.x+65),155);if(k==='arrowleft'||k==='arrowright')touchPet(petState.x+(k==='arrowleft'?-65:65),124)}render()};
 if(new URLSearchParams(location.search).has('sheet'))document.body.classList.add('sheet');render();
 </script></html>
