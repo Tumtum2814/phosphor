@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
   <title>Phosphor — Tumtum2814 experimental fork</title>
-  <meta name="description" content="Tumtum2814 experimental fork of Phosphor. Compiled-plugin infrastructure in development; Spotify, stocks and Pokémon are browser prototypes only. Experimental framework firmware available for testing.">
+  <meta name="description" content="Tumtum2814 experimental fork of Phosphor. Experimental embedded Pokémon app: 23 forms, 8 families, saved progress, evolution and move effects. Spotify and stocks remain browser-only.">
   <meta property="og:title" content="Phosphor — Tumtum2814 experimental fork">
-  <meta property="og:description" content="Experimental plugin-framework firmware for testing. Pokemon, stocks and Spotify screens are not included.">
+  <meta property="og:description" content="Experimental Pokémon firmware with 23 forms and matching sprite assets, ready for hardware testing.">
   <style>
     :root {
       --bg: #10191b; --surface: #182326; --line: #35494c;
@@ -76,7 +76,7 @@
       <div>
         <p class="eyebrow">Tumtum2814 experimental fork</p>
         <h1 id="intro">Retro display.<br><span>New experiments.</span></h1>
-        <p class="lede">Exploring a plugin system for Phosphor on the Waveshare ESP32-S3-Touch-LCD-3.49. Experimental framework build available for testing; new plugin screens are not included.</p>
+        <p class="lede">Exploring a plugin system for Phosphor on the Waveshare ESP32-S3-Touch-LCD-3.49. Experimental Pokémon firmware available for hardware testing, with 23 forms, saved care and witnessed evolution.</p>
         <a class="source" href="https://github.com/Tumtum2814/phosphor/tree/feat/plugin-system">Explore feat/plugin-system <span aria-hidden="true">&nbsp;↗</span></a>
       </div>
       <figure>
@@ -86,18 +86,20 @@
     </section>
 
     <section class="release" aria-labelledby="release-title">
-      <p class="eyebrow">Experimental test build / plugin-dev-5f7675f</p>
-      <h2 id="release-title">Test the plugin framework.</h2>
-      <p><strong>This build does NOT include the Pokémon habitat, Spotify, or stocks screens.</strong> Those remain browser prototypes. No firmware plugins are registered, so the new settings section will have no plugin switches yet.</p>
-      <p>Contains compiled-plugin registration, lifecycle cleanup and saved settings support. Built locally from <a href="https://github.com/Tumtum2814/phosphor/commit/5f7675f7682806a8fd218373e52ecadcb8778e2e">commit 5f7675f</a>. Host tests and compilation passed; this build has not been tested on your board. It is not a GitHub Actions build and has no signed provenance attestation.</p>
-      <p><strong>Flashing replaces the firmware currently on the board. This page does not back it up.</strong> Export your radio/settings and make a flash backup if needed before proceeding. For your existing Phosphor v2 device, leave <strong>Erase device unticked</strong> to avoid intentionally clearing settings; preservation is not guaranteed. Erasing deletes saved settings. Recovery to upstream requires reinstalling from its installer below.</p>
-      <p>Use desktop Chrome or Edge, connect the Waveshare ESP32-S3-Touch-LCD-3.49 with a USB-C data cable, then choose the USB JTAG/serial port. Nothing is flashed until you complete the installer's confirmations.</p>
+      <p class="eyebrow">Experimental Pokémon build / pet-dev-79a8741</p>
+      <h2 id="release-title">Install the Pokémon app.</h2>
+      <p><strong>This build includes the embedded Pokémon app and its matching sprite asset pack.</strong> All 23 forms across eight families, animated habitats, care, saved progress, witnessed evolution, well/windmill props and visual move effects are included. Spotify and stocks are not implemented in this firmware.</p>
+      <p>Built locally from <a href="https://github.com/Tumtum2814/phosphor/commit/79a8741ad3c64aa38f455aff6dbe0d25ecbf6155">commit 79a8741</a>. Compilation, sanitizer tests and independent code review passed. <strong>Not yet tested on physical hardware.</strong> This is not a GitHub Actions firmware build and has no signed provenance attestation.</p>
+      <p><strong>Flashing replaces your installed firmware. This page does not back it up.</strong> Export settings or make a flash backup first if needed. When upgrading an existing Phosphor v2 device, leave <strong>Erase device unticked</strong> to avoid intentionally clearing Wi-Fi/settings. Preservation is not guaranteed; erasing clears settings and pet progress. Recovery to upstream requires its separate installer below.</p>
+      <p>Use desktop Chrome or Edge and a USB-C data cable. Choose the Waveshare ESP32-S3-Touch-LCD-3.49 USB JTAG/serial port and complete the installer confirmations. The firmware and sprite assets must both finish writing.</p>
       <esp-web-install-button manifest="manifest.json">
-        <button slot="activate" type="button" class="source">Install experimental framework firmware</button>
+        <button slot="activate" type="button" class="source">Install experimental Pokémon firmware</button>
         <span slot="unsupported">USB installation needs Chrome or Edge on a computer.</span>
         <span slot="not-allowed">The installer requires HTTPS.</span>
       </esp-web-install-button>
-      <p class="note"><a href="firmware/plugin-dev-5f7675f/build-info.json">Build details</a> · <a href="firmware/plugin-dev-5f7675f/SHA256SUMS.txt">SHA-256 checksums</a>. Only firmware and upstream scene assets are flashed, not the browser Pokémon sprite pack.</p>
+      <p><strong>After reboot:</strong> swipe to <strong>Play → POKEMON</strong>. Tap the middle-right edge for stats, care, families, moves and options. The <strong>POKEMON</strong> switch in web settings enables/disables the app and survives reboot. Each family has separate progress. Browser saves are not imported.</p>
+      <p class="note">Progress advances only while the app is open and awake; no offline need decay. Moves are visual interactions, not battles. Pikachu uses a confirmed Thunder Stone action; Haunter uses explicitly simulated trade, not network trading.</p>
+      <p class="note"><a href="firmware/pet-dev-79a8741/build-info.json">Build details</a> · <a href="firmware/pet-dev-79a8741/SHA256SUMS.txt">SHA-256 checksums</a> · <a href="firmware/pet-dev-79a8741/POKEMON-ASSET-LICENSES.md">Sprite credits and licenses</a> · <a href="firmware/pet-dev-79a8741/FIRMWARE-LICENSE.txt">Firmware source license</a>. Sprite resources retain separate non-commercial notices; no underlying Pokémon rights or commercial clearance is claimed.</p>
     </section>
 
     <section class="section" aria-labelledby="development-title">
@@ -105,9 +107,9 @@
       <div>
         <dl>
           <dt>In the source</dt>
-          <dd>The fork has compiled-plugin infrastructure. That foundation is development work, not evidence that new plugin experiences are ready on the device.</dd>
+          <dd>The embedded C++ Pokémon app is included in this test build, with all 23 forms, independent family saves, care, evolution and move effects. Physical-device validation is still outstanding.</dd>
           <dt>In the browser</dt>
-          <dd>Spotify, stocks and Pokémon are browser prototypes, not firmware plugins. Their sample data and simulated interactions do not provide live playback, market data or an on-device pet.</dd>
+          <dd>Spotify and stocks remain browser-only samples, with no live playback or market feed. A separate Pokémon browser example is also available as source; the firmware now has its own on-device implementation.</dd>
         </dl>
         <a class="source" href="https://github.com/Tumtum2814/phosphor/blob/feat/plugin-system/design/plugins/prototype.html">Browse prototype source on GitHub <span aria-hidden="true">&nbsp;↗</span></a>
         <p class="note">This opens the HTML source in the fork repository, not a hosted demo or a firmware installer.</p>

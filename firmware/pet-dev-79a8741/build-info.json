@@ -1,0 +1,29 @@
+{
+  "version": "pet-dev-79a8741",
+  "source_commit": "79a8741ad3c64aa38f455aff6dbe0d25ecbf6155",
+  "source_url": "https://github.com/Tumtum2814/phosphor/tree/79a8741ad3c64aa38f455aff6dbe0d25ecbf6155",
+  "build_origin": "Local macOS Arduino CLI 1.6.0, ESP32 core 3.3.12; not a GitHub Actions firmware build; no signed provenance attestation.",
+  "validation": "ESP32 compile, ASan/UBSan model/sprite/controller/asset-lifetime tests, regression tests and independent code review passed. Hardware not yet tested.",
+  "features": [
+    "Pokemon app under Play, saved web-toggle",
+    "23 forms across 8 families",
+    "animated habitat, care and NVS family progress",
+    "witnessed adjacent evolution including item and simulated trade",
+    "time/level props including well and windmill",
+    "9 visual move categories and reduced motion"
+  ],
+  "not_included": [
+    "live Spotify audio or metadata",
+    "live stocks"
+  ],
+  "asset_bytes": 3987873,
+  "species_count": 23,
+  "family_count": 8,
+  "sha256": {
+    "bootloader.bin": "84bb365666003b051f564d04380d0cf5d9d85c420ddafe9fc863071b49e49bfc",
+    "partitions.bin": "e061a8d623fa6d94c12b72bebe90a81c7d7469a8c2c10bb1f480c96531d5dbdb",
+    "boot_app0.bin": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0",
+    "phosphor.bin": "16e41e2f7e3124bf77a0eaf3aeded5227ed268ad8cea50ca04a8887326b6d58e",
+    "assets.bin": "5ff05e594723a2e447674c663c8b94d446f8706118d270915b99e44d4752167e"
+  }
+}
