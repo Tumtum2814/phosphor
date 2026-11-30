@@ -25,7 +25,7 @@ section { border-top: 1px solid var(--line); padding: 22px 0 6px; }
 h2 { font: 600 12px/1 ui-monospace, Menlo, monospace; letter-spacing: .14em; text-transform: uppercase; color: var(--dim); margin: 0 0 14px; }
 label { display: block; color: var(--dim); font-size: 13px; margin: 0 0 6px; }
 input, select, button { font: inherit; color: inherit; }
-input[type=text], input[type=number], input[type=url], select {
+input[type=text], input[type=password], input[type=number], input[type=url], select {
   width: 100%; background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); padding: 10px 12px; outline: none;
 }
 input:focus, select:focus { border-color: var(--lit); }
@@ -149,6 +149,24 @@ button.warn:hover { border-color: var(--hot); color: var(--hot); }
       <button id="import">Import list</button>
       <input id="import-file" type="file" accept=".txt,text/plain" hidden>
     </div>
+  </section>
+  <section id="integrations">
+    <h2>Integrations — write-only credentials</h2>
+    <p class="hint">Use only trusted private Wi-Fi, never guest/public Wi-Fi. Local HTTP is not encrypted; keys in NVS are not encrypted by default. Anyone on your trusted LAN may change these settings.</p>
+    <p id="integration-status" role="status">Loading integration status…</p>
+    <label for="integration-client">Spotify client ID (max 64)</label>
+    <input id="integration-client" type="password" maxlength="64" autocomplete="off">
+    <label for="integration-refresh">Spotify refresh token (max 2048; normally supplied by local helper)</label>
+    <input id="integration-refresh" type="password" maxlength="2048" autocomplete="off">
+    <p class="hint">Register redirect http://127.0.0.1:8765/callback in your Spotify app, then run locally: python3 tools/spotify_authorize.py --device http://DEVICE-IP --client-id YOUR_CLIENT_ID. No client secret is needed; authorize in your computer browser. See docs/INTEGRATIONS-SETUP.md.</p>
+    <label for="integration-key">Your Alpaca API key (max 128)</label>
+    <input id="integration-key" type="password" maxlength="128" autocomplete="off">
+    <label for="integration-secret">Your Alpaca API secret (max 128)</label>
+    <input id="integration-secret" type="password" maxlength="128" autocomplete="off">
+    <label for="integration-symbols">Stock symbols (1–8 comma-separated; A–Z, digits, dot, dash; max 11 each)</label>
+    <input id="integration-symbols" type="text" autocomplete="off" placeholder="DIS, GOOGL, NVDA, TSLA, AAPL, MSFT, AMZN, META">
+    <p class="hint">Blank inputs keep saved values. Saved secrets are never displayed. Saving does not test provider access.</p>
+    <div class="tools"><button id="integration-save" class="primary">Save Integration</button><button id="integration-clear-spotify">Disconnect Spotify</button><button id="integration-clear-stocks">Clear stock credentials</button></div>
   </section>
 </main>
 <div class="bar"><div class="bar-in"><span id="status"></span><button class="primary" id="save">Save</button></div></div>
@@ -404,6 +422,39 @@ $('#save').onclick = async () => {
     r.ok ? status(w('saved'), 'ok') : status(t, 'err');
   } catch (e) { status(e.message, 'err'); }
 };
+
+// Integration fields deliberately never enter S, serialize(), imports or exports.
+const integrationFields = [['integration-client','spotify_client_id'],['integration-refresh','spotify_refresh_token'],['integration-key','alpaca_key'],['integration-secret','alpaca_secret']];
+function integrationStatus(j) {
+  $('#integration-status').textContent = `Spotify: ${j.spotify_configured ? 'configured' : 'not configured'}; stocks: ${j.stocks_configured ? 'configured' : 'not configured'}. Saved credentials are hidden.`;
+  if (Array.isArray(j.stock_symbols)) $('#integration-symbols').placeholder = j.stock_symbols.join(', ');
+}
+async function integrationRead() {
+  try {
+    const r = await fetch('/api/integrations', {cache:'no-store'});
+    if (!r.ok) throw new Error();
+    integrationStatus(await r.json());
+  } catch (_) { $('#integration-status').textContent = 'Integration status unavailable.'; }
+}
+async function integrationWrite(payload) {
+  try {
+    const r = await fetch('/api/integrations', {method:'POST', headers:{'Content-Type':'application/json','X-Phosphor':'1'}, body:JSON.stringify(payload), cache:'no-store'});
+    if (!r.ok) throw new Error();
+    integrationFields.forEach(([id]) => $('#' + id).value = '');
+    $('#integration-symbols').value = '';
+    await integrationRead();
+  } catch (_) { $('#integration-status').textContent = 'Integration save failed. Check fields and trusted LAN connection.'; }
+}
+$('#integration-save').onclick = async () => {
+  const payload = {};
+  integrationFields.forEach(([id,key]) => { const value = $('#' + id).value; if (value !== '') payload[key] = value; });
+  const symbols = $('#integration-symbols').value.trim();
+  if (symbols) payload.stock_symbols = symbols.split(',').map(s => s.trim());
+  await integrationWrite(payload);
+};
+$('#integration-clear-spotify').onclick = async () => { if (confirm('Disconnect Spotify and erase its saved client ID and refresh token?')) await integrationWrite({clear_spotify:true}); };
+$('#integration-clear-stocks').onclick = async () => { if (confirm('Erase both saved Alpaca credentials and restore default symbols?')) await integrationWrite({clear_stocks:true}); };
+integrationRead();
 
 fetch('/api/settings').then(r => r.text()).then(t => {
   const s = parse(t);

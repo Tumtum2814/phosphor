@@ -29,6 +29,7 @@ DEFINES="-DBOARD_TOUCH349 -DAUDIO_NO_FLAC -DAUDIO_NO_OPUS -DAUDIO_NO_VORBIS"
 U8G2_VERSION="2.36.18"
 SENSORLIB_VERSION="0.3.1"
 WIFIMANAGER_VERSION="2.0.17"
+ARDUINOJSON_VERSION="7.4.2"
 
 VERSION="${PHOSPHOR_VERSION:-$(git describe --tags --always 2>/dev/null || echo dev)}"
 
@@ -38,12 +39,13 @@ command -v arduino-cli >/dev/null || { echo "arduino-cli not found: https://ardu
 # The generator checks the pinned source assets; artwork remains separately licensed.
 python3 tools/generate_pet_assets.py
 
-arduino-cli lib install "U8g2@${U8G2_VERSION}" "WiFiManager@${WIFIMANAGER_VERSION}" "SensorLib@${SENSORLIB_VERSION}"
+arduino-cli lib install "U8g2@${U8G2_VERSION}" "WiFiManager@${WIFIMANAGER_VERSION}" "SensorLib@${SENSORLIB_VERSION}" "ArduinoJson@${ARDUINOJSON_VERSION}"
 
 arduino-cli compile --fqbn "$FQBN" \
   --libraries libraries \
   --build-property "compiler.c.extra_flags=${DEFINES}" \
   --build-property "compiler.cpp.extra_flags=${DEFINES} -DFW_VERSION=\"${VERSION}\"" \
+  --build-property "compiler.c.elf.extra_flags=-Wl,--wrap=esp_mbedtls_mem_calloc" \
   --build-property "upload.maximum_size=${APP_MAX}" \
   --build-path "$BUILD" "$SKETCH"
 

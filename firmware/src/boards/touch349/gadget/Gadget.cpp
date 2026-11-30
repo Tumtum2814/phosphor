@@ -5,6 +5,10 @@
 #include "TimerFaces.h"
 #include "Apps.h"
 #include "PetApp.h"
+#include "IntegrationConfig.h"
+#include "NetworkApps.h"
+#include "SpotifyApp.h"
+#include "StocksApp.h"
 #include "RetroScene.h"
 #include <Preferences.h>
 #include "../../../core/Assets.h"
@@ -969,6 +973,14 @@ void Gadget_Begin(uint16_t *canvas, I2cMasterBus *bus, void (*amp)(bool))
   PetApp_Begin();
   if (!Apps_RegisterPlugin(&APP_POKEMON, Mode::Play, APPS_PLUGIN_API_VERSION, true)) {
     Serial.println("Pokemon plugin registration failed");
+  }
+  integrations::begin();
+  NetworkApps_Begin();
+  if (!Apps_RegisterPlugin(&APP_SPOTIFY, Mode::Play, APPS_PLUGIN_API_VERSION, true)) {
+    Serial.println("Spotify plugin registration failed");
+  }
+  if (!Apps_RegisterPlugin(&APP_STOCKS, Mode::Tools, APPS_PLUGIN_API_VERSION, true)) {
+    Serial.println("Stocks plugin registration failed");
   }
 }
 

@@ -34,6 +34,7 @@
 #include "UpdateCheck.h"
 #ifdef BOARD_TOUCH349
 #include "../boards/touch349/gadget/Motion.h"
+#include "../boards/touch349/gadget/IntegrationConfig.h"
 #endif
 #if __has_include("../../secrets.h")
 #include "../../secrets.h"
@@ -173,8 +174,11 @@ static void restartSoon(const char *reply)
 
 static void setupRoutes()
 {
-  static const char *header_keys[] = { "X-Token", "X-Phosphor" };
-  server.collectHeaders(header_keys, 2);
+  static const char *header_keys[] = { "X-Token", "X-Phosphor", "Origin", "Host", "Content-Type" };
+  server.collectHeaders(header_keys, 5);
+#ifdef BOARD_TOUCH349
+  integrations::registerRoutes(server);
+#endif
 
   server.on("/", HTTP_GET, []() {
     server.send_P(200, "text/html; charset=utf-8", CONTROL_PAGE);
