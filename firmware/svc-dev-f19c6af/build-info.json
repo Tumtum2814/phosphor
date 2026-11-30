@@ -1,0 +1,88 @@
+{
+  "version": "svc-dev-f19c6af",
+  "source_commit": "f19c6af15ad99d0f116db7c183063e90de31bb81",
+  "source_url": "https://github.com/Tumtum2814/phosphor/tree/f19c6af15ad99d0f116db7c183063e90de31bb81",
+  "build_origin": "Local clean detached git worktree; macOS Arduino CLI 1.6.0; ESP32 core 3.3.12; not a GitHub Actions firmware build; no signed attestation.",
+  "validation": [
+    "full ESP32 build",
+    "final ELF TLS allocator pointer check",
+    "plugin/config/provider/HTTP sanitizer fixtures",
+    "7 OAuth helper unit tests",
+    "pet model/sprite/controller sanitizer regressions",
+    "23 exact pet resources / 8 families / 99 packed entries",
+    "targeted independent connector review"
+  ],
+  "features": [
+    "saved compiled-plugin enable controls",
+    "Pokemon: 23 forms, eight families, habitats, care, saved progression and witnessed evolution",
+    "Alpaca IEX stocks: own credentials required; single-exchange coverage, timestamps and stale states",
+    "Spotify Web API: now-playing, playlists, device selection and remote controls; own Developer app authorization required",
+    "write-only integration setup in device web settings"
+  ],
+  "not_included": [
+    "native Spotify speaker playback",
+    "third-party native audio engine or experimental audio spike",
+    "provider credentials",
+    "live-account or physical hardware validation"
+  ],
+  "security_limits": [
+    "trusted-LAN HTTP setup; no LAN-client authentication or encryption",
+    "NVS credentials not encrypted",
+    "synchronous SDK TLS calls cannot be interrupted; exchange budget is not a hard TLS wall-clock guarantee"
+  ],
+  "hardware_tested": false,
+  "partitions": {
+    "nvs": {
+      "offset": 36864,
+      "size": 20480,
+      "type": 1,
+      "subtype": 2
+    },
+    "otadata": {
+      "offset": 57344,
+      "size": 8192,
+      "type": 1,
+      "subtype": 0
+    },
+    "app0": {
+      "offset": 65536,
+      "size": 4718592,
+      "type": 0,
+      "subtype": 16
+    },
+    "app1": {
+      "offset": 4784128,
+      "size": 4718592,
+      "type": 0,
+      "subtype": 17
+    },
+    "assets": {
+      "offset": 9502720,
+      "size": 6291456,
+      "type": 1,
+      "subtype": 64
+    },
+    "ffat": {
+      "offset": 15794176,
+      "size": 917504,
+      "type": 1,
+      "subtype": 129
+    },
+    "coredump": {
+      "offset": 16711680,
+      "size": 65536,
+      "type": 1,
+      "subtype": 3
+    }
+  },
+  "sha256": {
+    "bootloader.bin": "84bb365666003b051f564d04380d0cf5d9d85c420ddafe9fc863071b49e49bfc",
+    "partitions.bin": "e061a8d623fa6d94c12b72bebe90a81c7d7469a8c2c10bb1f480c96531d5dbdb",
+    "boot_app0.bin": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0",
+    "phosphor.bin": "fa45a468d7dfe58b64143eb1c6149508b141344e35f9e46c6cf494cae15746c2",
+    "assets.bin": "88d445cc22903076573872068cc2e5b075d30f5428987f5cd7262fb16bc6b917"
+  },
+  "asset_bytes": 3987873,
+  "species_count": 23,
+  "family_count": 8
+}

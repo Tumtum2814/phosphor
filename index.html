@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
   <title>Phosphor — Tumtum2814 experimental fork</title>
-  <meta name="description" content="Tumtum2814 experimental fork of Phosphor. Experimental embedded Pokémon app: 23 forms, 8 families, saved progress, evolution and move effects. Spotify and stocks remain browser-only.">
+  <meta name="description" content="Tumtum2814 experimental Phosphor firmware: Pokémon habitat, Alpaca IEX stocks and Spotify now-playing, playlists and remote controls. Spotify speaker audio is not included.">
   <meta property="og:title" content="Phosphor — Tumtum2814 experimental fork">
-  <meta property="og:description" content="Experimental Pokémon firmware with 23 forms and matching sprite assets, ready for hardware testing.">
+  <meta property="og:description" content="Experimental Pokémon, stocks and Spotify controller firmware, ready for local hardware testing. No Spotify speaker audio.">
   <style>
     :root {
       --bg: #10191b; --surface: #182326; --line: #35494c;
@@ -76,7 +76,7 @@
       <div>
         <p class="eyebrow">Tumtum2814 experimental fork</p>
         <h1 id="intro">Retro display.<br><span>New experiments.</span></h1>
-        <p class="lede">Exploring a plugin system for Phosphor on the Waveshare ESP32-S3-Touch-LCD-3.49. Experimental Pokémon firmware available for hardware testing, with 23 forms, saved care and witnessed evolution.</p>
+        <p class="lede">Experimental plugins for Phosphor on the Waveshare ESP32-S3-Touch-LCD-3.49: a Pokémon habitat, Alpaca IEX stocks and Spotify now-playing, playlists and remote controls.</p>
         <a class="source" href="https://github.com/Tumtum2814/phosphor/tree/feat/plugin-system">Explore feat/plugin-system <span aria-hidden="true">&nbsp;↗</span></a>
       </div>
       <figure>
@@ -86,20 +86,22 @@
     </section>
 
     <section class="release" aria-labelledby="release-title">
-      <p class="eyebrow">Experimental Pokémon build / pet-dev-79a8741</p>
-      <h2 id="release-title">Install the Pokémon app.</h2>
-      <p><strong>This build includes the embedded Pokémon app and its matching sprite asset pack.</strong> All 23 forms across eight families, animated habitats, care, saved progress, witnessed evolution, well/windmill props and visual move effects are included. Spotify and stocks are not implemented in this firmware.</p>
-      <p>Built locally from <a href="https://github.com/Tumtum2814/phosphor/commit/79a8741ad3c64aa38f455aff6dbe0d25ecbf6155">commit 79a8741</a>. Compilation, sanitizer tests and independent code review passed. <strong>Not yet tested on physical hardware.</strong> This is not a GitHub Actions firmware build and has no signed provenance attestation.</p>
+      <p class="eyebrow">Experimental plugin build / svc-dev-f19c6af</p>
+      <h2 id="release-title">Install the plugin firmware.</h2>
+      <p><strong>Includes Pokémon and its matching sprite pack, Alpaca IEX stocks, and a Spotify Web API controller.</strong> Pokémon retains all 23 forms across eight families, animated habitats, care, saved progress, witnessed evolution, props and visual move effects. Stocks show source timestamps and stale/error states; Spotify supports now-playing, playlists and existing-device controls.</p>
+      <p><strong>Spotify speaker audio is not included.</strong> Spotify controls play on an existing Spotify device, not this board’s speaker. Stocks require your own Alpaca credentials; Spotify requires local authorization with your Developer app. No credentials or sample market feed are bundled.</p>
+      <p>Built locally from a clean checkout of <a href="https://github.com/Tumtum2814/phosphor/commit/f19c6af15ad99d0f116db7c183063e90de31bb81">commit f19c6af</a>. Compilation, sanitizer/regression tests and targeted independent connector review passed. <strong>This image has not been validated on physical hardware or with live provider accounts.</strong> This is not a GitHub Actions firmware build and has no signed provenance attestation.</p>
       <p><strong>Flashing replaces your installed firmware. This page does not back it up.</strong> Export settings or make a flash backup first if needed. When upgrading an existing Phosphor v2 device, leave <strong>Erase device unticked</strong> to avoid intentionally clearing Wi-Fi/settings. Preservation is not guaranteed; erasing clears settings and pet progress. Recovery to upstream requires its separate installer below.</p>
       <p>Use desktop Chrome or Edge and a USB-C data cable. Choose the Waveshare ESP32-S3-Touch-LCD-3.49 USB JTAG/serial port and complete the installer confirmations. The firmware and sprite assets must both finish writing.</p>
-      <esp-web-install-button manifest="manifest.json">
-        <button slot="activate" type="button" class="source">Install experimental Pokémon firmware</button>
+      <esp-web-install-button manifest="firmware/svc-dev-f19c6af/manifest.json">
+        <button slot="activate" type="button" class="source">Install experimental plugin firmware</button>
         <span slot="unsupported">USB installation needs Chrome or Edge on a computer.</span>
         <span slot="not-allowed">The installer requires HTTPS.</span>
       </esp-web-install-button>
-      <p><strong>After reboot:</strong> swipe to <strong>Play → POKEMON</strong>. Tap the middle-right edge for stats, care, families, moves and options. The <strong>POKEMON</strong> switch in web settings enables/disables the app and survives reboot. Each family has separate progress. Browser saves are not imported.</p>
+      <p><strong>After reboot:</strong> find <strong>POKEMON</strong> and <strong>SPOTIFY</strong> under <strong>Play</strong>, and <strong>STOCKS</strong> under <strong>Tools</strong>. Their web-settings switches enable/disable each app and survive reboot. In Pokémon, tap the middle-right edge for care and options; each family has separate progress. Browser saves are not imported.</p>
+      <p><strong>Connect your accounts:</strong> open <code>http://DEVICE-IP/settings</code> on private, trusted Wi-Fi. Use the separate integration section for Alpaca and follow the <a href="firmware/svc-dev-f19c6af/INTEGRATIONS-SETUP.md">Spotify local authorization instructions</a>. Blank inputs retain saved credentials; explicit clear disconnects them. Device HTTP and NVS credentials are <strong>not encrypted</strong>, and the LAN setup has no user authentication. Do not use public Wi-Fi or expose it to the Internet. Never paste keys or tokens into chat.</p>
       <p class="note">Progress advances only while the app is open and awake; no offline need decay. Moves are visual interactions, not battles. Pikachu uses a confirmed Thunder Stone action; Haunter uses explicitly simulated trade, not network trading.</p>
-      <p class="note"><a href="firmware/pet-dev-79a8741/build-info.json">Build details</a> · <a href="firmware/pet-dev-79a8741/SHA256SUMS.txt">SHA-256 checksums</a> · <a href="firmware/pet-dev-79a8741/POKEMON-ASSET-LICENSES.md">Sprite credits and licenses</a> · <a href="firmware/pet-dev-79a8741/FIRMWARE-LICENSE.txt">Firmware source license</a>. Sprite resources retain separate non-commercial notices; no underlying Pokémon rights or commercial clearance is claimed.</p>
+      <p class="note"><a href="firmware/svc-dev-f19c6af/build-info.json">Build details</a> · <a href="firmware/svc-dev-f19c6af/SHA256SUMS.txt">SHA-256 checksums</a> · <a href="firmware/svc-dev-f19c6af/CONNECTOR-VALIDATION.md">Validation and limitations</a> · <a href="firmware/svc-dev-f19c6af/POKEMON-ASSET-LICENSES.md">Sprite credits and licenses</a> · <a href="firmware/svc-dev-f19c6af/FIRMWARE-LICENSE.txt">Firmware source license</a>. Sprite resources retain separate non-commercial notices; no underlying Pokémon rights or commercial clearance is claimed.</p>
     </section>
 
     <section class="section" aria-labelledby="development-title">
@@ -107,9 +109,9 @@
       <div>
         <dl>
           <dt>In the source</dt>
-          <dd>The embedded C++ Pokémon app is included in this test build, with all 23 forms, independent family saves, care, evolution and move effects. Physical-device validation is still outstanding.</dd>
+          <dd>Embedded Pokémon, Alpaca IEX stocks and Spotify Web API controls are included. Provider data needs your own account setup. Physical-device and live-account validation remain outstanding; native Spotify speaker playback is unfinished and excluded.</dd>
           <dt>In the browser</dt>
-          <dd>Spotify and stocks remain browser-only samples, with no live playback or market feed. A separate Pokémon browser example is also available as source; the firmware now has its own on-device implementation.</dd>
+          <dd>The visual studies remain separate source examples, not live data or a browser-to-device save migration. All three apps now have embedded implementations, but only Spotify metadata and remote control—not speaker streaming—are in this firmware.</dd>
         </dl>
         <a class="source" href="https://github.com/Tumtum2814/phosphor/blob/feat/plugin-system/design/plugins/prototype.html">Browse prototype source on GitHub <span aria-hidden="true">&nbsp;↗</span></a>
         <p class="note">This opens the HTML source in the fork repository, not a hosted demo or a firmware installer.</p>

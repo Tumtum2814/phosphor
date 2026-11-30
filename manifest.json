@@ -1,29 +1,29 @@
 {
-  "name": "Phosphor",
-  "version": "pet-dev-79a8741",
+  "name": "Phosphor experimental plugins",
+  "version": "svc-dev-f19c6af",
   "new_install_prompt_erase": false,
   "builds": [
     {
       "chipFamily": "ESP32-S3",
       "parts": [
         {
-          "path": "firmware/pet-dev-79a8741/bootloader.bin",
+          "path": "firmware/svc-dev-f19c6af/bootloader.bin",
           "offset": 0
         },
         {
-          "path": "firmware/pet-dev-79a8741/partitions.bin",
+          "path": "firmware/svc-dev-f19c6af/partitions.bin",
           "offset": 32768
         },
         {
-          "path": "firmware/pet-dev-79a8741/boot_app0.bin",
+          "path": "firmware/svc-dev-f19c6af/boot_app0.bin",
           "offset": 57344
         },
         {
-          "path": "firmware/pet-dev-79a8741/phosphor.bin",
+          "path": "firmware/svc-dev-f19c6af/phosphor.bin",
           "offset": 65536
         },
         {
-          "path": "firmware/pet-dev-79a8741/assets.bin",
+          "path": "firmware/svc-dev-f19c6af/assets.bin",
           "offset": 9502720
         }
       ]
