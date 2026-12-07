@@ -425,6 +425,25 @@ static void plugin_preference_capacity_is_bounded_and_updates_do_not_consume_slo
   settings::begin();
   CHECK(!settings::pluginEnabled("future-enabled", true));
 }
+
+static void screen_orientation_setting_roundtrips_and_rejects_invalid_values()
+{
+  settings::begin();
+  String err;
+  CHECK(settings::apply("rotate180=0\n", err));
+  CHECK(settings::text().find("rotate180=0\n") != String::npos);
+  CHECK(settings::apply("rotate180=1\n", err));
+  CHECK(settings::text().find("rotate180=1\n") != String::npos);
+  settings::begin();
+  CHECK(settings::text().find("rotate180=1\n") != String::npos);
+  const String before = settings::text();
+  const uint32_t version = settings::version();
+  for (const char *invalid : {"rotate180=2\n", "rotate180=true\n", "rotate180=-1\n"}) {
+    CHECK(!settings::apply(invalid, err));
+    CHECK(err.length() > 0);
+    CHECK(settings::text() == before && settings::version() == version);
+  }
+}
 #endif
 
 int main()
@@ -448,6 +467,7 @@ int main()
   saved_preferences_restore_registered_plugins_on_reload();
   settings_advertise_only_registered_plugins_including_disabled();
   plugin_preference_capacity_is_bounded_and_updates_do_not_consume_slots();
+  screen_orientation_setting_roundtrips_and_rejects_invalid_values();
   std::puts("Apps plugin integration tests passed");
 #endif
   std::puts("plugin registry tests passed");

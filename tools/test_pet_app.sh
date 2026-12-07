@@ -16,11 +16,12 @@ root,out=map(pathlib.Path,sys.argv[1:]); inc=out/'include'
 #include <string>
 using std::min; using std::max;
 template<class T> T constrain(T v,T a,T b){return min(b,max(a,v));}
-inline uint32_t host_now=0; inline uint32_t millis(){return host_now;}
+inline uint32_t host_now=0; inline uint32_t millis(){return host_now;} inline long random(long max){return max?std::rand()%max:0;}
 inline bool isDigit(char c){return c>='0'&&c<='9';}
 class String: public std::string {public: using std::string::string; String(const std::string&s):std::string(s){} void toLowerCase(){for(char&c:*this)c=std::tolower(c);} int toInt()const{return std::atoi(c_str());}};
 ''')
-apps=(root/'firmware/src/boards/touch349/gadget/Apps.h').read_text().replace('#include "Gadget.h"','struct DateTime {}; enum class Mode {Tools, Play}; enum class Gesture {Tap,LongPress,SwipeLeft,SwipeRight,SwipeUp,SwipeDown};')
+apps=(root/'firmware/src/boards/touch349/gadget/Apps.h').read_text().replace('#include "Gadget.h"','struct DateTime {int year=2026,month=1,day=1,hour=12,minute=34,second=0;}; enum class Mode {Tools, Play}; enum class Gesture {Tap,LongPress,SwipeLeft,SwipeRight,SwipeUp,SwipeDown};')
+apps+='\nnamespace settings { inline bool h24(){ return true; } }\n'
 (inc/'PetHost.h').write_text(apps)
 (inc/'Preferences.h').write_text('''#pragma once
 #include "Arduino.h"

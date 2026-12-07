@@ -187,16 +187,16 @@ static void setupRoutes()
   server.on("/status", HTTP_GET, sendStatus);
 
   server.on("/screen", HTTP_GET, []() {
-    const uint8_t *buf = state.mode == Mode::Image ? state.image : nullptr;
+    const uint8_t *buf = nullptr;
     static uint8_t *shot = nullptr;
-    if (!buf) {
-      if (!shot) {
-        shot = (uint8_t *)ps_malloc(board().frameBytes());
-      }
-      if (shot && board().snapshot(shot)) {
-        buf = shot;
-      }
+    if (!shot) {
+      shot = (uint8_t *)ps_malloc(board().frameBytes());
     }
+    if (shot && board().snapshot(shot)) {
+      buf = shot;
+    }
+    // Boards without a current snapshot may still expose a submitted image frame.
+    if (!buf && state.mode == Mode::Image) buf = state.image;
     if (!buf) {
       server.send(404, "text/plain", "local page on screen, no frame\n");
       return;

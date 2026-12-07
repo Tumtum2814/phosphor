@@ -3,38 +3,47 @@
 #include "PetTypes.h"
 
 namespace pet {
-static const uint16_t FAMILY_IDS[8] = {1, 4, 7, 10, 13, 16, 25, 92};
-static const Species SPECIES[23] = {
-  {1, 1, "Bulbasaur", 2, EvolutionKind::Level, 16, "", {{"vine-whip", "Vine Whip", Effect::Vine}, {"razor-leaf", "Razor Leaf", Effect::Vine}}, 2},
-  {2, 1, "Ivysaur", 3, EvolutionKind::Level, 32, "", {{"vine-whip", "Vine Whip", Effect::Vine}, {"razor-leaf", "Razor Leaf", Effect::Vine}}, 2},
-  {3, 1, "Venusaur", 0, EvolutionKind::None, 0, "", {{"vine-whip", "Vine Whip", Effect::Vine}, {"razor-leaf", "Razor Leaf", Effect::Vine}}, 2},
-  {4, 4, "Charmander", 5, EvolutionKind::Level, 16, "", {{"ember", "Ember", Effect::Fire}, {"flamethrower", "Flamethrower", Effect::Fire}}, 2},
-  {5, 4, "Charmeleon", 6, EvolutionKind::Level, 36, "", {{"ember", "Ember", Effect::Fire}, {"flamethrower", "Flamethrower", Effect::Fire}}, 2},
-  {6, 4, "Charizard", 0, EvolutionKind::None, 0, "", {{"ember", "Ember", Effect::Fire}, {"flamethrower", "Flamethrower", Effect::Fire}}, 2},
-  {7, 7, "Squirtle", 8, EvolutionKind::Level, 16, "", {{"water-gun", "Water Gun", Effect::Water}, {"hydro-pump", "Hydro Pump", Effect::Water}}, 2},
-  {8, 7, "Wartortle", 9, EvolutionKind::Level, 36, "", {{"water-gun", "Water Gun", Effect::Water}, {"hydro-pump", "Hydro Pump", Effect::Water}}, 2},
-  {9, 7, "Blastoise", 0, EvolutionKind::None, 0, "", {{"water-gun", "Water Gun", Effect::Water}, {"hydro-pump", "Hydro Pump", Effect::Water}}, 2},
-  {10, 10, "Caterpie", 11, EvolutionKind::Level, 7, "", {{"string-shot", "String Shot", Effect::Silk}, {nullptr, nullptr, Effect::Harden}}, 1},
-  {11, 10, "Metapod", 12, EvolutionKind::Level, 10, "", {{"harden", "Harden", Effect::Harden}, {nullptr, nullptr, Effect::Harden}}, 1},
-  {12, 10, "Butterfree", 0, EvolutionKind::None, 0, "", {{"gust", "Gust", Effect::Gust}, {"string-shot", "String Shot", Effect::Silk}}, 2},
-  {13, 13, "Weedle", 14, EvolutionKind::Level, 7, "", {{"poison-sting", "Poison Sting", Effect::Poison}, {"twineedle", "Twineedle", Effect::Poison}}, 2},
-  {14, 13, "Kakuna", 15, EvolutionKind::Level, 10, "", {{"harden", "Harden", Effect::Harden}, {nullptr, nullptr, Effect::Harden}}, 1},
-  {15, 13, "Beedrill", 0, EvolutionKind::None, 0, "", {{"poison-sting", "Poison Sting", Effect::Poison}, {"twineedle", "Twineedle", Effect::Poison}}, 2},
-  {16, 16, "Pidgey", 17, EvolutionKind::Level, 18, "", {{"gust", "Gust", Effect::Gust}, {"wing-attack", "Wing Attack", Effect::Gust}}, 2},
-  {17, 16, "Pidgeotto", 18, EvolutionKind::Level, 36, "", {{"gust", "Gust", Effect::Gust}, {"wing-attack", "Wing Attack", Effect::Gust}}, 2},
-  {18, 16, "Pidgeot", 0, EvolutionKind::None, 0, "", {{"gust", "Gust", Effect::Gust}, {"wing-attack", "Wing Attack", Effect::Gust}}, 2},
-  {25, 25, "Pikachu", 26, EvolutionKind::Item, 0, "Thunder Stone", {{"thunder-shock", "Thunder Shock", Effect::Electric}, {"thunderbolt", "Thunderbolt", Effect::Electric}}, 2},
-  {26, 25, "Raichu", 0, EvolutionKind::None, 0, "", {{"thunder-shock", "Thunder Shock", Effect::Electric}, {"thunderbolt", "Thunderbolt", Effect::Electric}}, 2},
-  {92, 92, "Gastly", 93, EvolutionKind::Level, 25, "", {{"lick", "Lick", Effect::Ghost}, {"shadow-ball", "Shadow Ball", Effect::Ghost}}, 2},
-  {93, 92, "Haunter", 94, EvolutionKind::Trade, 0, "", {{"lick", "Lick", Effect::Ghost}, {"shadow-ball", "Shadow Ball", Effect::Ghost}}, 2},
-  {94, 92, "Gengar", 0, EvolutionKind::None, 0, "", {{"lick", "Lick", Effect::Ghost}, {"shadow-ball", "Shadow Ball", Effect::Ghost}}, 2},
+static const uint16_t FAMILY_IDS[11] = {1, 4, 7, 10, 13, 16, 25, 92, 63, 66, 74};
+static const Species SPECIES[32] = {
+  {1, 1, "Bulbasaur", PokemonType::Grass, PokemonType::Poison, 2, EvolutionKind::Level, 16, "", {{"vine-whip", "Vine Whip", Effect::Vine}, {"razor-leaf", "Razor Leaf", Effect::Vine}}, 2},
+  {2, 1, "Ivysaur", PokemonType::Grass, PokemonType::Poison, 3, EvolutionKind::Level, 32, "", {{"vine-whip", "Vine Whip", Effect::Vine}, {"razor-leaf", "Razor Leaf", Effect::Vine}}, 2},
+  {3, 1, "Venusaur", PokemonType::Grass, PokemonType::Poison, 0, EvolutionKind::None, 0, "", {{"vine-whip", "Vine Whip", Effect::Vine}, {"razor-leaf", "Razor Leaf", Effect::Vine}}, 2},
+  {4, 4, "Charmander", PokemonType::Fire, PokemonType::None, 5, EvolutionKind::Level, 16, "", {{"ember", "Ember", Effect::Fire}, {"flamethrower", "Flamethrower", Effect::Fire}}, 2},
+  {5, 4, "Charmeleon", PokemonType::Fire, PokemonType::None, 6, EvolutionKind::Level, 36, "", {{"ember", "Ember", Effect::Fire}, {"flamethrower", "Flamethrower", Effect::Fire}}, 2},
+  {6, 4, "Charizard", PokemonType::Fire, PokemonType::Flying, 0, EvolutionKind::None, 0, "", {{"ember", "Ember", Effect::Fire}, {"flamethrower", "Flamethrower", Effect::Fire}}, 2},
+  {7, 7, "Squirtle", PokemonType::Water, PokemonType::None, 8, EvolutionKind::Level, 16, "", {{"water-gun", "Water Gun", Effect::Water}, {"hydro-pump", "Hydro Pump", Effect::Water}}, 2},
+  {8, 7, "Wartortle", PokemonType::Water, PokemonType::None, 9, EvolutionKind::Level, 36, "", {{"water-gun", "Water Gun", Effect::Water}, {"hydro-pump", "Hydro Pump", Effect::Water}}, 2},
+  {9, 7, "Blastoise", PokemonType::Water, PokemonType::None, 0, EvolutionKind::None, 0, "", {{"water-gun", "Water Gun", Effect::Water}, {"hydro-pump", "Hydro Pump", Effect::Water}}, 2},
+  {10, 10, "Caterpie", PokemonType::Bug, PokemonType::None, 11, EvolutionKind::Level, 7, "", {{"string-shot", "String Shot", Effect::Silk}, {nullptr, nullptr, Effect::Harden}}, 1},
+  {11, 10, "Metapod", PokemonType::Bug, PokemonType::None, 12, EvolutionKind::Level, 10, "", {{"harden", "Harden", Effect::Harden}, {nullptr, nullptr, Effect::Harden}}, 1},
+  {12, 10, "Butterfree", PokemonType::Bug, PokemonType::Flying, 0, EvolutionKind::None, 0, "", {{"gust", "Gust", Effect::Gust}, {"string-shot", "String Shot", Effect::Silk}}, 2},
+  {13, 13, "Weedle", PokemonType::Bug, PokemonType::Poison, 14, EvolutionKind::Level, 7, "", {{"poison-sting", "Poison Sting", Effect::Poison}, {"twineedle", "Twineedle", Effect::Poison}}, 2},
+  {14, 13, "Kakuna", PokemonType::Bug, PokemonType::Poison, 15, EvolutionKind::Level, 10, "", {{"harden", "Harden", Effect::Harden}, {nullptr, nullptr, Effect::Harden}}, 1},
+  {15, 13, "Beedrill", PokemonType::Bug, PokemonType::Poison, 0, EvolutionKind::None, 0, "", {{"poison-sting", "Poison Sting", Effect::Poison}, {"twineedle", "Twineedle", Effect::Poison}}, 2},
+  {16, 16, "Pidgey", PokemonType::Normal, PokemonType::Flying, 17, EvolutionKind::Level, 18, "", {{"gust", "Gust", Effect::Gust}, {"wing-attack", "Wing Attack", Effect::Gust}}, 2},
+  {17, 16, "Pidgeotto", PokemonType::Normal, PokemonType::Flying, 18, EvolutionKind::Level, 36, "", {{"gust", "Gust", Effect::Gust}, {"wing-attack", "Wing Attack", Effect::Gust}}, 2},
+  {18, 16, "Pidgeot", PokemonType::Normal, PokemonType::Flying, 0, EvolutionKind::None, 0, "", {{"gust", "Gust", Effect::Gust}, {"wing-attack", "Wing Attack", Effect::Gust}}, 2},
+  {25, 25, "Pikachu", PokemonType::Electric, PokemonType::None, 26, EvolutionKind::Item, 0, "Thunder Stone", {{"thunder-shock", "Thunder Shock", Effect::Electric}, {"thunderbolt", "Thunderbolt", Effect::Electric}}, 2},
+  {26, 25, "Raichu", PokemonType::Electric, PokemonType::None, 0, EvolutionKind::None, 0, "", {{"thunder-shock", "Thunder Shock", Effect::Electric}, {"thunderbolt", "Thunderbolt", Effect::Electric}}, 2},
+  {63, 63, "Abra", PokemonType::Psychic, PokemonType::None, 64, EvolutionKind::Level, 16, "", {{"confusion", "Confusion", Effect::Psychic}, {"psybeam", "Psybeam", Effect::Psychic}}, 2},
+  {64, 63, "Kadabra", PokemonType::Psychic, PokemonType::None, 65, EvolutionKind::Level, 36, "", {{"confusion", "Confusion", Effect::Psychic}, {"psybeam", "Psybeam", Effect::Psychic}}, 2},
+  {65, 63, "Alakazam", PokemonType::Psychic, PokemonType::None, 0, EvolutionKind::None, 0, "", {{"confusion", "Confusion", Effect::Psychic}, {"psybeam", "Psybeam", Effect::Psychic}}, 2},
+  {66, 66, "Machop", PokemonType::Fighting, PokemonType::None, 67, EvolutionKind::Level, 28, "", {{"low-kick", "Low Kick", Effect::Fighting}, {"karate-chop", "Karate Chop", Effect::Fighting}}, 2},
+  {67, 66, "Machoke", PokemonType::Fighting, PokemonType::None, 68, EvolutionKind::Level, 36, "", {{"low-kick", "Low Kick", Effect::Fighting}, {"karate-chop", "Karate Chop", Effect::Fighting}}, 2},
+  {68, 66, "Machamp", PokemonType::Fighting, PokemonType::None, 0, EvolutionKind::None, 0, "", {{"low-kick", "Low Kick", Effect::Fighting}, {"karate-chop", "Karate Chop", Effect::Fighting}}, 2},
+  {74, 74, "Geodude", PokemonType::Rock, PokemonType::Ground, 75, EvolutionKind::Level, 25, "", {{"rock-throw", "Rock Throw", Effect::Rock}, {"magnitude", "Magnitude", Effect::Ground}}, 2},
+  {75, 74, "Graveler", PokemonType::Rock, PokemonType::Ground, 76, EvolutionKind::Level, 40, "", {{"rock-throw", "Rock Throw", Effect::Rock}, {"magnitude", "Magnitude", Effect::Ground}}, 2},
+  {76, 74, "Golem", PokemonType::Rock, PokemonType::Ground, 0, EvolutionKind::None, 0, "", {{"rock-throw", "Rock Throw", Effect::Rock}, {"magnitude", "Magnitude", Effect::Ground}}, 2},
+  {92, 92, "Gastly", PokemonType::Ghost, PokemonType::Poison, 93, EvolutionKind::Level, 25, "", {{"lick", "Lick", Effect::Ghost}, {"shadow-ball", "Shadow Ball", Effect::Ghost}}, 2},
+  {93, 92, "Haunter", PokemonType::Ghost, PokemonType::Poison, 94, EvolutionKind::Trade, 0, "", {{"lick", "Lick", Effect::Ghost}, {"shadow-ball", "Shadow Ball", Effect::Ghost}}, 2},
+  {94, 92, "Gengar", PokemonType::Ghost, PokemonType::Poison, 0, EvolutionKind::None, 0, "", {{"lick", "Lick", Effect::Ghost}, {"shadow-ball", "Shadow Ball", Effect::Ghost}}, 2},
 };
 inline const Species* species(uint16_t id) {
-  for (size_t i = 0; i < 23; ++i) if (SPECIES[i].id == id) return &SPECIES[i];
+  for (size_t i = 0; i < 32; ++i) if (SPECIES[i].id == id) return &SPECIES[i];
   return nullptr;
 }
 inline int familyIndex(uint16_t base) {
-  for (int i = 0; i < 8; ++i) if (FAMILY_IDS[i] == base) return i;
+  for (int i = 0; i < 11; ++i) if (FAMILY_IDS[i] == base) return i;
   return -1;
 }
 } // namespace pet

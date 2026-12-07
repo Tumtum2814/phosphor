@@ -36,10 +36,11 @@ namespace px { void setTheme(Theme) {} }
 static void tap(int x,int y){assert(APP_POKEMON.gesture(Gesture::Tap,x,y));}
 static void step(unsigned ms){for(unsigned n=0;n<ms;n+=100){host_now+=std::min(100u,ms-n);APP_POKEMON.tick();}}
 static pet::State &s(){return pet::current(pet_host::world());}
-static void fresh(){host_nvs.clear();host_writes=0;host_nvs_fail=false;missing_assets=false;pet_host::reset();APP_POKEMON.enter();}
+static void freshEgg(){host_nvs.clear();host_writes=0;host_nvs_fail=false;missing_assets=false;pet_host::reset();APP_POKEMON.enter();assert(pet_host::world().stage==pet::LifeStage::Egg);}
+static void fresh(){freshEgg();tap(320,88);tap(320,88);tap(320,88);assert(pet_host::world().stage==pet::LifeStage::ChooseStarter);tap(500,55);assert(pet_host::world().stage==pet::LifeStage::Companion&&s().species==4);}
 static void stats(){if(pet_host::view()!=1){if(pet_host::view()!=0)tap(620,86);tap(620,86);}assert(pet_host::view()==1);}
 static void care(unsigned i){stats();tap(250,138);tap(60+i*140,90);}
-static void choose(unsigned i){stats();tap(350,138);assert(pet_host::view()==3);tap(50+(i%4)*142,65+(i/4)*54);assert(pet_host::world().active==i);}
+static void choose(unsigned i){stats();tap(350,138);assert(pet_host::view()==3);tap(50+(i%4)*151,60+(i/4)*40);assert(pet_host::world().active==i);}
 static void moves(unsigned i){stats();tap(450,138);assert(pet_host::view()==4);tap(60+i*280,88);}
 int main(int argc,char **argv) {
   assert(argc==3);
@@ -91,6 +92,11 @@ int main(int argc,char **argv) {
   std::cout<<"App lifecycle, gestures, snack location, NVS debounce/retry, 8 family saves, evolution, moves, missing assets PASS\n";
   std::ofstream manifest(std::string(argv[2])+"/manifest.csv");manifest<<"name,theme,species,kind\n";
   auto capture=[&](const std::string &name,int th,unsigned species,const char *kind){drawFrame();assert(canvas.front()==0xbeef&&canvas.back()==0xbeef);std::ofstream f(std::string(argv[2])+"/"+name+".rgb565",std::ios::binary);for(size_t i=1;i<canvas.size()-1;i++){char b[2]={char(canvas[i]&255),char(canvas[i]>>8)};f.write(b,2);}manifest<<name<<","<<th<<","<<species<<","<<kind<<"\n";};
+  theme::set(theme::VFD);
+  freshEgg();capture("lifecycle-egg",0,0,"egg");tap(320,88);tap(320,88);tap(320,88);assert(pet_host::world().stage==pet::LifeStage::ChooseStarter);capture("lifecycle-starter-choice",0,0,"starter-choice");
+  tap(500,98);assert(pet_host::world().stage==pet::LifeStage::Companion&&s().species==63);capture("lifecycle-abra-habitat",0,63,"habitat");
+  APP_POKEMON.exit();pet_host::reset();APP_POKEMON.enter();assert(s().species==63&&pet_host::world().stage==pet::LifeStage::Companion);
+  freshEgg();step(180000);assert(pet_host::world().stage==pet::LifeStage::ChooseStarter);capture("lifecycle-timed-hatch",0,0,"starter-choice");
   unsigned forms=0,effects=0,frames=0;
   for(int th=0;th<4;th++) {
     theme::set(static_cast<theme::Id>(th));
@@ -126,13 +132,13 @@ int main(int argc,char **argv) {
       }
       if(sp.id==4){stats();capture(prefix+"-stats",th,sp.id,"stats");tap(350,138);capture(prefix+"-families",th,sp.id,"families");tap(620,86);stats();tap(250,138);capture(prefix+"-care",th,sp.id,"care");tap(620,86);stats();tap(540,138);capture(prefix+"-options",th,sp.id,"options");tap(620,86);}
     }
-    bool seen[9]={};for(const auto &sp:pet::SPECIES)for(unsigned i=0;i<sp.move_count;i++){unsigned e=unsigned(sp.moves[i].effect);if(seen[e]||(sp.moves[i].effect==pet::Effect::Ghost && !strcmp(sp.moves[i].id,"lick")))continue;seen[e]=true;fresh();choose(pet::familyIndex(sp.family));s().species=sp.id;s().xp=1500;s().elapsed_s=600;APP_POKEMON.exit();APP_POKEMON.enter();moves(i);step(1200);capture("theme"+std::to_string(th)+"-effect"+std::to_string(e),th,sp.id,"move");++effects;}
+    bool seen[13]={};for(const auto &sp:pet::SPECIES)for(unsigned i=0;i<sp.move_count;i++){unsigned e=unsigned(sp.moves[i].effect);if(seen[e]||(sp.moves[i].effect==pet::Effect::Ghost && !strcmp(sp.moves[i].id,"lick")))continue;seen[e]=true;fresh();choose(pet::familyIndex(sp.family));s().species=sp.id;s().xp=1500;s().elapsed_s=600;APP_POKEMON.exit();APP_POKEMON.enter();moves(i);step(1200);capture("theme"+std::to_string(th)+"-effect"+std::to_string(e),th,sp.id,"move");++effects;}
     fresh();s().xp=450;stats();tap(60,65);capture("theme"+std::to_string(th)+"-evolution",th,4,"evolution");tap(200,130);capture("theme"+std::to_string(th)+"-evolving-from",th,4,"evolving-from");step(1200);capture("theme"+std::to_string(th)+"-evolving-to",th,5,"evolving-to");
     fresh();host_nvs_fail=true;step(10000);stats();capture("theme"+std::to_string(th)+"-save-error",th,4,"save-error");host_nvs_fail=false;
     fresh();missing_assets=true;APP_POKEMON.exit();APP_POKEMON.enter();capture("theme"+std::to_string(th)+"-missing",th,4,"missing");missing_assets=false;
   }
   unsigned expected_frames=0;
   for(const auto &entry:blobs){const auto &b=entry.second;size_t at=7+(unsigned(b[5])|(unsigned(b[6])<<8))*2;for(unsigned a=0;a<b[4];a++){unsigned w=b[at+1],h=b[at+2],n=b[at+3];expected_frames+=n;at+=4+n*2+w*h*n;}assert(at==b.size());}
-  assert(forms==92&&effects==36&&frames==expected_frames&&frames>0);
+  assert(forms==128&&effects==52&&frames==expected_frames&&frames>0);
   std::cout<<"Captured "<<forms<<" habitat forms + "<<effects<<" effect renders; "<<frames<<" exact source frames rendered at 3 walking positions with ASan/UBSan and framebuffer guards\n";
 }

@@ -2,7 +2,11 @@
 #include "PetTypes.h"
 
 namespace pet {
-World freshWorld(); // active Charmander family; all eight families initialized
+World freshWorld(); // starts with a persistent egg; hatch before play
+const uint16_t *starterIds();
+bool tapEgg(World &world); // three deliberate taps crack it
+void advance(World &world, uint32_t elapsed_ms); // timed hatch and live companion clock
+bool chooseStarter(World &world, uint16_t species_id); // allowed only after hatch
 State &current(World &world);
 const State &current(const World &world);
 bool selectFamily(World &world, uint16_t base_id);

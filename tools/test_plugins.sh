@@ -164,16 +164,24 @@ class Element {
 }
 const elements = new Map();
 const element = key => { if (!elements.has(key)) elements.set(key, new Element()); return elements.get(key); };
+const orientationButtons = [element('orientation-normal'), element('orientation-upside')];
+orientationButtons[0].dataset.v = '0'; orientationButtons[1].dataset.v = '1';
 const document = {
-  querySelector: element, querySelectorAll: selector => selector === '#add-mode button' ? [element('mode-search'), element('mode-url')] : [],
+  querySelector: element, querySelectorAll: selector => selector === '#add-mode button' ? [element('mode-search'), element('mode-url')] :
+    selector === '#rotate180 button' ? orientationButtons : [],
   createElement: () => new Element(), getElementById: id => element('#' + id), documentElement: {}
 };
 const context = vm.createContext({ document, assert, console, fetch: () => new Promise(() => {}) });
 vm.runInContext(script, context);
+assert(source.includes('id="rotate180"'), 'settings page must expose the orientation control');
 vm.runInContext(`
-S = Object.assign(S, parse('plugin=future-one|0\\nplugin=future-two|1\\n'));
+S = Object.assign(S, parse('rotate180=0\\nplugin=future-one|0\\nplugin=future-two|1\\n'));
 assert(serialize().includes('plugin=future-one|0\\n'), 'web save must preserve uninstalled disabled preference');
 assert(serialize().includes('plugin=future-two|1\\n'), 'web save must preserve multiple preferences');
+assert(serialize().includes('rotate180=0\\n'), 'web settings must serialize orientation');
+render(); document.querySelectorAll('#rotate180 button')[1].onclick();
+assert.equal(S.rotate180, '1', 'upside-down control must select the rotated orientation');
+assert(serialize().includes('rotate180=1\\n'), 'selected orientation must be persisted');
 console.log('web plugin preference tests passed');
 S = Object.assign(S, parse('plugin=future-one|0\\nplugin_available=installed|Installed|Kurulu|1\\n'));
 render();

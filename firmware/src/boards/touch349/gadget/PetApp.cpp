@@ -5,11 +5,15 @@
 #include "Vfd.h"
 #include "Theme.h"
 #include "ThemeFonts.h"
+#include "Settings.h"
 #include "../../../core/Assets.h"
 #include <Preferences.h>
 #include <math.h>
 #include <stdio.h>
 #include <string.h>
+#if !defined(PET_HOST_TEST)
+#include <esp_random.h>
+#endif
 
 // Ambient landscape first; the inspector and 44px controls are separate surfaces.
 namespace {
@@ -34,6 +38,14 @@ using vfd::frame;
 pet::State &state() { return pet::current(saved); }
 int clampi(int x,int a,int b) { return x<a?a:x>b?b:x; }
 uint32_t countdown(uint32_t v,uint32_t dt) { return v>dt?v-dt:0; }
+uint32_t starterRandom() {
+#if defined(PET_HOST_TEST)
+  return uint32_t(random(0x7fffffffL)) % pet::STARTER_COUNT;
+#else
+  // ESP32 hardware RNG; STARTER_COUNT is eight, so modulo introduces no bias.
+  return esp_random() % pet::STARTER_COUNT;
+#endif
+}
 void notice(const char *s) { snprintf(notice_text,sizeof(notice_text),"%s",s); notice_ms=1800; }
 void changed() { dirty=true; }
 uint32_t sprite_generation=0;
@@ -78,7 +90,9 @@ void save(bool force=false) {
 void resetMotion() {
   page=Habitat; pos=target=310000; food=-1; pose=state().sleeping?3:0;
   response_ms=notice_ms=level_ms=move_ms=cooldown_ms=0; wander_ms=2000;
-  evolve_ms=state().accepted?(reduced?250:2400):0; loaded=0; transition_id=0; loadSprite(state().species); if(state().accepted)loadTransition();
+  evolve_ms=state().accepted?(reduced?250:2400):0; loaded=0; transition_id=0;
+  if(saved.stage==pet::LifeStage::Companion){loadSprite(state().species);if(state().accepted)loadTransition();}
+  else {pack.open(nullptr,0);transition.open(nullptr,0);assets_missing=false;transition_missing=false;}
 }
 void enter() {
   if (!initialized) PetApp_Begin();
@@ -106,7 +120,11 @@ void tick() {
   clock_ms+=dt; since_save=min(uint32_t(10000),since_save+dt); retry_ms=countdown(retry_ms,dt);
   response_ms=countdown(response_ms,dt); notice_ms=countdown(notice_ms,dt); level_ms=countdown(level_ms,dt);
   move_ms=countdown(move_ms,dt); cooldown_ms=countdown(cooldown_ms,dt); wander_ms=countdown(wander_ms,dt);
-  if (state().accepted) {
+  if(saved.stage!=pet::LifeStage::Companion){
+    const pet::LifeStage before=saved.stage;const uint32_t egg_ms=saved.egg_elapsed_ms;
+    const uint8_t taps=saved.egg_taps;pet::advance(saved,dt);
+    if(before!=saved.stage||egg_ms!=saved.egg_elapsed_ms||taps!=saved.egg_taps){changed();if(saved.stage==pet::LifeStage::ChooseStarter){notice("THE EGG IS READY!");save(true);}}
+  } else if (state().accepted) {
     evolve_ms=countdown(evolve_ms,dt);
     if (!evolve_ms && pet::finish(state())) { changed(); loadSprite(state().species); notice(pet::species(state().species)->name); save(true); }
   } else {
@@ -134,6 +152,23 @@ bool hit(int x,int y,int bx,int by,int w,int h=44) { return x>=bx&&x<bx+w&&y>=by
 bool gesture(Gesture g,int x,int y) {
   if (g!=Gesture::Tap && g!=Gesture::LongPress) return false;
   if (x<0||x>=640||y<0||y>=172) return false;
+  if(saved.stage==pet::LifeStage::Egg){
+    if(hit(x,y,220,38,200,104)){
+      if(pet::tapEgg(saved)){changed();notice(saved.stage==pet::LifeStage::ChooseStarter?"THE EGG IS READY!":"A CRACK APPEARS...");save(true);}
+    }
+    return true;
+  }
+  if(saved.stage==pet::LifeStage::ChooseStarter){
+    for(unsigned i=0;i<9;++i){
+      const int bx=14+(i%3)*204,by=38+(i/3)*42;
+      if(!hit(x,y,bx,by,184,32))continue;
+      const uint16_t *options=pet::starterIds();
+      const uint16_t id=i==0?options[starterRandom()]:options[i-1];
+      if(pet::chooseStarter(saved,id)){changed();resetMotion();notice(pet::species(id)->name);save(true);}
+      return true;
+    }
+    return true;
+  }
   if (state().accepted) return true;
   if (page==Evolution) {
     if (hit(x,y,144,112,166)) {
@@ -162,7 +197,7 @@ bool gesture(Gesture g,int x,int y) {
     return true;
   }
   if (page==Families) {
-    for(unsigned i=0;i<pet::FAMILY_COUNT;i++) if(hit(x,y,20+(i%4)*142,48+(i/4)*54,134)) {
+    for(unsigned i=0;i<pet::FAMILY_COUNT;i++) if(hit(x,y,18+(i%4)*151,43+(i/4)*40,140,34)) {
       save(true);
       if (pet::selectFamily(saved,pet::FAMILY_IDS[i])) { changed(); resetMotion(); save(true); }
       return true;
@@ -220,6 +255,43 @@ void props(const uint16_t *e) {
     }
   }
 }
+bool hasType(const pet::Species &s,pet::PokemonType type){return s.primary==type||s.secondary==type;}
+void typeDecor(pet::PokemonType type,const uint16_t *e,bool secondary){
+  const uint16_t c=secondary?e[7]:e[6],dim=secondary?e[3]:e[2],dark=e[1],hot=e[7];
+  switch(type){
+    case pet::PokemonType::Grass:
+      for(int x:{18,64,500,540}){rect(x+8,97,3,37,dark);rect(x,78,20,20,c);rect(x+13,67,19,23,dim);rect(x+25,82,16,20,c);rect(x+9,132,27,3,dark);}break;
+    case pet::PokemonType::Fire:
+      // A visible volcanic ridge with a hot crater, lava spill and drifting embers.
+      line(510,132,547,91,c);line(547,91,559,96,hot);line(559,96,572,91,hot);line(572,91,610,132,c);
+      rect(510,131,100,5,dark);line(536,132,544,122,hot);line(544,122,550,132,dim);
+      line(565,132,573,117,hot);line(573,117,580,132,dim);
+      for(int x:{22,53,548,577}){rect(x,72+(x%3)*8,3,5,hot);rect(x+4,88+(x%2)*5,2,3,dim);}break;
+    case pet::PokemonType::Water:
+      for(int x:{0,38,76,528,566,604}){rect(x,148,34,3,c);rect(x+7,154,27,2,dim);rect(x+12,160,20,2,c);}break;
+    case pet::PokemonType::Electric:
+      for(int x:{36,572}){line(x,132,x+8,79,c);line(x+8,79,x+1,99,c);line(x+1,99,x+20,96,c);line(x+20,96,x+10,132,c);rect(x-3,132,27,4,dark);}break;
+    case pet::PokemonType::Ghost:
+      for(int x:{8,54,500}){rect(x,80,48,2,c);rect(x+8,87,44,2,dim);rect(x+15,94,38,2,c);}rect(540,108,24,29,dark);frame(534,103,36,34,c);rect(542,112,4,4,dim);rect(559,112,4,4,dim);break;
+    case pet::PokemonType::Psychic:
+      frame(22,52,58,48,c);frame(31,61,40,30,dim);rect(47,56,5,5,c);rect(32,103,4,4,dim);rect(65,45,4,4,c);frame(520,68,48,40,c);frame(529,76,30,24,dim);rect(538,53,4,4,c);break;
+    case pet::PokemonType::Rock:
+      for(int x:{24,68,544,590}){rect(x,132,32,16,dark);rect(x+4,126,21,7,c);rect(x+10,120,9,7,dim);rect(x+8,132,4,3,dim);}break;
+    case pet::PokemonType::Ground:
+      for(int x:{0,48,534,584}){rect(x,143,52,4,c);rect(x+8,150,44,4,dark);rect(x+16,157,35,4,dim);}break;
+    case pet::PokemonType::Flying:
+      for(int x:{20,86,508}){rect(x,37,42,3,dim);rect(x+9,31,25,4,c);rect(x+18,27,12,4,dim);}line(48,61,57,57,c);line(57,57,66,61,c);line(527,67,535,63,c);line(535,63,543,67,c);break;
+    case pet::PokemonType::Bug:
+      for(int x:{28,72,536,580}){rect(x+8,111,2,27,dark);for(int dx:{-6,5}){rect(x+dx,106,8,6,c);rect(x+dx+2,104,4,3,dim);}rect(x+7,104,4,7,dim);rect(x+5,136,9,3,c);}break;
+    case pet::PokemonType::Poison:
+      for(int x:{28,72,536,580}){rect(x+9,122,3,17,dark);rect(x+4,120,14,4,c);rect(x+6,115,10,6,dim);rect(x+9,112,4,4,c);}for(int x:{18,564}){rect(x,103,19,3,c);rect(x+6,98,8,5,dim);}break;
+    case pet::PokemonType::Fighting:
+      rect(48,78,4,57,dark);rect(31,78,37,4,c);rect(37,84,25,24,dim);rect(42,88,15,16,dark);rect(568,89,4,45,dark);rect(552,88,36,4,c);rect(558,94,24,18,dim);break;
+    case pet::PokemonType::Normal:
+      line(42,58,51,53,c);line(51,53,60,58,c);line(72,71,81,66,c);line(81,66,90,71,c);rect(34,122,3,10,dim);rect(94,115,3,11,c);break;
+    default: break;
+  }
+}
 void landscape() {
   static const unsigned colors[4][8]={
     {0x000b0e,0x08262a,0x103b3c,0x185050,0x082d2c,0x0c3a35,0x267868,0x42958c},
@@ -227,10 +299,10 @@ void landscape() {
     {0x183a66,0x355b87,0x567e97,0x86a6ad,0x244f41,0x396448,0x729753,0xd7bd77},
     {0x181a50,0x383878,0x7060a0,0xb090b0,0x283c20,0x405c28,0x5c8030,0xb8b060}};
   uint16_t e[8]; for(int i=0;i<8;i++)e[i]=rgb(colors[theme::current()][i]);
-  uint16_t family=pet::species(state().species)->family;
-  if(family==7){e[1]=rgb(0x204956);e[2]=rgb(0x396c79);e[4]=rgb(0x244a49);e[6]=rgb(0x7da9a1);}
-  if(family==92){e[0]=rgb(theme::current()==theme::VFD?0x080d19:0x24243c);e[1]=rgb(0x303447);e[2]=rgb(0x4d5265);e[4]=rgb(0x303d3c);e[6]=rgb(0x768383);}
-  if(family==25){e[3]=rgb(0xb8b88b);e[7]=rgb(0xd4c381);}
+  const pet::Species *sp=pet::species(state().species);
+  if(hasType(*sp,pet::PokemonType::Water)){e[1]=rgb(0x204956);e[2]=rgb(0x396c79);e[4]=rgb(0x244a49);e[6]=rgb(0x7da9a1);}
+  if(hasType(*sp,pet::PokemonType::Ghost)){e[0]=rgb(theme::current()==theme::VFD?0x080d19:0x24243c);e[1]=rgb(0x303447);e[2]=rgb(0x4d5265);e[4]=rgb(0x303d3c);e[6]=rgb(0x768383);}
+  if(hasType(*sp,pet::PokemonType::Electric)){e[3]=rgb(0xb8b88b);e[7]=rgb(0xd4c381);}
   vfd::clear(e[0]);
   for(int x=0;x<640;x+=4){int h=lroundf(60+22*sinf(x/78.f)+12*sinf(x/31.f));rect(x,h,4,132-h,e[1]);int n=lroundf(93+14*sinf(x/92.f+1)+7*sinf(x/27.f));rect(x,n,4,132-n,e[2]);}
   rect(475,23,22,18,e[3]);rect(470,28,32,9,e[3]);rect(480,19,12,26,e[3]);
@@ -243,13 +315,8 @@ void landscape() {
   for(int y=143;y<172;y+=3){int w=76+lroundf((y-143)*1.7f);rect(0,y,w,3,e[2]);rect(8+(y%13)*3,y,w/2,1,e[3]);}
   for(int i=0;i<51;i++){int x=(i*97+19)%640,y=128+(i*17)%42;if(x<130&&y>142)continue;rect(x,y,3,1,e[6]);if(i%3==0)rect(x+1,y-3,1,4,e[6]);if(i%11==0)rect(x,y-3,2,2,e[7]);}
   rect(548,133,21,7,e[1]);rect(552,129,12,7,e[2]);
-  if(family==1||family==10||family==13||family==16)for(int x:{56,174,300,540}){rect(x,0,66,9,e[1]);rect(x+6,9,50,7,e[1]);rect(x+17,16,30,5,e[2]);}
-  if(family==1){rect(562,157,24,5,e[6]);rect(568,151,8,6,e[7]);}
-  if(family==7)for(int y=150;y<172;y+=4){rect(535,y,62,3,e[2]);rect(543+(y%3)*6,y,24,1,e[3]);}
-  if(family==92){int drift=reduced?0:(clock_ms*7/10000)%12;for(int i=0;i<4;i++)rect(70+i*137+drift,73+i%2*13,66,2,e[2]);rect(568,156,13,10,e[2]);rect(571,151,7,5,e[2]);}
-  if(family==16){line(548,38,554,41,e[3]);line(554,41,560,38,e[3]);line(565,30,570,33,e[3]);line(570,33,575,30,e[3]);}
-  if(family==10){line(577,18,577,58,e[3]);rect(573,56,8,5,e[3]);}
-  if(family==13){rect(571,159,20,3,e[6]);rect(581,153,4,6,e[7]);}
+  typeDecor(sp->primary,e,false);
+  if(sp->secondary!=pet::PokemonType::None)typeDecor(sp->secondary,e,true);
   props(e);
 }
 void creature(int x,int ground,uint8_t action,int maxScale=3,bool evolved=false) {
@@ -270,16 +337,53 @@ void effect() {
   if(!move_ms)return;
   float t=reduced?.55f:(2400-move_ms)/2400.f;
   int x=clampi(pos/1000,100,420),y=105; float reach=100*t;
-  static const unsigned colors[]={0x69b67d,0x77cced,0xffe18a,0xbca4df,0xc3ddd7,0xe4e1cc,0xc797d8,0xffb267,0xe4e5db};
+  static const unsigned colors[]={0x69b67d,0x77cced,0xffe18a,0xbca4df,0xc3ddd7,0xe4e1cc,0xc797d8,0xffb267,0xe4e5db,0xc4b0ee,0xa49476,0x967552,0xd77658};
   uint16_t c=rgb(colors[unsigned(move.effect)]);
   if(!strcmp(move.id,"razor-leaf")){for(int i=0;i<7;i++){int lx=x+25+fmodf(t+i/7.f,1)*105,ly=y+sinf(i+t*5)*20;line(lx,ly,lx+10,ly-5,c);line(lx+10,ly-5,lx+6,ly+3,c);}}
   else if(move.effect==pet::Effect::Vine){for(int dy:{-12,12}){for(int i=0;i<8;i++)line(x+i*reach/8,y+dy+sinf(i*.8f+t*4)*7,x+(i+1)*reach/8,y+dy+sinf((i+1)*.8f+t*4)*7,c);rect(x+reach,y+dy,8,4,c);}}
   else if(move.effect==pet::Effect::Electric){int px=x,py=y;for(int i=1;i<=8;i++){int nx=x+i*14,ny=y+(i%2?-15:12)+sinf(t*6+i)*4;line(px,py,nx,ny,c);line(px+1,py,nx+1,ny,c);px=nx;py=ny;}}
   else if(move.effect==pet::Effect::Silk){for(int i=0;i<4;i++)line(x,y,x+50+reach,y-28+i*17,c);for(int i=0;i<5;i++)line(x+30+i*20,y-15,x+30+i*20,y+16,c);}
   else if(move.effect==pet::Effect::Harden){int inset=reduced?0:int(t*3);frame(x-30+inset,64+inset,60-inset*2,80-inset*2,c);frame(x-34,60,68,88,vfd::DIM);for(int dy:{60,140}){line(x-35,dy,x-24,dy-7,c);line(x+24,dy-7,x+35,dy,c);}}
+  else if(move.effect==pet::Effect::Psychic){for(int i=0;i<4;i++){int r=12+i*12+int(t*15)%12;frame(x+35-r,y-r,r*2,r*2,c);rect(x+30+i*8,y-3,5,5,vfd::LIT);}}
+  else if(move.effect==pet::Effect::Rock||move.effect==pet::Effect::Ground){for(int i=0;i<9;i++){int px=x+24+i*13+int(t*30)%13,py=y+12+(i*17)%31;rect(px,py,5+i%3,4+i%3,c);rect(px+1,py-2,3,2,vfd::LIT);}}
+  else if(move.effect==pet::Effect::Fighting){for(int i=0;i<5;i++){int px=x+28+i*18+int(t*50)%18;line(px,y-13,px+12,y+12,c);line(px+12,y+12,px+22,y-3,c);rect(px+7,y-15,10,4,vfd::LIT);}}
   else if(!strcmp(move.id,"lick")){line(x,y,x+25+reach,y+4,c);line(x,y+2,x+25+reach,y+6,c);rect(x+25+reach,y,9,9,c);}
   else if(!strcmp(move.id,"water-gun")||!strcmp(move.id,"flamethrower")||!strcmp(move.id,"hydro-pump")){int n=!strcmp(move.id,"hydro-pump")?5:!strcmp(move.id,"flamethrower")?4:2;for(int i=0;i<n;i++){int py=y+(i-n/2)*5;line(x+16,py,x+35+reach,py+sinf(t*5+i)*3,c);rect(x+35+reach,py-2,6,5,c);}}
   else for(int i=0;i<12;i++){float phase=fmodf(t+i/12.f,1);int px=x+28+phase*115,py=y+sinf(i*2.4f+phase*5)*18;if(move.effect==pet::Effect::Gust){line(px,py,px+20,py-6,c);line(px+20,py-6,px+25,py-2,c);}else if(move.effect==pet::Effect::Ghost||move.effect==pet::Effect::Poison){frame(px,py,8+i%3*2,8+i%3*2,c);if(move.effect==pet::Effect::Ghost)rect(px+3,py+3,2,2,vfd::BG);}else{rect(px,py,5+i%3,5+i%3,c);if(move.effect==pet::Effect::Fire)rect(px+2,py-4,3,7,rgb(0xe87555));}}
+}
+void clockOverlay(const DateTime &now){
+  int hour=now.hour;
+  if(!settings::h24())hour=hour%12==0?12:hour%12;
+  char b[8];snprintf(b,sizeof(b),"%02d:%02d",hour,now.minute);
+  rect(548,3,80,22,vfd::BG);frame(548,3,80,22,vfd::DIM);
+  text(b,556,9,vfd::LIT);
+}
+void eggScreen(){
+  vfd::clear();
+  text("A NEW EGG",22,12,vfd::HOT);
+  const int cx=320,cy=89;
+  // A hand-built VFD egg silhouette; widening bottom bands expose three saved crack stages.
+  for(int dy=-34;dy<=34;dy+=2){
+    const float q=(dy+34)/68.f;
+    const int half=lroundf(52.f*sqrtf(q*(1.f-q))*(.82f+.55f*q));
+    rect(cx-half,cy+dy,half*2,2,dy<6?vfd::LIT:vfd::DIM);
+  }
+  rect(cx-10,cy-17,4,7,vfd::LIT);
+  for(int i=0;i<saved.egg_taps;i++){
+    int x=cx-15+i*13,y=cy-3+(i%2)*6;
+    line(x,y,x+4,y-6,vfd::HOT);line(x+4,y-6,x+8,y,vfd::HOT);line(x+8,y,x+12,y-5,vfd::HOT);
+  }
+  for(unsigned i=0;i<3;i++)rect(298+i*15,133,9,3,i<saved.egg_taps?vfd::HOT:vfd::GHOST);
+  text("TAP THE EGG TO HELP IT HATCH",174,149,vfd::DIM);
+}
+void starterScreen(){
+  vfd::clear();text("CHOOSE YOUR COMPANION",18,12,vfd::HOT);
+  static const char *labels[]={"RANDOM","BULBASAUR","CHARMANDER","PIKACHU","GASTLY","ABRA","GEODUDE","MACHOP","PIDGEY"};
+  for(unsigned i=0;i<9;i++){
+    int x=14+(i%3)*204,y=38+(i/3)*42;
+    frame(x,y,184,38,i==0?vfd::HOT:vfd::LIT);
+    text(labels[i],x+(184-vfd::textWidth(labels[i],1))/2,y+15,i==0?vfd::HOT:vfd::LIT);
+  }
 }
 void stats() {
   vfd::clear(); const auto *s=pet::species(state().species);
@@ -291,13 +395,15 @@ void stats() {
   text(save_error?"! SAVE FAILED / RETRY IN OPTIONS":assets_missing?"POKEMON ASSETS MISSING":"ACTIVE TIME ONLY / NO OFFLINE DECAY",224,104,save_error||assets_missing?vfd::HOT:vfd::DIM);
   button("CARE",224,116,84,vfd::LIT);button("FAMILY",316,116,84,vfd::LIT);button("MOVES",408,116,84,vfd::LIT);button("OPTIONS",500,116,84,vfd::LIT);
 }
-void draw(const DateTime &) {
+void draw(const DateTime &now) {
   vfd::noClip(); vfd::Style previous=vfd::style(),style=previous;
   style.font=theme::current()==theme::C64?&C64_FONT:theme::current()==theme::AMIGA?&AMIGA_FONT:&vfd::VFD_FONT;
   vfd::setStyle(style);
-  if(page==Stats)stats();
+  if(saved.stage==pet::LifeStage::Egg)eggScreen();
+  else if(saved.stage==pet::LifeStage::ChooseStarter)starterScreen();
+  else if(page==Stats)stats();
   else if(page==CareMenu){vfd::clear();text("CARE / TOUCH AN ACTION",22,18,vfd::HOT);const char *labels[]={"FEED","PLAY",state().sleeping?"WAKE":"SLEEP","CLEAN"};for(int i=0;i<4;i++)button(labels[i],22+i*140,70,130,vfd::LIT);text("ONLY MEANINGFUL CARE EARNS XP / COOLDOWN APPLIES",22,140,vfd::DIM);}
-  else if(page==Families){vfd::clear();text("CHOOSE A FAMILY / EACH HAS ITS OWN PROGRESS",20,17,vfd::HOT);for(unsigned i=0;i<pet::FAMILY_COUNT;i++){const auto *s=pet::species(pet::FAMILY_IDS[i]);button(s->name,20+(i%4)*142,48+(i/4)*54,134,s->family==pet::species(state().species)->family?vfd::HOT:vfd::LIT);}}
+  else if(page==Families){vfd::clear();text("CHOOSE A FAMILY / EACH HAS ITS OWN PROGRESS",20,17,vfd::HOT);for(unsigned i=0;i<pet::FAMILY_COUNT;i++){const auto *s=pet::species(pet::FAMILY_IDS[i]);int x=18+(i%4)*151,y=43+(i/4)*40;frame(x,y,140,34,s->family==pet::species(state().species)->family?vfd::HOT:vfd::LIT);text(s->name,x+(140-vfd::textWidth(s->name,1))/2,y+13,s->family==pet::species(state().species)->family?vfd::HOT:vfd::LIT);}}
   else if(page==Moves){vfd::clear();text(pet::species(state().species)->name,22,14,vfd::HOT);text("VISUAL PLAY ONLY / NO BATTLE OR XP / 5S COOLDOWN",22,32,vfd::DIM);const auto *s=pet::species(state().species);for(unsigned i=0;i<s->move_count;i++)button(s->moves[i].name,22+i*280,66,264,vfd::LIT);}
   else if(page==Options){vfd::clear();text("OPTIONS / SWIPE LEFT OR RIGHT TO EXIT APP",22,18,vfd::HOT);button(reduced?"MOTION: REDUCED":"MOTION: NORMAL",22,68,260,vfd::LIT);button("RETRY / SAVE NOW",310,68,260,vfd::LIT);text(save_error?"! NVS SAVE FAILED / PROGRESS STILL IN MEMORY":"SAVE EVERY 10S / ON EXIT / FAMILY / EVOLUTION",22,132,save_error?vfd::HOT:vfd::DIM);}
   else {
@@ -318,7 +424,7 @@ void draw(const DateTime &) {
       if(assets_missing || (state().accepted&&transition_missing)){rect(156,54,360,45,vfd::BG);text("POKEMON ASSETS MISSING",170,62,vfd::HOT);text("OPEN STATS > / INSTALL ASSET PACK",170,81,vfd::LIT);}
     }
   }
-  edge();vfd::setStyle(previous);
+  clockOverlay(now);if(saved.stage==pet::LifeStage::Companion)edge();vfd::setStyle(previous);
 }
 void icon(int x,int y,uint16_t color){frame(x+4,y+4,40,40,color);rect(x+4,y+23,40,3,color);frame(x+18,y+18,12,12,color);}
 uint32_t frameMs(){return reduced?100:50;}

@@ -22,6 +22,7 @@ struct Values {
   float lat = 41.01f, lon = 28.98f;
   bool tr = false;
   bool h24 = true;
+  bool rotate180 = false;
   bool fahr = false;
   int focus = 25, short_b = 5, long_b = 15;
   int night = 0;  // night dim window, index into NIGHTS (0 = off)
@@ -67,6 +68,7 @@ static String serialize(const Values &v)
   out += "lon=" + String(v.lon, 4) + "\n";
   out += String("lang=") + (v.tr ? "tr" : "en") + "\n";
   out += String("h24=") + (v.h24 ? "1" : "0") + "\n";
+  out += String("rotate180=") + (v.rotate180 ? "1" : "0") + "\n";
   out += String("unit=") + (v.fahr ? "f" : "c") + "\n";
   out += "night=" + String(v.night) + "\n";
   out += "hide=" + v.hide + "\n";
@@ -101,6 +103,10 @@ static bool parse(const String &body, Values &v, String &err)
     else if (k == "lon") v.lon = val.toFloat();
     else if (k == "lang") v.tr = val.startsWith("tr");
     else if (k == "h24") v.h24 = val.toInt() != 0;
+    else if (k == "rotate180") {
+      if (val != "0" && val != "1") { err = "rotate180 must be 0 or 1"; return false; }
+      v.rotate180 = val == "1";
+    }
     else if (k == "unit") v.fahr = val.startsWith("f");
     else if (k == "night") v.night = constrain(val.toInt(), 0, NIGHT_MODES - 1);
     else if (k == "hide") {
@@ -263,6 +269,7 @@ bool apply(const String &body, String &err)
 uint32_t version() { return ver; }
 bool tr() { return cur.tr; }
 bool h24() { return cur.h24; }
+bool rotate180() { return cur.rotate180; }
 bool fahrenheit() { return cur.fahr; }
 int nightMode() { return cur.night; }
 // Window of each night mode as start and end minute of the day (it wraps past midnight when start > end).

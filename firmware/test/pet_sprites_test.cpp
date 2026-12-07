@@ -115,8 +115,11 @@ static void realPacks() {
   assert(!species(0) && !species(65535) && familyIndex(2)==-1);
   assert(species(25)->evolution==EvolutionKind::Item && !strcmp(species(25)->item,"Thunder Stone"));
   assert(species(93)->evolution==EvolutionKind::Trade);
-  assert(actions==201 && frames==1159 && bytes==3054561);
-  printf("pet sprites: 23 packs, %u actions, %u frames, %zu bytes; corruption/truncation/fuzz passed\n",actions,frames,bytes);
+  assert(species(1)->primary==PokemonType::Grass && species(1)->secondary==PokemonType::Poison);
+  assert(species(6)->primary==PokemonType::Fire && species(6)->secondary==PokemonType::Flying);
+  assert(species(74)->primary==PokemonType::Rock && species(74)->secondary==PokemonType::Ground);
+  assert(actions==273 && frames==1574 && bytes==4264444);
+  printf("pet sprites: 32 packs, %u actions, %u frames, %zu bytes; corruption/truncation/fuzz passed\n",actions,frames,bytes);
 }
 int main() {
   std::vector<uint8_t> b=minimal(); SpritePack p; SpriteFrame f;

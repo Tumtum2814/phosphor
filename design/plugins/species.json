@@ -2,6 +2,7 @@
   "1": {
     "name": "Bulbasaur",
     "family": 1,
+    "types": ["grass", "poison"],
     "evolution": {
       "to": 2,
       "kind": "level",
@@ -23,6 +24,7 @@
   "2": {
     "name": "Ivysaur",
     "family": 1,
+    "types": ["grass", "poison"],
     "evolution": {
       "to": 3,
       "kind": "level",
@@ -44,6 +46,7 @@
   "3": {
     "name": "Venusaur",
     "family": 1,
+    "types": ["grass", "poison"],
     "evolution": null,
     "moves": [
       {
@@ -61,6 +64,7 @@
   "4": {
     "name": "Charmander",
     "family": 4,
+    "types": ["fire"],
     "evolution": {
       "to": 5,
       "kind": "level",
@@ -82,6 +86,7 @@
   "5": {
     "name": "Charmeleon",
     "family": 4,
+    "types": ["fire"],
     "evolution": {
       "to": 6,
       "kind": "level",
@@ -103,6 +108,7 @@
   "6": {
     "name": "Charizard",
     "family": 4,
+    "types": ["fire", "flying"],
     "evolution": null,
     "moves": [
       {
@@ -120,6 +126,7 @@
   "7": {
     "name": "Squirtle",
     "family": 7,
+    "types": ["water"],
     "evolution": {
       "to": 8,
       "kind": "level",
@@ -141,6 +148,7 @@
   "8": {
     "name": "Wartortle",
     "family": 7,
+    "types": ["water"],
     "evolution": {
       "to": 9,
       "kind": "level",
@@ -162,6 +170,7 @@
   "9": {
     "name": "Blastoise",
     "family": 7,
+    "types": ["water"],
     "evolution": null,
     "moves": [
       {
@@ -179,6 +188,7 @@
   "10": {
     "name": "Caterpie",
     "family": 10,
+    "types": ["bug"],
     "evolution": {
       "to": 11,
       "kind": "level",
@@ -195,6 +205,7 @@
   "11": {
     "name": "Metapod",
     "family": 10,
+    "types": ["bug"],
     "evolution": {
       "to": 12,
       "kind": "level",
@@ -211,6 +222,7 @@
   "12": {
     "name": "Butterfree",
     "family": 10,
+    "types": ["bug", "flying"],
     "evolution": null,
     "moves": [
       {
@@ -228,6 +240,7 @@
   "13": {
     "name": "Weedle",
     "family": 13,
+    "types": ["bug", "poison"],
     "evolution": {
       "to": 14,
       "kind": "level",
@@ -249,6 +262,7 @@
   "14": {
     "name": "Kakuna",
     "family": 13,
+    "types": ["bug", "poison"],
     "evolution": {
       "to": 15,
       "kind": "level",
@@ -265,6 +279,7 @@
   "15": {
     "name": "Beedrill",
     "family": 13,
+    "types": ["bug", "poison"],
     "evolution": null,
     "moves": [
       {
@@ -282,6 +297,7 @@
   "16": {
     "name": "Pidgey",
     "family": 16,
+    "types": ["normal", "flying"],
     "evolution": {
       "to": 17,
       "kind": "level",
@@ -303,6 +319,7 @@
   "17": {
     "name": "Pidgeotto",
     "family": 16,
+    "types": ["normal", "flying"],
     "evolution": {
       "to": 18,
       "kind": "level",
@@ -324,6 +341,7 @@
   "18": {
     "name": "Pidgeot",
     "family": 16,
+    "types": ["normal", "flying"],
     "evolution": null,
     "moves": [
       {
@@ -341,6 +359,7 @@
   "25": {
     "name": "Pikachu",
     "family": 25,
+    "types": ["electric"],
     "evolution": {
       "to": 26,
       "kind": "item",
@@ -362,6 +381,7 @@
   "26": {
     "name": "Raichu",
     "family": 25,
+    "types": ["electric"],
     "evolution": null,
     "moves": [
       {
@@ -379,6 +399,7 @@
   "92": {
     "name": "Gastly",
     "family": 92,
+    "types": ["ghost", "poison"],
     "evolution": {
       "to": 93,
       "kind": "level",
@@ -400,6 +421,7 @@
   "93": {
     "name": "Haunter",
     "family": 92,
+    "types": ["ghost", "poison"],
     "evolution": {
       "to": 94,
       "kind": "trade"
@@ -420,6 +442,7 @@
   "94": {
     "name": "Gengar",
     "family": 92,
+    "types": ["ghost", "poison"],
     "evolution": null,
     "moves": [
       {

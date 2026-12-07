@@ -24,14 +24,18 @@ def verify(pack_path):
         entries[name] = blob[offset:offset + size]
         last_end = offset + size
     catalog = json.loads((ROOT / 'design/plugins/species.json').read_text())
-    assert len(catalog) == 23
-    assert len({entry['family'] for entry in catalog.values()}) == 8
-    for dex in catalog:
+    additions = json.loads((ROOT / 'design/plugins/assets/starter-additions.json').read_text())
+    catalog.update({k: v for k, v in additions.items()})
+    assert len(catalog) == 32
+    assert len({entry['family'] for entry in catalog.values()}) == 11
+    for dex, entry in catalog.items():
         name = f'p{int(dex):03}'
-        expected = (ROOT / f'design/plugins/assets/{name}.bin').read_bytes()
+        source = entry.get('binary', {})
+        expected = (ROOT / 'design/plugins' / source['path']).read_bytes() if source else (ROOT / f'design/plugins/assets/{name}.bin').read_bytes()
+        assert hashlib.sha256(expected).hexdigest() == source.get('sha256', hashlib.sha256(expected).hexdigest())
         assert entries.get(name) == expected, f'Pack missing or altered sprite: {name}'
         assert expected[:4] == b'TPK2'
-    print(f'PASS: {len(catalog)} exact pet resources, 8 families, {count} pack entries; '
+    print(f'PASS: {len(catalog)} exact pet resources, 11 families, {count} pack entries; '
           f'{total} / {0x600000} bytes; SHA-256 {hashlib.sha256(blob).hexdigest()}; '
           f'version {version.rstrip(bytes([0])).decode()}')
 

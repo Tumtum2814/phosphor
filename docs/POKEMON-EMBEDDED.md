@@ -1,23 +1,29 @@
 # Embedded Pokémon app — port scope
 
-Development branch: `feat/plugin-system`. This port targets the Waveshare ESP32-S3-Touch-LCD-3.49 at 640×172. It is separate from the prior browser-only example and the currently published `plugin-dev-5f7675f` framework installer. No device writes or automatic website/firmware publication are included in implementation work.
+Development branch: `feat/tamapoke-lifecycle`. This port targets the Waveshare ESP32-S3-Touch-LCD-3.49 at 640×172. It is separate from the browser-only example and the previously published experimental services firmware. No device writes or automatic website/firmware publication are included in this implementation.
 
 ## Integration contract
 
 - Register `APP_POKEMON` (key `pokemon`) in `Mode::Play` after assets, settings, themes and hardware initialization. Default enabled; saved web-settings plugin preference overrides the default.
 - Use the existing app lifecycle and swipes to return to Play. Main habitat remains fullscreen, without permanent meters or toolbar; middle-right touch opens stats/care.
-- Include all 23 forms from the eight catalog families, using the same evolution requirements and move definitions as `design/plugins/species.json`.
-- Keep sprite resources in the separately mapped PHPK asset partition, not a large frame array copied into internal heap or the application binary. Source sprite files total 3,054,561 bytes, with existing scene art approximately 933 KB; measure the final packed image against the actual 6 MB partition.
-- Independently decode validated TPK2 frames. Retain resource provenance and asset licenses separately from GPL source code. Do not transplant TamaPoke gameplay code or represent assets as commercially cleared.
-- Save independent family state using a versioned, checked binary codec and NVS. Debounce flash writes and flush consent/completed evolution/family switches/app exit. There is no migration from browser localStorage into a physical board.
+- Include 32 forms across 11 independent families: the original 23 plus Abra/Kadabra/Alakazam, Machop/Machoke/Machamp and Geodude/Graveler/Golem. The initial egg hatches by three taps or three minutes of active app time, then offers Random or the eight requested species (Bulbasaur, Charmander, Pikachu, Gastly, Abra, Geodude, Machop, Pidgey). Random selects uniformly from those eight, not all 151 Kanto species.
+- Keep sprite resources in the separately mapped PHPK asset partition, not a large frame array copied into internal heap or the application binary. The 32 source sprite binaries total 4,264,444 bytes; the verified full pack is 5,198,061 bytes of the 6,291,456-byte partition.
+- Independently decode validated TPK2 frames. Retain source hashes and per-species PMD SpriteCollab credits separately from firmware code. TamaPoke gameplay source is not copied; its present project license is CC BY-NC-SA 4.0, while sprites carry separate CC BY-NC terms and Pokémon IP remains uncleared for commercial use.
+- Save egg taps, hatch timer and independent family state using a versioned, checked binary codec and NVS. Version-1 Phosphor saves migrate to the new 11-family record without losing their existing eight-family progress. Debounce ordinary writes and flush egg cracks, starter selection, evolution/family switches and app exit. There is no migration from browser localStorage into a physical board.
 - Advance active simulation only while the app is open and awake. No offline progression or unattended need decay is introduced by this port. Play spends available energy even at full joy, without XP for energy expenditure alone; sleeping restores energy through meaningful care and waking earns no XP. The host model test naturally reaches level 100 and witnesses both Charmander evolutions using care/active-time cycles, without injecting needs or XP.
-- Preserve meaningful-care XP cooldown, finite eight-prop progression, well/windmill, family habitat accents, bounded move effects, separate item/trade confirmation, sequential witnessed evolution and explicit reduced-motion control.
+- Preserve meaningful-care XP cooldown, finite eight-prop progression, well/windmill, bounded move effects, separate item/trade confirmation, sequential witnessed evolution and explicit reduced-motion control. Habitat scenery uses canonical primary/secondary Pokémon types, and the current Phosphor clock appears in the upper-right using the configured 12/24-hour format.
+
+## TamaPoke comparison and deliberate limits
+
+TamaPoke's README and `pet.cpp`/`pet.h` were consulted. Upstream initializes an egg with 80 food/joy/energy, 100 hygiene, and zero age/poop; it hatches after three taps or three minutes. Its first-run starter prompt is handled before active time advances. This Phosphor adaptation intentionally follows the requested egg-first interaction and opens the requested eight-species chooser after the egg cracks. The model uses a persistent egg and a three-minute active-time hatch, with no random species assignment until the user selects Random.
+
+This is a first lifecycle/UI slice, not a complete TamaPoke clone. Phosphor's current care/progression model remains active-app-only and does not add TamaPoke's RTC catch-up, need decay, care-slip penalties, bond/streak/rarity/shiny breeding, minigames, farewell/release/runaway ceremonies, or 151-species Pokédex. The sprite packs are unchanged derived assets fetched from the pinned TamaPoke release; separate pinned SpriteCollab credit records are preserved. They are unofficial, noncommercial prototype assets, not commercially cleared Pokémon artwork.
 
 ## Local build and host evidence
 
-The complete embedded build passed after the gameplay and asset-lifetime fixes using ESP32 Arduino core 3.3.12 (`PHOSPHOR_VERSION=pet-dev-local`): application 2,221,982 bytes of 4,718,592; static globals 121,752 bytes; actual PHPK asset image 3,987,873 bytes of 6,291,456 (99 entries, including all 23 exact Pokémon binaries). Hardware testing remains outstanding; no uploaded build is implied.
+The complete embedded build passed on ESP32 Arduino core 3.3.12 (`PHOSPHOR_VERSION=tama-egg-dev`): application 2,360,358 bytes of 4,718,592; static globals 126,776 bytes; actual PHPK image 5,198,061 bytes of 6,291,456 (108 entries). `tools/verify_pet_pack.py` verified all 32 exact Pokémon resources, 11 families, pinned additions' SHA-256 values, and the packed-image SHA-256. Hardware testing remains outstanding; no uploaded build is implied.
 
-Executed model, sprite-reader and actual App/controller tests under AddressSanitizer and UndefinedBehaviorSanitizer, plus the existing plugin framework suite. The C++ renderer exercised all 1,159 authentic sprite frames at three walking positions, with framebuffer guards and no frame-time C++ allocations in the host harness. Render sheets are produced by `tools/render_pet_firmware.py` from that renderer's RGB565 buffers, not browser canvases.
+Executed model (including version-1 save migration), catalog, sprite-reader, actual App/controller tests under AddressSanitizer and UndefinedBehaviorSanitizer, mapped-asset lifetime tests, and the existing plugin framework suite. The C++ renderer exercised all 1,574 frames in 32 species packs at three walking positions, with framebuffer guards; lifecycle renders were captured from the host firmware renderer, not browser canvases. The optional Pillow-based renderer is unavailable in this environment, so selected PNGs were converted directly from the renderer's RGB565 captures.
 
 ```sh
 bash tools/test_assets_lifetime.sh
@@ -30,7 +36,7 @@ PHOSPHOR_VERSION=pokemon-dev-local ./build.sh
 python3 tools/verify_pet_pack.py
 ```
 
-Pet state occupies a checked 188-byte wire record in NVS namespace `pet3`. Writes are debounced to ten active seconds, with immediate flushes on app exit, family switch and evolution consent/completion. Failure remains visible and progress remains usable in memory. The app exposes a reduced-motion control and retry-save action under Options. Host fixtures are not proof of ESP32 NVS power-loss durability.
+Pet state occupies a checked 259-byte version-2 wire record in NVS namespace `pet3`; the decoder still migrates the prior 188-byte version-1 record. Writes are debounced to ten active seconds, with immediate flushes on egg cracks, starter selection, app exit, family switch and evolution consent/completion. Failure remains visible and progress remains usable in memory. The app exposes a reduced-motion control and retry-save action under Options. Host fixtures are not proof of ESP32 NVS power-loss durability.
 
 ## Verification gates
 
@@ -42,8 +48,8 @@ Pet state occupies a checked 188-byte wire record in NVS namespace `pet3`. Write
 
 ## Independent review and remaining limits
 
-Independent review approved the embedded scope after the full-joy progression and mapped-asset lifetime fixes. The lifetime regression frees cached backing bytes under ASan and verifies both normal species and accepted evolution targets recover after failed replacement/remapping; actual Assets.cpp tests verify invalidation is published before unmapping. Mapping generation detection assumes the existing single UI loop; it is not cross-task synchronization.
+The lifetime regression frees cached backing bytes under ASan and verifies both normal species and accepted evolution targets recover after failed replacement/remapping; actual Assets.cpp tests verify invalidation is published before unmapping. Mapping generation detection assumes the existing single UI loop; it is not cross-task synchronization. The current lifecycle change has not received an independent code review.
 
-Implementation and local verification are complete. No commit, push, firmware-site update or physical-device flash is part of this handoff. The live installer still serves the older framework-only build until separately updated.
+The initial egg/starter flow, upper-right clock and type-driven scenery are implemented and locally verified; the broader TamaPoke mechanics listed above remain out of scope for this slice. No commit, push, firmware-site update or physical-device flash is part of this handoff. The live installer still serves the previously published experimental services build until separately updated.
 
 Compilation and host captures do not validate the physical panel, flash filesystem, power-loss durability, touch driver responsiveness, actual PSRAM/DMA use or sustained hardware frame rate. Report those as untested until actual device testing is separately authorized and executed.

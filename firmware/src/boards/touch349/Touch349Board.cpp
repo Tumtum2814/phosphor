@@ -4,6 +4,7 @@
 // Pin map and panel setup follow Waveshare's Arduino examples (Examples/Arduino/09_LVGL_V8_Test).
 
 #include "Touch349Board.h"
+#include "DisplayOrientation.h"
 #include "gadget/Apps.h"
 #include "gadget/Settings.h"
 #include <Preferences.h>
@@ -488,7 +489,17 @@ bool Touch349Board::snapshot(uint8_t *out)
   if (!shown_) {
     return false;
   }
-  memcpy(out, shown_, frameBytes());
+  if (!settings::rotate180()) {
+    memcpy(out, shown_, frameBytes());
+    return true;
+  }
+  uint16_t *dst = reinterpret_cast<uint16_t *>(out);
+  for (int y = 0; y < HEIGHT; ++y) {
+    for (int x = 0; x < WIDTH; ++x) {
+      const touch349::Point source = touch349::sourceForOutput(x, y, WIDTH, HEIGHT, true);
+      dst[y * WIDTH + x] = shown_[source.y * WIDTH + source.x];
+    }
+  }
   return true;
 }
 
@@ -500,6 +511,7 @@ void Touch349Board::push(const uint16_t *landscape)
   if (!panel_ || !landscape) {
     return;
   }
+  const bool rotate180 = settings::rotate180();
   while (xSemaphoreTake(flush_done_, 0) == pdTRUE) {
   }  // drop stale "done" counts from a frame that was cut short
   int pending = 0;
@@ -511,12 +523,12 @@ void Touch349Board::push(const uint16_t *landscape)
       }
       pending--;  // the transfer that last used this buffer is done
     }
-    // Read the source row by row (sequential in PSRAM) and scatter into the small internal buffer.
+    // Read source pixels and scatter into the small internal buffer; the optional setting rotates the logical frame.
     for (int y = 0; y < HEIGHT; y++) {
-      const uint16_t *src = landscape + y * WIDTH + x0;
       uint16_t *dst = buf + (NATIVE_W - 1 - y);
       for (int i = 0; i < CHUNK_ROWS; i++) {
-        uint16_t px = src[i];
+        const touch349::Point source = touch349::sourceForOutput(x0 + i, y, WIDTH, HEIGHT, rotate180);
+        uint16_t px = landscape[source.y * WIDTH + source.x];
         dst[i * NATIVE_W] = SWAP_BYTES ? __builtin_bswap16(px) : px;
       }
     }
@@ -597,8 +609,11 @@ bool Touch349Board::readTouch(int &x, int &y)
   // the landscape strip (the same mapping as Waveshare's own demo, whose rotation matches push()).
   int along = ((buf[2] & 0x0f) << 8) | buf[3];
   int across = ((buf[4] & 0x0f) << 8) | buf[5];
-  x = constrain(WIDTH - 1 - along, 0, WIDTH - 1);
-  y = constrain(NATIVE_W - 1 - across, 0, HEIGHT - 1);
+  int px = constrain(WIDTH - 1 - along, 0, WIDTH - 1);
+  int py = constrain(NATIVE_W - 1 - across, 0, HEIGHT - 1);
+  const touch349::Point logical = touch349::touchToLogical(px, py, WIDTH, HEIGHT, settings::rotate180());
+  x = logical.x;
+  y = logical.y;
   return true;
 }
 

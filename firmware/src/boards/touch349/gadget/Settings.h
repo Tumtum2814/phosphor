@@ -10,6 +10,7 @@
 //   lon=-9.1333
 //   lang=tr                 tr | en
 //   h24=1                   24-hour clock
+//   rotate180=1             rotate display and touch input 180 degrees (upside down)
 //   unit=c                  c | f, temperatures (and wind in mph with f)
 //   focus=25  short=5  long=15   pomodoro minutes
 //   hide=radio,snow         pages left out of the swipe ring (clock and settings cannot be hidden)
@@ -45,6 +46,7 @@ uint32_t version();                          // goes up on every apply (weather 
 
 bool tr();  // Turkish texts on screen, else English
 bool h24();
+bool rotate180();
 bool fahrenheit();
 // Night dim: 0 = off, 1 = 22:00-07:00, 2 = 23:00-07:00, 3 = 00:00-08:00. The screen goes down to NIGHT_DIM_PCT.
 constexpr int NIGHT_MODES = 4;

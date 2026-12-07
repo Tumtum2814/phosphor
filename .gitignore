@@ -2,3 +2,12 @@ build/
 firmware/secrets.h
 .DS_Store
 *.bin
+!design/plugins/assets/p063.bin
+!design/plugins/assets/p064.bin
+!design/plugins/assets/p065.bin
+!design/plugins/assets/p066.bin
+!design/plugins/assets/p067.bin
+!design/plugins/assets/p068.bin
+!design/plugins/assets/p074.bin
+!design/plugins/assets/p075.bin
+!design/plugins/assets/p076.bin
