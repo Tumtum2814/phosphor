@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
   <title>Phosphor — Tumtum2814 experimental fork</title>
-  <meta name="description" content="Tumtum2814 experimental Phosphor firmware: Pokémon habitat, Alpaca IEX stocks and Spotify now-playing, playlists and remote controls. Spotify speaker audio is not included.">
+  <meta name="description" content="Tumtum2814 Phosphor experimental firmware: egg-first Pokémon lifecycle, upside-down display setting, Alpaca IEX stocks and Spotify controls.">
   <meta property="og:title" content="Phosphor — Tumtum2814 experimental fork">
-  <meta property="og:description" content="Experimental Pokémon, stocks and Spotify controller firmware, ready for local hardware testing. No Spotify speaker audio.">
+  <meta property="og:description" content="Egg-first Pokémon lifecycle, aligned display/touch rotation, Alpaca IEX stocks and Spotify controls. Hardware testing remains outstanding.">
   <style>
     :root {
       --bg: #10191b; --surface: #182326; --line: #35494c;
@@ -69,15 +69,15 @@
   <a class="skip" href="#main">Skip to content</a>
   <header class="wrap masthead">
     <span class="wordmark">Phosphor / fork</span>
-    <a href="https://github.com/Tumtum2814/phosphor/tree/feat/plugin-system">Source on GitHub <span aria-hidden="true">&nbsp;↗</span></a>
+    <a href="https://github.com/Tumtum2814/phosphor/tree/feat/tamapoke-lifecycle">Source on GitHub <span aria-hidden="true">&nbsp;↗</span></a>
   </header>
   <main id="main" class="wrap">
     <section class="hero" aria-labelledby="intro">
       <div>
         <p class="eyebrow">Tumtum2814 experimental fork</p>
         <h1 id="intro">Retro display.<br><span>New experiments.</span></h1>
-        <p class="lede">Experimental plugins for Phosphor on the Waveshare ESP32-S3-Touch-LCD-3.49: a Pokémon habitat, Alpaca IEX stocks and Spotify now-playing, playlists and remote controls.</p>
-        <a class="source" href="https://github.com/Tumtum2814/phosphor/tree/feat/plugin-system">Explore feat/plugin-system <span aria-hidden="true">&nbsp;↗</span></a>
+        <p class="lede">A Pokémon egg-first lifecycle and upside-down display setting, alongside Alpaca IEX stocks and Spotify controls, for the Waveshare ESP32-S3-Touch-LCD-3.49.</p>
+        <a class="source" href="https://github.com/Tumtum2814/phosphor/commit/bb728ca7ef63234fb5dca2ef8c1766a968ff329f">Explore source commit bb728ca <span aria-hidden="true">&nbsp;↗</span></a>
       </div>
       <figure>
         <div class="screen"><img src="img/hero-amiga.png" width="640" height="172" alt="Phosphor's upstream Amiga-style snowy cabin scene in pixel art"></div>
@@ -86,22 +86,24 @@
     </section>
 
     <section class="release" aria-labelledby="release-title">
-      <p class="eyebrow">Experimental plugin build / svc-dev-f19c6af</p>
-      <h2 id="release-title">Install the plugin firmware.</h2>
-      <p><strong>Includes Pokémon and its matching sprite pack, Alpaca IEX stocks, and a Spotify Web API controller.</strong> Pokémon retains all 23 forms across eight families, animated habitats, care, saved progress, witnessed evolution, props and visual move effects. Stocks show source timestamps and stale/error states; Spotify supports now-playing, playlists and existing-device controls.</p>
+      <p class="eyebrow">Experimental firmware / tama-egg-bb728ca</p>
+      <h2 id="release-title">Install the updated firmware.</h2>
+      <p><strong>Pokémon now starts with a persistent egg.</strong> Crack it with three taps or wait three minutes while the app is active, then choose Random or Bulbasaur, Charmander, Pikachu, Gastly, Abra, Geodude, Machop or Pidgey. The app has 32 forms across 11 families, type-driven habitats, an upper-right clock and migrated save data.</p>
+      <p><strong>Upside-down display:</strong> open <strong>Settings → Display</strong> and choose <strong>Upside down</strong>. Touch input rotates with the screen. The build also retains Alpaca IEX stocks and Spotify now-playing, playlist and existing-device controls.</p>
+      <p>This is an initial egg/lifecycle slice inspired by TamaPoke, not a full port. Offline RTC catch-up, care-slip penalties, breeding, minigames and the full 151-species Pokédex are not included. Pokémon assets are an unofficial, noncommercial fan prototype; underlying Pokémon rights and commercial clearance are not claimed.</p>
       <p><strong>Spotify speaker audio is not included.</strong> Spotify controls play on an existing Spotify device, not this board’s speaker. Stocks require your own Alpaca credentials; Spotify requires local authorization with your Developer app. No credentials or sample market feed are bundled.</p>
-      <p>Built locally from a clean checkout of <a href="https://github.com/Tumtum2814/phosphor/commit/f19c6af15ad99d0f116db7c183063e90de31bb81">commit f19c6af</a>. Compilation, sanitizer/regression tests and targeted independent connector review passed. <strong>This image has not been validated on physical hardware or with live provider accounts.</strong> This is not a GitHub Actions firmware build and has no signed provenance attestation.</p>
-      <p><strong>Flashing replaces your installed firmware. This page does not back it up.</strong> Export settings or make a flash backup first if needed. When upgrading an existing Phosphor v2 device, leave <strong>Erase device unticked</strong> to avoid intentionally clearing Wi-Fi/settings. Preservation is not guaranteed; erasing clears settings and pet progress. Recovery to upstream requires its separate installer below.</p>
-      <p>Use desktop Chrome or Edge and a USB-C data cable. Choose the Waveshare ESP32-S3-Touch-LCD-3.49 USB JTAG/serial port and complete the installer confirmations. The firmware and sprite assets must both finish writing.</p>
-      <esp-web-install-button manifest="firmware/svc-dev-f19c6af/manifest.json">
-        <button slot="activate" type="button" class="source">Install experimental plugin firmware</button>
+      <p>Built from clean commit <a href="https://github.com/Tumtum2814/phosphor/commit/bb728ca7ef63234fb5dca2ef8c1766a968ff329f">bb728ca7ef63234fb5dca2ef8c1766a968ff329f</a>. The ESP32 build, asset verification, sanitizer/regression tests and orientation mapping test passed. <strong>This firmware has not been validated on physical hardware or with live provider accounts.</strong> It is not a GitHub Actions build and has no signed provenance attestation.</p>
+      <p><strong>Flashing replaces your installed firmware. This page does not back it up.</strong> Export settings or make a flash backup first if needed. When upgrading an existing Phosphor v2 device, leave <strong>Erase device unticked</strong> to avoid intentionally clearing Wi-Fi/settings. The new pet code includes a version-1 save migration, but preservation is not guaranteed; erasing clears settings and pet progress. Recovery to upstream requires its separate installer below.</p>
+      <p>Use desktop Chrome or Edge and a USB-C data cable. Choose the Waveshare ESP32-S3-Touch-LCD-3.49 USB JTAG/serial port and complete the installer confirmations. The firmware and matching sprite assets must both finish writing.</p>
+      <esp-web-install-button manifest="firmware/tama-egg-bb728ca/manifest.json">
+        <button slot="activate" type="button" class="source">Install experimental firmware</button>
         <span slot="unsupported">USB installation needs Chrome or Edge on a computer.</span>
         <span slot="not-allowed">The installer requires HTTPS.</span>
       </esp-web-install-button>
-      <p><strong>After reboot:</strong> find <strong>POKEMON</strong> and <strong>SPOTIFY</strong> under <strong>Play</strong>, and <strong>STOCKS</strong> under <strong>Tools</strong>. Their web-settings switches enable/disable each app and survive reboot. In Pokémon, tap the middle-right edge for care and options; each family has separate progress. Browser saves are not imported.</p>
-      <p><strong>Connect your accounts:</strong> open <code>http://DEVICE-IP/settings</code> on private, trusted Wi-Fi. Use the separate integration section for Alpaca and follow the <a href="firmware/svc-dev-f19c6af/INTEGRATIONS-SETUP.md">Spotify local authorization instructions</a>. Blank inputs retain saved credentials; explicit clear disconnects them. Device HTTP and NVS credentials are <strong>not encrypted</strong>, and the LAN setup has no user authentication. Do not use public Wi-Fi or expose it to the Internet. Never paste keys or tokens into chat.</p>
-      <p class="note">Progress advances only while the app is open and awake; no offline need decay. Moves are visual interactions, not battles. Pikachu uses a confirmed Thunder Stone action; Haunter uses explicitly simulated trade, not network trading.</p>
-      <p class="note"><a href="firmware/svc-dev-f19c6af/build-info.json">Build details</a> · <a href="firmware/svc-dev-f19c6af/SHA256SUMS.txt">SHA-256 checksums</a> · <a href="firmware/svc-dev-f19c6af/CONNECTOR-VALIDATION.md">Validation and limitations</a> · <a href="firmware/svc-dev-f19c6af/POKEMON-ASSET-LICENSES.md">Sprite credits and licenses</a> · <a href="firmware/svc-dev-f19c6af/FIRMWARE-LICENSE.txt">Firmware source license</a>. Sprite resources retain separate non-commercial notices; no underlying Pokémon rights or commercial clearance is claimed.</p>
+      <p><strong>After reboot:</strong> find <strong>POKEMON</strong> and <strong>SPOTIFY</strong> under <strong>Play</strong>, and <strong>STOCKS</strong> under <strong>Tools</strong>. Use <strong>Settings → Display</strong> to switch orientation. In Pokémon, tap the middle-right edge for care and options; each family has separate progress. Browser saves are not imported.</p>
+      <p><strong>Connect your accounts:</strong> open <code>http://DEVICE-IP/settings</code> on private, trusted Wi-Fi. Use the separate integration section for Alpaca and follow the <a href="firmware/tama-egg-bb728ca/INTEGRATIONS-SETUP.md">Spotify local authorization instructions</a>. Blank inputs retain saved credentials; explicit clear disconnects them. Device HTTP and NVS credentials are <strong>not encrypted</strong>, and the LAN setup has no user authentication. Do not use public Wi-Fi or expose it to the Internet. Never paste keys or tokens into chat.</p>
+      <p class="note">Progress advances only while the app is open and awake; no offline need decay. Moves are visual interactions, not battles. The egg-first lifecycle is a limited slice, not full TamaPoke mechanics.</p>
+      <p class="note"><a href="firmware/tama-egg-bb728ca/RELEASE-NOTES.md">Release notes</a> · <a href="firmware/tama-egg-bb728ca/build-info.json">Build details and test results</a> · <a href="firmware/tama-egg-bb728ca/SHA256SUMS.txt">SHA-256 checksums</a> · <a href="firmware/tama-egg-bb728ca/INTEGRATIONS-SETUP.md">Integration setup and security limits</a> · <a href="firmware/tama-egg-bb728ca/POKEMON-ASSET-LICENSES.md">Sprite credits and licenses</a> · <a href="firmware/tama-egg-bb728ca/FIRMWARE-LICENSE.txt">Firmware source license</a>.</p>
     </section>
 
     <section class="section" aria-labelledby="development-title">
@@ -113,7 +115,7 @@
           <dt>In the browser</dt>
           <dd>The visual studies remain separate source examples, not live data or a browser-to-device save migration. All three apps now have embedded implementations, but only Spotify metadata and remote control—not speaker streaming—are in this firmware.</dd>
         </dl>
-        <a class="source" href="https://github.com/Tumtum2814/phosphor/blob/feat/plugin-system/design/plugins/prototype.html">Browse prototype source on GitHub <span aria-hidden="true">&nbsp;↗</span></a>
+        <a class="source" href="https://github.com/Tumtum2814/phosphor/blob/feat/tamapoke-lifecycle/design/plugins/prototype.html">Browse prototype source on GitHub <span aria-hidden="true">&nbsp;↗</span></a>
         <p class="note">This opens the HTML source in the fork repository, not a hosted demo or a firmware installer.</p>
       </div>
     </section>

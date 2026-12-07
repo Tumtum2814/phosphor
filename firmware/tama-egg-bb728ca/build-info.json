@@ -1,0 +1,59 @@
+{
+  "version": "tama-egg-bb728ca",
+  "source_commit": "bb728ca7ef63234fb5dca2ef8c1766a968ff329f",
+  "source_url": "https://github.com/Tumtum2814/phosphor/commit/bb728ca7ef63234fb5dca2ef8c1766a968ff329f",
+  "source_branch": "feat/tamapoke-lifecycle",
+  "build_origin": "Built from a clean detached worktree at the exact pushed source commit; macOS Arduino CLI 1.6.0; ESP32 core 3.3.12; no firmware/secrets.h present; not a GitHub Actions build and has no signed provenance attestation.",
+  "validation": [
+    "PHOSPHOR_VERSION=tama-egg-bb728ca ./build.sh — passed",
+    "python3 tools/verify_pet_pack.py — passed; 32 species resources and 11 families verified",
+    "sh tools/test_pet_model.sh — passed",
+    "python3 tools/test_pet_catalog.py — passed (4 tests)",
+    "bash tools/test_pet_app.sh — passed with AddressSanitizer and UndefinedBehaviorSanitizer",
+    "bash tools/test_pet_sprites.sh — passed; 32 packs, 273 actions, 1,574 frames",
+    "SANITIZE=1 sh tools/test_plugins.sh — passed",
+    "bash tools/test_assets_lifetime.sh — passed",
+    "firmware/test/display_orientation_test.cpp — passed",
+    "git diff --exit-code in release worktree — passed"
+  ],
+  "features": [
+    "persistent egg-first Pokémon start; hatch after three taps or three minutes of active-app time; starter selection includes Random plus Bulbasaur, Charmander, Pikachu, Gastly, Abra, Geodude, Machop and Pidgey",
+    "32 forms across 11 families, canonical type-driven habitat scenery, upper-right clock, saved progress and v1 save migration",
+    "Settings > Display includes Normal and Upside down; display and touch coordinates rotate together",
+    "Alpaca IEX stock app and Spotify Web API now-playing, playlist and existing-device controls; separate local integration setup"
+  ],
+  "not_included": [
+    "native Spotify speaker audio",
+    "full TamaPoke mechanics such as RTC catch-up, care-slip penalties, breeding, minigames and all 151 species",
+    "provider credentials or live account validation",
+    "physical-device validation or flash"
+  ],
+  "security_limits": [
+    "integration setup is trusted-LAN HTTP with no LAN-client authentication or transport encryption",
+    "NVS credentials are not encrypted",
+    "synchronous SDK TLS calls cannot be interrupted; application budgets are not hard TLS wall-clock guarantees"
+  ],
+  "hardware_tested": false,
+  "partitions": {
+    "nvs": { "offset": 36864, "size": 20480, "type": 1, "subtype": 2 },
+    "otadata": { "offset": 57344, "size": 8192, "type": 1, "subtype": 0 },
+    "app0": { "offset": 65536, "size": 4718592, "type": 0, "subtype": 16 },
+    "app1": { "offset": 4784128, "size": 4718592, "type": 0, "subtype": 17 },
+    "assets": { "offset": 9502720, "size": 6291456, "type": 1, "subtype": 64 },
+    "ffat": { "offset": 15794176, "size": 917504, "type": 1, "subtype": 129 },
+    "coredump": { "offset": 16711680, "size": 65536, "type": 1, "subtype": 3 }
+  },
+  "sha256": {
+    "bootloader.bin": "84bb365666003b051f564d04380d0cf5d9d85c420ddafe9fc863071b49e49bfc",
+    "partitions.bin": "e061a8d623fa6d94c12b72bebe90a81c7d7469a8c2c10bb1f480c96531d5dbdb",
+    "boot_app0.bin": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0",
+    "phosphor.bin": "e095597d1a8be7d8a9ad7c11d769c85ccec03b1c5030bcbd6e0298dbc4a271a8",
+    "assets.bin": "3267f62a7cc1799934f5cb85666b7124ac2141ee6712f61671a1b0332d651167"
+  },
+  "application_bytes": 2361744,
+  "application_partition_bytes": 4718592,
+  "asset_bytes": 5198061,
+  "asset_partition_bytes": 6291456,
+  "species_count": 32,
+  "family_count": 11
+}

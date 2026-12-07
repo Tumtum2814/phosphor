@@ -1,29 +1,29 @@
 {
-  "name": "Phosphor experimental plugins",
-  "version": "svc-dev-f19c6af",
+  "name": "Phosphor experimental Pokémon and services",
+  "version": "tama-egg-bb728ca",
   "new_install_prompt_erase": false,
   "builds": [
     {
       "chipFamily": "ESP32-S3",
       "parts": [
         {
-          "path": "firmware/svc-dev-f19c6af/bootloader.bin",
+          "path": "firmware/tama-egg-bb728ca/bootloader.bin",
           "offset": 0
         },
         {
-          "path": "firmware/svc-dev-f19c6af/partitions.bin",
+          "path": "firmware/tama-egg-bb728ca/partitions.bin",
           "offset": 32768
         },
         {
-          "path": "firmware/svc-dev-f19c6af/boot_app0.bin",
+          "path": "firmware/tama-egg-bb728ca/boot_app0.bin",
           "offset": 57344
         },
         {
-          "path": "firmware/svc-dev-f19c6af/phosphor.bin",
+          "path": "firmware/tama-egg-bb728ca/phosphor.bin",
           "offset": 65536
         },
         {
-          "path": "firmware/svc-dev-f19c6af/assets.bin",
+          "path": "firmware/tama-egg-bb728ca/assets.bin",
           "offset": 9502720
         }
       ]
