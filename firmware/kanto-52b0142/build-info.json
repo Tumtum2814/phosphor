@@ -1,0 +1,32 @@
+{
+  "version": "kanto-52b0142",
+  "source_commit": "52b01425e1ef5f4c7d163d76e5c09f8251bbda84",
+  "source_url": "https://github.com/Tumtum2814/phosphor/commit/52b01425e1ef5f4c7d163d76e5c09f8251bbda84",
+  "build_origin": "Local clean detached worktree, Arduino CLI 1.6.0, Arduino ESP32 core 3.3.12; not signed or CI-built",
+  "validation": [
+    "ESP32-S3 compile",
+    "ELF provider allocator linkage",
+    "Pet model, app and sprite host suites",
+    "Page integration, plugin settings and orientation mapping tests",
+    "151 normal and 151 shiny resources verified"
+  ],
+  "features": [
+    "Standalone Pokémon swipe page, shown or hidden in device Settings → Pages",
+    "Device Settings → Rotation flips screen and touch 180 degrees",
+    "151 Kanto forms, shiny/rarity rolls, care streaks, medals and genes",
+    "Alpaca IEX stocks and Spotify Web API remote controls"
+  ],
+  "not_included": [
+    "Spotify speaker playback",
+    "physical-device testing",
+    "live provider validation"
+  ],
+  "hardware_tested": false,
+  "sha256": {
+    "bootloader.bin": "84bb365666003b051f564d04380d0cf5d9d85c420ddafe9fc863071b49e49bfc",
+    "partitions.bin": "e061a8d623fa6d94c12b72bebe90a81c7d7469a8c2c10bb1f480c96531d5dbdb",
+    "boot_app0.bin": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0",
+    "phosphor.bin": "fd6e6e30e247498501949f799ed008eac4812cdbd787b9e70b2e2c18287aaba4",
+    "assets.bin": "fc9f5f53e88486295a4827c303b0f241dff8a40b8a30cfaa6a17ea7b114f47e6"
+  }
+}

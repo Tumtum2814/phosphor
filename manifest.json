@@ -1,29 +1,29 @@
 {
-  "name": "Phosphor experimental Pokémon and services",
-  "version": "tama-egg-bb728ca",
+  "name": "Phosphor experimental Kanto firmware",
+  "version": "kanto-52b0142",
   "new_install_prompt_erase": false,
   "builds": [
     {
       "chipFamily": "ESP32-S3",
       "parts": [
         {
-          "path": "firmware/tama-egg-bb728ca/bootloader.bin",
+          "path": "firmware/kanto-52b0142/bootloader.bin",
           "offset": 0
         },
         {
-          "path": "firmware/tama-egg-bb728ca/partitions.bin",
+          "path": "firmware/kanto-52b0142/partitions.bin",
           "offset": 32768
         },
         {
-          "path": "firmware/tama-egg-bb728ca/boot_app0.bin",
+          "path": "firmware/kanto-52b0142/boot_app0.bin",
           "offset": 57344
         },
         {
-          "path": "firmware/tama-egg-bb728ca/phosphor.bin",
+          "path": "firmware/kanto-52b0142/phosphor.bin",
           "offset": 65536
         },
         {
-          "path": "firmware/tama-egg-bb728ca/assets.bin",
+          "path": "firmware/kanto-52b0142/assets.bin",
           "offset": 9502720
         }
       ]
