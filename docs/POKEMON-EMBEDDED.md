@@ -1,5 +1,7 @@
 # Embedded Pokémon app — port scope
 
+This document records the first egg-and-habitat release. For the newer local firmware's timed care, offline clock, training, endings and save migration, see [TamaPoke parity on Phosphor](TAMAPOKE-PARITY.md).
+
 Development branch: `feat/tamapoke-lifecycle`. This port targets the Waveshare ESP32-S3-Touch-LCD-3.49 at 640×172. It is separate from the browser-only example and the previously published experimental services firmware. No device writes or automatic website/firmware publication are included in this implementation.
 
 ## Integration contract

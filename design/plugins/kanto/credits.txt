@@ -1,0 +1,1492 @@
+SpriteCollab reference snapshot 939768a8b2b7576c22434c8fdccc88749e1e5b5e
+
+--- LICENSE.md ---
+# Attribution-NonCommercial 4.0 International
+
+Creative Commons Corporation (“Creative Commons”) is not a law firm and does not provide legal services or legal advice. Distribution of Creative Commons public licenses does not create a lawyer-client or other relationship. Creative Commons makes its licenses and related information available on an “as-is” basis. Creative Commons gives no warranties regarding its licenses, any material licensed under their terms and conditions, or any related information. Creative Commons disclaims all liability for damages resulting from their use to the fullest extent possible.
+
+### Using Creative Commons Public Licenses
+
+Creative Commons public licenses provide a standard set of terms and conditions that creators and other rights holders may use to share original works of authorship and other material subject to copyright and certain other rights specified in the public license below. The following considerations are for informational purposes only, are not exhaustive, and do not form part of our licenses.
+
+- **Considerations for licensors:** Our public licenses are intended for use by those authorized to give the public permission to use material in ways otherwise restricted by copyright and certain other rights. Our licenses are irrevocable. Licensors should read and understand the terms and conditions of the license they choose before applying it. Licensors should also secure all rights necessary before applying our licenses so that the public can reuse the material as expected. Licensors should clearly mark any material not subject to the license. This includes other CC-licensed material, or material used under an exception or limitation to copyright. [More considerations for licensors](http://wiki.creativecommons.org/Considerations_for_licensors_and_licensees#Considerations_for_licensors).
+
+- **Considerations for the public:** By using one of our public licenses, a licensor grants the public permission to use the licensed material under specified terms and conditions. If the licensor’s permission is not necessary for any reason–for example, because of any applicable exception or limitation to copyright–then that use is not regulated by the license. Our licenses grant only permissions under copyright and certain other rights that a licensor has authority to grant. Use of the licensed material may still be restricted for other reasons, including because others have copyright or other rights in the material. A licensor may make special requests, such as asking that all changes be marked or described. Although not required by our licenses, you are encouraged to respect those requests where reasonable. [More considerations for the public](http://wiki.creativecommons.org/Considerations_for_licensors_and_licensees#Considerations_for_licensees).
+
+## Creative Commons Attribution-NonCommercial 4.0 International Public License
+
+By exercising the Licensed Rights (defined below), You accept and agree to be bound by the terms and conditions of this Creative Commons Attribution-NonCommercial 4.0 International Public License ("Public License"). To the extent this Public License may be interpreted as a contract, You are granted the Licensed Rights in consideration of Your acceptance of these terms and conditions, and the Licensor grants You such rights in consideration of benefits the Licensor receives from making the Licensed Material available under these terms and conditions.
+
+### Section 1 – Definitions.
+
+a. **Adapted Material** means material subject to Copyright and Similar Rights that is derived from or based upon the Licensed Material and in which the Licensed Material is translated, altered, arranged, transformed, or otherwise modified in a manner requiring permission under the Copyright and Similar Rights held by the Licensor. For purposes of this Public License, where the Licensed Material is a musical work, performance, or sound recording, Adapted Material is always produced where the Licensed Material is synched in timed relation with a moving image.
+
+b. **Adapter's License** means the license You apply to Your Copyright and Similar Rights in Your contributions to Adapted Material in accordance with the terms and conditions of this Public License.
+
+c. **Copyright and Similar Rights** means copyright and/or similar rights closely related to copyright including, without limitation, performance, broadcast, sound recording, and Sui Generis Database Rights, without regard to how the rights are labeled or categorized. For purposes of this Public License, the rights specified in Section 2(b)(1)-(2) are not Copyright and Similar Rights.
+
+d. **Effective Technological Measures** means those measures that, in the absence of proper authority, may not be circumvented under laws fulfilling obligations under Article 11 of the WIPO Copyright Treaty adopted on December 20, 1996, and/or similar international agreements.
+
+e. **Exceptions and Limitations** means fair use, fair dealing, and/or any other exception or limitation to Copyright and Similar Rights that applies to Your use of the Licensed Material.
+
+f. **Licensed Material** means the artistic or literary work, database, or other material to which the Licensor applied this Public License.
+
+g. **Licensed Rights** means the rights granted to You subject to the terms and conditions of this Public License, which are limited to all Copyright and Similar Rights that apply to Your use of the Licensed Material and that the Licensor has authority to license.
+
+h. **Licensor** means the individual(s) or entity(ies) granting rights under this Public License.
+
+i. **NonCommercial** means not primarily intended for or directed towards commercial advantage or monetary compensation. For purposes of this Public License, the exchange of the Licensed Material for other material subject to Copyright and Similar Rights by digital file-sharing or similar means is NonCommercial provided there is no payment of monetary compensation in connection with the exchange.
+
+j. **Share** means to provide material to the public by any means or process that requires permission under the Licensed Rights, such as reproduction, public display, public performance, distribution, dissemination, communication, or importation, and to make material available to the public including in ways that members of the public may access the material from a place and at a time individually chosen by them.
+
+k. **Sui Generis Database Rights** means rights other than copyright resulting from Directive 96/9/EC of the European Parliament and of the Council of 11 March 1996 on the legal protection of databases, as amended and/or succeeded, as well as other essentially equivalent rights anywhere in the world.
+
+l. **You** means the individual or entity exercising the Licensed Rights under this Public License. Your has a corresponding meaning.
+
+### Section 2 – Scope.
+
+a. **_License grant._**
+
+1.  Subject to the terms and conditions of this Public License, the Licensor hereby grants You a worldwide, royalty-free, non-sublicensable, non-exclusive, irrevocable license to exercise the Licensed Rights in the Licensed Material to:
+
+    A. reproduce and Share the Licensed Material, in whole or in part, for NonCommercial purposes only; and
+
+    B. produce, reproduce, and Share Adapted Material for NonCommercial purposes only.
+
+2.  **Exceptions and Limitations.** For the avoidance of doubt, where Exceptions and Limitations apply to Your use, this Public License does not apply, and You do not need to comply with its terms and conditions.
+
+3.  **Term.** The term of this Public License is specified in Section 6(a).
+
+4.  **Media and formats; technical modifications allowed.** The Licensor authorizes You to exercise the Licensed Rights in all media and formats whether now known or hereafter created, and to make technical modifications necessary to do so. The Licensor waives and/or agrees not to assert any right or authority to forbid You from making technical modifications necessary to exercise the Licensed Rights, including technical modifications necessary to circumvent Effective Technological Measures. For purposes of this Public License, simply making modifications authorized by this Section 2(a)(4) never produces Adapted Material.
+
+
+    5. __Downstream recipients.__
+
+        A. __Offer from the Licensor – Licensed Material.__ Every recipient of the Licensed Material automatically receives an offer from the Licensor to exercise the Licensed Rights under the terms and conditions of this Public License.
+
+        B. __No downstream restrictions.__ You may not offer or impose any additional or different terms or conditions on, or apply any Effective Technological Measures to, the Licensed Material if doing so restricts exercise of the Licensed Rights by any recipient of the Licensed Material.
+
+    6. __No endorsement.__ Nothing in this Public License constitutes or may be construed as permission to assert or imply that You are, or that Your use of the Licensed Material is, connected with, or sponsored, endorsed, or granted official status by, the Licensor or others designated to receive attribution as provided in Section 3(a)(1)(A)(i).
+
+b. **_Other rights._**
+
+1.  Moral rights, such as the right of integrity, are not licensed under this Public License, nor are publicity, privacy, and/or other similar personality rights; however, to the extent possible, the Licensor waives and/or agrees not to assert any such rights held by the Licensor to the limited extent necessary to allow You to exercise the Licensed Rights, but not otherwise.
+
+2.  Patent and trademark rights are not licensed under this Public License.
+
+3.  To the extent possible, the Licensor waives any right to collect royalties from You for the exercise of the Licensed Rights, whether directly or through a collecting society under any voluntary or waivable statutory or compulsory licensing scheme. In all other cases the Licensor expressly reserves any right to collect such royalties, including when the Licensed Material is used other than for NonCommercial purposes.
+
+### Section 3 – License Conditions.
+
+Your exercise of the Licensed Rights is expressly made subject to the following conditions.
+
+a. **_Attribution._**
+
+1.  If You Share the Licensed Material (including in modified form), You must:
+
+    A. retain the following if it is supplied by the Licensor with the Licensed Material:
+
+    i. identification of the creator(s) of the Licensed Material and any others designated to receive attribution, in any reasonable manner requested by the Licensor (including by pseudonym if designated);
+
+    ii. a copyright notice;
+
+    iii. a notice that refers to this Public License;
+
+    iv. a notice that refers to the disclaimer of warranties;
+
+    v. a URI or hyperlink to the Licensed Material to the extent reasonably practicable;
+
+    B. indicate if You modified the Licensed Material and retain an indication of any previous modifications; and
+
+    C. indicate the Licensed Material is licensed under this Public License, and include the text of, or the URI or hyperlink to, this Public License.
+
+2.  You may satisfy the conditions in Section 3(a)(1) in any reasonable manner based on the medium, means, and context in which You Share the Licensed Material. For example, it may be reasonable to satisfy the conditions by providing a URI or hyperlink to a resource that includes the required information.
+
+3.  If requested by the Licensor, You must remove any of the information required by Section 3(a)(1)(A) to the extent reasonably practicable.
+
+4.  If You Share Adapted Material You produce, the Adapter's License You apply must not prevent recipients of the Adapted Material from complying with this Public License.
+
+### Section 4 – Sui Generis Database Rights.
+
+Where the Licensed Rights include Sui Generis Database Rights that apply to Your use of the Licensed Material:
+
+a. for the avoidance of doubt, Section 2(a)(1) grants You the right to extract, reuse, reproduce, and Share all or a substantial portion of the contents of the database for NonCommercial purposes only;
+
+b. if You include all or a substantial portion of the database contents in a database in which You have Sui Generis Database Rights, then the database in which You have Sui Generis Database Rights (but not its individual contents) is Adapted Material; and
+
+c. You must comply with the conditions in Section 3(a) if You Share all or a substantial portion of the contents of the database.
+
+For the avoidance of doubt, this Section 4 supplements and does not replace Your obligations under this Public License where the Licensed Rights include other Copyright and Similar Rights.
+
+### Section 5 – Disclaimer of Warranties and Limitation of Liability.
+
+a. **Unless otherwise separately undertaken by the Licensor, to the extent possible, the Licensor offers the Licensed Material as-is and as-available, and makes no representations or warranties of any kind concerning the Licensed Material, whether express, implied, statutory, or other. This includes, without limitation, warranties of title, merchantability, fitness for a particular purpose, non-infringement, absence of latent or other defects, accuracy, or the presence or absence of errors, whether or not known or discoverable. Where disclaimers of warranties are not allowed in full or in part, this disclaimer may not apply to You.**
+
+b. **To the extent possible, in no event will the Licensor be liable to You on any legal theory (including, without limitation, negligence) or otherwise for any direct, special, indirect, incidental, consequential, punitive, exemplary, or other losses, costs, expenses, or damages arising out of this Public License or use of the Licensed Material, even if the Licensor has been advised of the possibility of such losses, costs, expenses, or damages. Where a limitation of liability is not allowed in full or in part, this limitation may not apply to You.**
+
+c. The disclaimer of warranties and limitation of liability provided above shall be interpreted in a manner that, to the extent possible, most closely approximates an absolute disclaimer and waiver of all liability.
+
+### Section 6 – Term and Termination.
+
+a. This Public License applies for the term of the Copyright and Similar Rights licensed here. However, if You fail to comply with this Public License, then Your rights under this Public License terminate automatically.
+
+b. Where Your right to use the Licensed Material has terminated under Section 6(a), it reinstates:
+
+1.  automatically as of the date the violation is cured, provided it is cured within 30 days of Your discovery of the violation; or
+
+2.  upon express reinstatement by the Licensor.
+
+For the avoidance of doubt, this Section 6(b) does not affect any right the Licensor may have to seek remedies for Your violations of this Public License.
+
+c. For the avoidance of doubt, the Licensor may also offer the Licensed Material under separate terms or conditions or stop distributing the Licensed Material at any time; however, doing so will not terminate this Public License.
+
+d. Sections 1, 5, 6, 7, and 8 survive termination of this Public License.
+
+### Section 7 – Other Terms and Conditions.
+
+a. The Licensor shall not be bound by any additional or different terms or conditions communicated by You unless expressly agreed.
+
+b. Any arrangements, understandings, or agreements regarding the Licensed Material not stated herein are separate from and independent of the terms and conditions of this Public License.
+
+### Section 8 – Interpretation.
+
+a. For the avoidance of doubt, this Public License does not, and shall not be interpreted to, reduce, limit, restrict, or impose conditions on any use of the Licensed Material that could lawfully be made without permission under this Public License.
+
+b. To the extent possible, if any provision of this Public License is deemed unenforceable, it shall be automatically reformed to the minimum extent necessary to make it enforceable. If the provision cannot be reformed, it shall be severed from this Public License without affecting the enforceability of the remaining terms and conditions.
+
+c. No term or condition of this Public License will be waived and no failure to comply consented to unless expressly agreed to by the Licensor.
+
+d. Nothing in this Public License constitutes or may be interpreted as a limitation upon, or waiver of, any privileges and immunities that apply to the Licensor or You, including from the legal processes of any jurisdiction or authority.
+
+> Creative Commons is not a party to its public licenses. Notwithstanding, Creative Commons may elect to apply one of its public licenses to material it publishes and in those instances will be considered the “Licensor.” Except for the limited purpose of indicating that material is shared under a Creative Commons public license or as otherwise permitted by the Creative Commons policies published at [creativecommons.org/policies](http://creativecommons.org/policies), Creative Commons does not authorize the use of the trademark “Creative Commons” or any other trademark or logo of Creative Commons without its prior written consent including, without limitation, in connection with any unauthorized modifications to any of its public licenses or any other arrangements, understandings, or agreements concerning use of licensed material. For the avoidance of doubt, this paragraph does not form part of the public licenses.
+>
+> Creative Commons may be contacted at creativecommons.org
+
+--- credit_names.txt ---
+Name	Discord	Contact
+CHUNSOFT	CHUNSOFT	https://www.spike-chunsoft.com/
+Audino	<@!117780585635643396>	https://github.com/audinowho
+SilverDeoxys563	<@!204460364023201793>	https://www.reddit.com/user/SilverDeoxys563
+Tacocoa	<@!234720295292895232>	<@234720295292895232>
+Adrian	<@!218764902913802240>	<@218764902913802240>
+lokatts	<@!232091727094218752>	https://twitter.com/lokatts
+El_Pangoro_Parse	<@!200385851069300736>	<@200385851069300736>
+Prismatic	<@!215699178553212929>	prismaticphenomenal@gmail.com
+Scizivire	<@!207188665959448576>	<@207188665959448576>
+Pencil	<@!171030521009274881>	https://twitter.com/Sea_of_Pencils
+Avery	<@!527611425670037516>	<@527611425670037516>
+PixlHoopa	<@!310773087417270272>	
+	<@!195280695009083392>	
+YoukaiMinori	<@!91001329228464128>	<@91001329228464128>
+lemongrass	<@!493293282064072715>	<@493293282064072715>
+frostibirb	<@!192178759376306176>	https://twitter.com/frostibirb
+NeroIntruder	<@!319945906600411179>	https://twitter.com/NeroIntruder
+Moo	<@!276949114212712449>	https://twitter.com/MoonMoonMemes
+Anonymous	<@!200318546750865418>	<@200318546750865418>
+RaoKurai	<@!173896352554549248>	https://twitter.com/RaoKurai
+Lovi	<@!95650095034273792>	<@95650095034273792>
+Reppamon	<@!162389028061052928>	
+Chi	<@!95638225439166464>	<@95638225439166464>
+Fable	<@!225813236589527041>	https://twitter.com/fabledpainter
+	<@!187019163452047360>	
+mucrush	MUCRUSH	https://www.deviantart.com/mucrush
+0palite	<@!327927398941196289>	https://zeropalart.tumblr.com/
+DasK	<@!294668186219970562>	http://reddit.com/u/thedask
+	<@!589906152708505648>	
+Deltex12	<@!513590747694497792>	/u/Deltex12
+Fire_Scyther	<@!637407338772299776>	https://www.reddit.com/u/FireScyther
+Akai	<@!496039052370509824>	Akai#2823
+	<@!557599571170033664>	
+C_Pariah	<@!322382592202637322>	<@322382592202637322>
+Aviivix	<@!196351316681818112>	https://twitter.com/aviivix/
+RoyalRust	<@!388709039678423040>	
+Davilos	<@!457965696190513152>	https://www.deviantart.com/nddavilos
+Mojo	<@!314519507869761556>	
+EzerArt	EZERART	https://twitter.com/EzerArt_
+Emitone	<@!301749549062422531>	Emitone#0884
+Wyvernagon	<@!288067476963721216>	https://twitter.com/Z_Serpentriss
+Palika	<@!118458522685014017>	https://twitter.com/_Palika_
+Vex	<@!157339721729572864>	
+	<@!288402314253959169>	
+Child-Of-Hades	CHILD_OF_HADES	https://www.deviantart.com/child-of-hades
+smartini	<@!136476806055198720>	https://github.com/CSCMe
+JemDragons	<@!408301000445788180>	https://twitter.com/JemDragons?s=09
+Sunny	<@!273341077874802689>	https://twitter.com/temporalsunrise
+Deleca7755	<@!273958644788363265>	<https://www.deviantart.com/deleca-7755>
+Atwer	<@!371674727183286272>	
+chime	<@!183561486893842432>	<@!183561486893842432>
+RibbonDove	<@!739154982044958801>	https://twitter.com/ribbondove
+namu	<@!208313475246718976>	
+eon	<@!441903700571717640>	https://twitter.com/eon_exists
+gromchurch	<@!421379254077620225>	https://twitter.com/poongis2
+LegendaryPhoenix	<@!573283158674505749>	
+Bluetails_the_Buizel	<@!449065061428887562>	https://www.deviantart.com/tanyuliang
+	<@!227883321227476992>	
+RacieB	<@!227594271794921472>	https://twitter.com/RacieBeep
+estelstarlight	ESTELSTARLIGHT	https://estelstarlight.tumblr.com/post/186838449949
+drawsstuff	<@!128989288665710592>	https://bugfu.newgrounds.com/
+Miju	<@!343474614820667392>	https://mobile.twitter.com/MijumewAndCo
+Angels-Snack	ANGELS_SNACK	https://angels-snack.tumblr.com/
+Shitpost_Sunkern	<@!292039958829727744>	https://www.youtube.com/channel/UCxyzfFEM6TfgAQ5LIdGtkXw
+Smalusion	<@!177074597315870720>	https://twitter.com/Smalusion
+CamusZekeSirius	<@!533406104256905257>	
+TaylorTrap622	TAYLORTRAP622	https://www.deviantart.com/taylortrap622
+MonochromeKirby	<@!324999377946935297>	
+JkKU　(Jenrikku)	<@!427858231956733963>	
+	<@!761638251937136641>	
+	<@!523152081805115403>	
+Meganai	<@!336650663293616140>	
+Jarleypeño	JARLEYPENO	https://www.deviantart.com/applecone413
+<@!755070698753359913>	<@!755070698753359913>	
+Tainted#3886	<@!283571466891427841>	
+leafia_barrett	<@!149282718578901001>	leafbarrett@gmail.com
+	<@!469728607636422656>	
+	<@!199989579682414592>	
+XxWindpawxX	<@!192118698859954178>	<@!192118698859954178>
+smbmaster99	SMBMASTER99	https://forums.mfgg.net/member.php?action=profile&uid=95
+RelicCipher	<@!739304144552198285>	<@739304144552198285>
+Dasawkem	<@!183136061487054848>	https://dasawkem.carrd.co/#social
+Sharpen	<@!389193348474339338>	
+Noivern	<@!150809243816165377>	https://twitter.com/notarealnoivern
+Noo	<@!217899432652308480>	https://artfight.net/~NooNoo_Skidoo
+Emmuffin	<@!356635814668664832>	https://twitter.com/Ernmuffin
+SuperFabbioGuy	<@!433058189240696835>	
+Frostdrop1	<@!173505019268694016>	
+	<@!436940337865293834>	
+cyboy_bit	<@!810524028871114762>	
+XModxGodX	<@!365627932888268800>	
+	<@!787048769883602956>	
+Ddragon	<@!604644469685354526>	
+LT	<@!120852359676035072>	https://twitter.com/eLTehH
+Vynnyal	<@!343150274795405314>	<https://vynnyal.tumblr.com/>
+	<@!299261889169588246>	
+dede6giu	<@!315474985772908544>	
+dmDash	<@!474262233442942995>	
+	<@!276175146304405514>	
+baronessfaron	<@!544245909639397378>	
+Darkrai	<@!224976040265646082>	
+Waffluffe	<@!388808249165479939>	https://twitter.com/waffluffe
+	<@!237814999634935808>	
+powercristal	POWERCRISTAL	https://www.deviantart.com/powercristal
+	<@!560672735957614642>	
+jackolanternjackalope	<@!784171246011023481>	https://www.instagram.com/jackolanternjackalope/
+LornaWR	<@!598484619897077761>	https://twitter.com/LornaWR_
+	<@!828520880299966525>	
+Precascer	<@!340299853345325056>	https://twitter.com/Precascer
+Mr_L	<@!177522243985866754>	
+Morei	<@!593113130213572610>	https://bsky.app/profile/murpia57.bsky.social
+"motherhenna(Helen)"	MOTHERHENNA	<@!543717476421074945>
+Fearless-Quit	<@!801938240562397194>	
+PhillipsYoung	<@!772726854188400641>	https://twitter.com/PhilliYoung196
+	<@!182636701460594688>	
+	<@!173876028593274880>	
+Pokenoice	<@!724070439051329616>	https://www.deviantart.com/adam1258
+deltaflare	<@!555360707617488904>	<@555360707617488904>
+	<@!479369543958003731>	
+Emboarger	<@!237286997645983744>	
+	<@!215504160991346689>	
+Blanca	<@!401608319762038794>	
+	<@!225139021079117824>	
+	<@!218959749276893184>	
+	<@!104090628937220096>	
+JFain	<@!702275233125630042>	
+Reimu\_needs\_$$$	<@!378654902181691392>	<@!378654902181691392>
+Vendily	<@!329424896927203339>	<@329424896927203339>
+fledermaus	<@!388753676140806175>	https://www.furaffinity.net/user/fleder-maus/
+A_Lettuce	<@!655868413251551235>	
+	<@!228201428177387523>	
+	<@!196428059988066304>	
+Kevin0itachi	KEVIN0ITACHI	https://www.deviantart.com/kevin0itachi
+Top_Kec	<@!276369635304275968>	@topkec.bsky.social
+Mond	<@!799737881538723891>	
+nataniel-sama	NATANIEL_SAMA	https://pokemon-reloaded.el-foro.net/
+Jhony-Rex	JHONY_REX	https://www.deviantart.com/jhony-rex
+	<@!632712420778836009>	
+	<@!306802821087625216>	
+KCN015	<@!358038459237138432>	
+AikoMaiko	<@!582978575486156821>	
+SirViolet	<@!262696514294513664>	
+Ichor	<@!779213287576436746>	
+JuanmaSG	<@!479305531522154507>	https://twitter.com/JuanmaSG55
+Caitemis	<@!330751862590406656>	https://caitemis-art.tumblr.com/
+Ray2064	<@!540823632054714388>	<@540823632054714388>
+avalancheman	<@!783493257506062387>	milesbehemoth@gmail.com
+◥θ┴θ◤	<@!215638650434617345>	DC:<@215638650434617345>
+MilesFarber	<@!207815740399681538>	https://github.com/MilesFarber
+Sugi	<@!537560911716810763>	<@537560911716810763>
+	<@!776403448220483615>	
+	<@!940303989680009339>	
+	<@!315528859921678336>	
+	<@!967585139485999154>	
+PikaNiko	<@!675870876532736010>	https://github.com/PikAsriel
+AlexGroeger	<@!141718238336778241>	
+Novie	<@!229363481852379136>	<https://twitter.com/themagolord>
+3Monika4	<@!270755102178934785>	<@270755102178934785>
+Orange	<@!304391035209908244>	https://linktr.ee/orangeoceann
+Gust	<@!861005464682889266>	https://twitter.com/Estelaris__
+Keldaan	<@!153547941401853952>	https://github.com/keldaan-ag
+	<@!970782000363474944>	
+Axcel	<@!662304890143375391>	
+Michael12	<@!653416391201783856>	https://www.deviantart.com/michael12dz
+LuchuIsASquirrel	<@!645827810048475136>	https://www.deviantart.com/luchuisasquirrel
+metalbear	METALBEAR	<@468408733433593856>
+NikolaP	<@!704349360929898516>	nikolasnonsense@gmail.com
+programmedsleepstate	<@!224476380790915072>	<@224476380790915072>
+ZoZoBab	<@!459080372672790548>	https://bsky.app/profile/zozobab.bsky.social
+	<@!571847167489343507>	
+ZacianSword	<@!382540582746324993>	
+Pink_no_tori	<@!872983950732165181>	https://twitter.com/pink_avian_poke
+Grimlin	<@!217653022094786560>	https://twitter.com/Griimlin
+cosmosully	<@!411407718839222272>	https://twitter.com/cosmosully
+	<@!413387711152390145>	
+ShyStarryRain	<@!576876006636519434>	
+	<@!136619914512433152>	
+SkeleSpider	<@!291732421332697098>	https://linktr.ee/skelespider
+	<@!319728945920475137>	
+G〜	<@!350050109741858829>	https://bsky.app/profile/justtr4sh.pmd.social
+LightBlueBlaze	<@!283045864509800468>	LightBlueBlaze@gmail.com
+Dejais	<@!375676609283358722>	<@375676609283358722>
+Jelly	<@!402702516866908160>	https://www.deviantart.com/drjellystone
+	<@!345629918861983747>	
+TawnySoup	<@!216640380408430592>	https://linktr.ee/tawnysoup
+skygummi	<@!138236921980649472>	https://twitter.com/skygummi
+Mooncaller	<@!181829556930347009>	<https://twitter.com/LunarPilgrim>
+lovefulpup	<@!280870537209839627>	
+Okami	<@!238146046146904069>	okamiromhacks@gmail.com
+EeveeandVulpix2000	<@!469246358180593668>	https://www.instagram.com/eeveeandvulpix2000/
+Sceptile	<@!965734014604410990>	
+Spikey-Valentine	<@!454421330058805251>	https://twitter.com/spikeyvalentine
+	<@!666846584310464552>	
+Gayschlatt	<@!560604377203736617>	
+	<@!727245570191786085>	
+	<@!237965255412547585>	
+Rudy	<@!232993356274335744>	magolor.neocities.org
+Azifel	<@!228121607158235136>	https://twitter.com/Aziifel
+distress	<@!177489961275097088>	https://www.artstation.com/distress/albums/1200843
+NeonCityRain	<@!331183966508023808>	https://neoncityrain.tumblr.com/
+Yari	YARI	Yari#1038
+VersuS/CelestialDrago	<@!305445863235518464>	
+Chesyon	<@!178935491867967490>	https://linktr.ee/chesyon
+3P1C	<@!169247379453640706>	
+Dutch-Spaniard	<@!529381471107022856>	
+NOLASMOR	<@!833717817445974046>	
+SingingMudkip	<@!220580080194289664>	
+Anon	<@!555919605265203232>	
+dariosparks	<@!399615223083958283>	
+anomalocaris	<@!275075929905168384>	https://twitter.com/radiodonta_lord
+ErrantWitch	<@!124232530651119618>	
+mothbeanie	<@!168876782575943680>	https://twitter.com/mothbeanie
+Deeshura	<@!157796074457661440>	https://bsky.app/profile/deeshura.bsky.social
+Ginnie	<@!722542425196724289>	
+silverfox88	<@!476409795239477248>	https://twitter.com/realsilverfox88
+Hemlock	<@!165623433458089984>	https://baphomets.neocities.org/
+ZoroarkDX	<@!219123860417675265>	
+Limomon	<@!360948625901223950>	https://twitter.com/TheLimomon
+AllPatchedUp	<@!289213609773498368>	patchedupgalaxy@gmail.com
+Uni	<@!402958234371227648>	https://github.com/ArianaCastro01
+FrivolousAqua	<@!496032574179770379>	https://twitter.com/FrivolousAqua
+bwappi	<@!193530896211509248>	https://bsky.app/profile/bwappi.bsky.social
+shimx	<@!722565437925097613>	<@722565437925097613>
+Hanbei	<@!178669005538721792>	https://twitter.com/Hanbei
+Eliza	<@!176197318574342145>	https://twitter.com/elizathexpresso
+Maruvert	<@!263655958775857152>	
+Katach314	<@!503377084656254986>	katamari.roller.314@gmail.com
+pi3.14	<@!608107243329814529>	https://twitter.com/Pi_y_ranitas
+FlowerSnek	<@!228595807132057600>	https://twitter.com/EthanLac13
+SuperLean23	<@!335107138106032140>	superlean023@gmail.com
+MeepTheMareep02	<@!251760205082263552>	https://instagram.com/meepy.starsheepy?igshid=NGVhN2U2NjQ0Yg==
+mixy:3	<@!1113856747564695633>	https://x.com/MixyPurple?s=20
+Blanky	<@!230913498916323329>	https://www.tumblr.com/theblankest123
+Luna-Alex	<@!306213523057410048>	https://twitter.com/LunaAlex64
+Soulja	<@!229131140903075840>	https://twitter.com/OlSoulja
+Sonikku_A	<@!288510084273668096>	https://bsky.app/profile/knopguy.bsky.social
+DavKriz	<@!642311628557385738>	
+PoliteHoppip	<@!168414649039978496>	
+Ariakyu	<@!417445868694667264>	https://www.reddit.com/u/SoggyMinimum8386/s/0ULdU1GVNj
+DeltaL	<@!272761782269902848>	averyderp.sm2@gmail.com
+	<@!439106499592192001>	
+Magu	<@!108260609241423872>	@magu_boi
+FissionCube	<@!203640888558223361>	https://twewyfinalmix.tumblr.com
+HopeBurnsBright2008	<@!548668262616006668>	https://www.reddit.com/user/Timtanoboa/
+Cloudy	<@!356187016054046723>	https://twitter.com/cloudyskys17695
+Richelieu	<@!155159458828255244>	
+Inv3rse	<@!656696412087648257>	<@656696412087648257>
+Rustnuttie	<@!179733726421450752>	<@179733726421450752>
+electronvolt	<@!624279546845200394>	electronvolt@gamepad.club
+teddg	<@!255885525204992000>	<@255885525204992000>
+Gelius	<@!276428982683959296>	<@276428982683959296>
+Leif	<@!883792430720225350>	
+Cocosquid.	<@!1133042779782647808>	<@1133042779782647808>
+Pokejavi.	<@!823932975916777512>	<@823932975916777512>
+Semilia	<@!235878133499297793>	https://bsky.app/profile/misspresident.bsky.social
+Smingle	<@!185431200783925249>	https://twitter.com/TheSmingle
+Coksi	<@!143644728230019072>	https://coksi.carrd.co/
+CeleryGuy	<@!966056976217935872>	https://celeryguy.tumblr.com
+VOID	<@!224988883182551040>	<@224988883182551040>
+Kawaiitron	<@!412938965713158144>	<@412938965713158144>
+mosscoated	<@!713792248348672040>	<@713792248348672040>
+SpectrumStars	<@!1038631037284126741>	https://x.com/numbertism
+FalafelPorpoise	<@!338821717365489665>	https://bsky.app/profile/falafel-porpoise.bsky.social
+Riodise	<@!311963515563016193>	<@311963515563016193>
+Shadowcrafts	<@!1116961261331152986>	shadowcrafts@outlook.com
+rhys	<@!1327394227922931878>	https://bsky.app/profile/geckqua.bsky.social
+CinderedPhoenix	<@!252249733588975616>	ridiculouslybluecinderblock@gmail.com
+Fingernails	<@!862684221848027156>	https://www.demirramon.com/@Fingernails
+snarbs	<@!188463527089012737>	snarbs.art@gmail.com
+Xrit63	<@!512597386279780354>	Xrit63PMD@outlook.com
+LazerBlitz	<@!585276060136898591>	<@585276060136898591>
+FerMrack	FERMRACK	https://x.com/FerMrack_FM
+Giru	<@!1142997669489426493>	
+Luca	<@!1346728357529915405>	<@1346728357529915405>
+chikorene	<@!1346022682667388968>	<@1346022682667388968>
+GustavoMusinTG	GUSTAVOMUSINTG	https://x.com/GustavoMusinTG
+PinkKecleon	<@!521264207677620226>	https://twitter.com/PinkKecleon
+stressparticles	<@!416340821617541141>	<@416340821617541141>
+NickOnimura	<@!151462460316975104>	nickonimura.bsky.social
+brookriver	<@!255219192901402624>	https://brookriver.carrd.co/
+JustAGunk	<@!1377429093997477928>	<@1377429093997477928>
+Fresco	<@!488809643838144543>	marcfreixer@gmail.com
+Mitsubachi	<@!472136803554557956>	
+Neat_Neato	<@!181900575934382081>	imneatneato@gmail.com
+SethY	<@!268261643178344448>	https://linktr.ee/sethyuikora
+lumiscosity	<@!243013084510289921>	https://github.com/lumiscosity
+<ElGian>	<@!770438729575563284>	<gfcobross@gmail.com>
+<SKREE>	<@!350778126919401485>	<https://www.tumblr.com/blog/skree-like-a-pterodactyl>
+Felis-Licht	<@!273594331577974785>	https://www.deviantart.com/felis-licht/
+GenarftheUnfunny	<@!1038291154032136192>	bigshot1977kr0mer@gmail.com
+Ajifer	<@!1042498956082544640>	<@1042498956082544640>
+Johanne2	<@!225949425292410880>	https://github.com/Johanne2
+Kevin	<@!479925530129596426>	<@479925530129596426>
+jelEmerald	<@!1058057407592407081>	https://www.youtube.com/@jeltemreal
+radpeepo	<@!150308109489799169>	<https://linktr.ee/radpeepo>
+Crazy_Dragon	<@!605175889793253377>	https://www.reddit.com/user/FrontIndividual4188/submitted/
+Some_Shinx	<@!1519393734008115314>	<@1519393734008115314>
+TDLoriat	<@!804879146731569213>	<@804879146731569213>
+PikaGirl	<@!1354873665258524857>	https://x.com/99_Pika_99
+Kjell	<@!1327761924011720837>	kjellfrederikjansen@web.de
+Skycloud383	<@!546904324098490368>	<@546904324098490368>
+Toast	<@!854674638020673557>	<@854674638020673557>
+NovaeSys	<@!474424490382589952>	https://novae.observer/
+
+--- p001: sprite/0001/credits.txt ---
+2020-10-07 17:58:43.323442	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,Dance,Shake,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate,EventSleep,Wake,Eat,Tumble,Pose,Pull,Pain,Float,DeepBreath,Nod,Sit,LookUp,Sink,Trip,Laying,LeapForth,Head,Cringe,LostBalance,TumbleBack,Faint,HitGround
+
+--- s001: sprite/0001/0000/0001/credits.txt ---
+2024-03-05 19:04:44.329228	<@!576876006636519434>	CUR	CC_BY-NC_4	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Strike,Shake,Dance,Swing,Double,Rotate,Hop,EventSleep,Wake,Eat,Tumble,Pose,Pull,Pain,Float,DeepBreath,Nod,Sit,LookUp,Sink,Trip,Laying,LeapForth,Head,Cringe,LostBalance,TumbleBack,HitGround,Faint
+
+--- p002: sprite/0002/credits.txt ---
+2020-10-07 17:58:43.328428	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,Dance,Shake,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s002: sprite/0002/0000/0001/credits.txt ---
+2020-10-07 17:58:43.330422	<@!204460364023201793>	CUR	PMDCollab_1	Walk,Attack,Strike,Shoot,Dance,Shake,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p003: sprite/0003/credits.txt ---
+2020-10-07 17:58:43.332418	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,Dance,Shake,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s003: sprite/0003/0000/0001/credits.txt ---
+2020-10-07 17:58:43.334411	<@!204460364023201793>	CUR	PMDCollab_1	Walk,Attack,Strike,Shoot,Dance,Shake,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p004: sprite/0004/credits.txt ---
+2020-10-07 17:58:43.337405	CHUNSOFT	CUR	Unspecified	Walk,Attack,Kick,Shoot,Strike,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate,EventSleep,Wake,Eat,Tumble,Pose,Pull,Pain,Float,DeepBreath,Nod,Sit,LookUp,Sink,Trip,Laying,LeapForth,Head,Cringe,LostBalance,TumbleBack,Faint,HitGround
+
+--- s004: sprite/0004/0000/0001/credits.txt ---
+2024-03-01 05:25:24.945263	<@!576876006636519434>	CUR	CC_BY-NC_4	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Strike,Kick,Swing,Double,Rotate,Hop,EventSleep,Wake,Eat,Tumble,Pose,Pull,Pain,Float,DeepBreath,Nod,Sit,LookUp,Sink,Trip,Laying,LeapForth,Head,Cringe,LostBalance,TumbleBack,HitGround,Faint
+
+--- p005: sprite/0005/credits.txt ---
+2020-10-07 17:58:43.341392	CHUNSOFT	CUR	Unspecified	Attack,Charge,Double,Hop,Hurt,Idle,Rotate,Shoot,Sleep,Strike,Swing,Walk
+2021-01-26 01:22:03.704417	<@!199989579682414592>	CUR	PMDCollab_1	Cringe,DeepBreath,Double,Eat,EventSleep,Faint,Float,Head,HitGround,Laying,LeapForth,LookUp,LostBalance,Nod,Pain,Pose,Pull,Sink,Sit,Trip,Tumble,TumbleBack,Wake
+2021-01-26 11:30:34.384747	<@!199989579682414592>	CUR	PMDCollab_1	Double
+2024-10-22 04:27:26.367585	<@!193530896211509248>	CUR	CC_BY-NC_4	Eat,Pose,Pull,Pain,DeepBreath,Nod,Sink,Trip,Head,LostBalance,HitGround,Faint
+2024-10-24 22:08:25.766375	<@!217653022094786560>	CUR	CC_BY-NC_4	EventSleep,Wake,Eat,Tumble,Pose,Float,Nod,Sit,LookUp,Laying,LeapForth,Cringe,TumbleBack
+2026-03-30 00:05:36.049897	<@!217653022094786560>	CUR	CC_BY-NC_4	EventSleep,Wake,Tumble,Float,Trip,Laying,TumbleBack,HitGround,Faint
+
+--- s005: sprite/0005/0000/0001/credits.txt ---
+2023-08-28 06:16:54.676210	<@!576876006636519434>	CUR	PMDCollab_2	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Strike,SpAttack,Swing,Double,Rotate,Hop,EventSleep,Wake,Eat,Tumble,Pose,Pull,Pain,Float,DeepBreath,Nod,Sit,LookUp,Sink,Trip,Laying,LeapForth,Head,Cringe,LostBalance,TumbleBack,HitGround,Faint
+2025-02-05 19:34:18.147727	<@!576876006636519434>	CUR	CC_BY-NC_4	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Strike,Swing,Double,Rotate,Hop,EventSleep,Wake,Eat,Tumble,Pose,Pull,Pain,Float,DeepBreath,Nod,Sit,LookUp,Sink,Trip,Laying,LeapForth,Head,Cringe,LostBalance,TumbleBack,HitGround,Faint
+2026-05-28 14:18:35.810957	<@!356635814668664832>	CUR	CC_BY-NC_4	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Strike,Swing,Double,Rotate,Hop,EventSleep,Wake,Eat,Tumble,Pose,Pull,Pain,Float,DeepBreath,Nod,Sit,LookUp,Sink,Trip,Laying,LeapForth,Head,Cringe,LostBalance,TumbleBack,HitGround,Faint
+
+--- p006: sprite/0006/credits.txt ---
+2020-10-07 17:58:43.345381	CHUNSOFT	CUR	Unspecified	Attack,Charge,Double,Hop,Hurt,Idle,Rotate,Shoot,Sleep,Strike,Swing,Walk
+2021-10-01 08:17:01.621356	<@!237286997645983744>	CUR	PMDCollab_1	Charge,Double,Faint,Hop,Hurt,Rotate,Shoot,Sleep,Strike,Swing
+2023-03-19 18:54:53.170665	<@!237286997645983744>	CUR	PMDCollab_1	Faint
+
+--- s006: sprite/0006/0000/0001/credits.txt ---
+2020-10-07 17:58:43.347376	<@!204460364023201793>	CUR	PMDCollab_1	Attack,Charge,Double,Hop,Hurt,Idle,Rotate,Shoot,Sleep,Strike,Swing,Walk
+2021-10-01 14:56:04.710850	<@!237286997645983744>	CUR	PMDCollab_1	Faint
+2023-03-19 21:50:01.763584	<@!356635814668664832>	CUR	PMDCollab_1	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Strike,Swing,Double,Rotate,Hop,Faint
+
+--- p007: sprite/0007/credits.txt ---
+2020-10-07 17:58:43.349371	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,Withdraw,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate,EventSleep,Wake,Eat,Tumble,Pose,Pull,Pain,Float,DeepBreath,Nod,Sit,LookUp,Sink,Trip,Laying,LeapForth,Head,Cringe,LostBalance,TumbleBack,Faint,HitGround
+
+--- s007: sprite/0007/0000/0001/credits.txt ---
+2020-10-07 17:58:43.351367	<@!204460364023201793>	CUR	PMDCollab_1	Walk,Attack,Strike,Shoot,Withdraw,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate,EventSleep,Wake,Eat,Tumble,Pose,Pull,Pain,Float,DeepBreath,Nod,Sit,LookUp,Sink,Trip,Laying,LeapForth,Head,Cringe,LostBalance,TumbleBack,Faint,HitGround
+2024-03-17 00:59:05.769252	<@!576876006636519434>	CUR	CC_BY-NC_4	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Withdraw,Swing,Double,Rotate,Hop,EventSleep,Wake,Eat,Tumble,Pose,Pull,Pain,Float,DeepBreath,Nod,Sit,LookUp,Sink,Trip,Laying,LeapForth,Head,Cringe,LostBalance,TumbleBack,HitGround,Faint
+
+--- p008: sprite/0008/credits.txt ---
+2020-10-07 17:58:43.353362	CHUNSOFT	CUR	Unspecified	Walk,Attack,Ricochet,Shoot,Withdraw,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s008: sprite/0008/0000/0001/credits.txt ---
+2023-07-24 21:10:09.942826	<@!356635814668664832>	CUR	PMDCollab_2	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Ricochet,Withdraw,Swing,Double,Rotate,Hop
+
+--- p009: sprite/0009/credits.txt ---
+2020-10-07 17:58:43.356353	CHUNSOFT	CUR	Unspecified	Walk,Attack,Ricochet,Shoot,Withdraw,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s009: sprite/0009/0000/0001/credits.txt ---
+2020-10-07 17:58:43.358347	<@!204460364023201793>	CUR	PMDCollab_1	Walk,Attack,Ricochet,Shoot,Withdraw,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p010: sprite/0010/credits.txt ---
+2020-10-07 17:58:43.360347	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s010: sprite/0010/0000/0001/credits.txt ---
+2020-10-07 17:58:43.362336	<@!204460364023201793>	CUR	PMDCollab_1	Walk,Attack,Strike,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p011: sprite/0011/credits.txt ---
+2020-10-07 17:58:43.364330	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,SpAttack,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s011: sprite/0011/0000/0001/credits.txt ---
+2020-10-07 17:58:43.365332	<@!204460364023201793>	CUR	PMDCollab_1	Walk,Attack,Strike,Shoot,SpAttack,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p012: sprite/0012/credits.txt ---
+2020-10-07 17:58:43.367322	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,FlapAround,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s012: sprite/0012/0000/0001/credits.txt ---
+2023-05-04 17:33:27.788030	<@!356635814668664832>	CUR	PMDCollab_1	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Strike,FlapAround,Swing,Double,Rotate,Hop
+2024-08-05 00:08:02.831484	<@!356635814668664832>	CUR	CC_BY-NC_4	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,FlapAround,Swing,Double,Rotate,Hop
+
+--- p013: sprite/0013/credits.txt ---
+2020-10-07 17:58:43.371313	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,Jab,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s013: sprite/0013/0000/0001/credits.txt ---
+2023-08-28 17:58:41.342195	<@!576876006636519434>	CUR	PMDCollab_2	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Strike,Jab,Swing,Double,Rotate,Hop
+
+--- p014: sprite/0014/credits.txt ---
+2020-10-07 17:58:43.374304	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s014: sprite/0014/0000/0001/credits.txt ---
+2020-10-07 17:58:43.375301	<@!204460364023201793>	CUR	PMDCollab_1	Walk,Attack,Strike,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p015: sprite/0015/credits.txt ---
+2020-10-07 17:58:43.377297	CHUNSOFT	CUR	Unspecified	Walk,Attack,Jab,Shoot,Hover,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s015: sprite/0015/0000/0001/credits.txt ---
+2020-10-07 17:58:43.379291	<@!204460364023201793>	CUR	PMDCollab_1	Walk,Attack,Jab,Shoot,Hover,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p016: sprite/0016/credits.txt ---
+2020-10-07 17:58:43.381290	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,FlapAround,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+2024-12-04 23:02:08.634038	<@!702275233125630042>	CUR	CC_BY-NC_4	EventSleep,Wake,Eat,Tumble,Pose,Pull,Pain,Float,DeepBreath,Nod,Sit,LookUp,Sink,Trip,Laying,LeapForth,Head,Cringe,LostBalance,TumbleBack,HitGround,Faint
+2024-12-24 02:58:20.250215	<@!702275233125630042>	CUR	CC_BY-NC_4	EventSleep,Wake,Eat,Tumble,Pose,Pull,Pain,Float,DeepBreath,Nod,Sit,LookUp,Sink,Trip,Laying,LeapForth,Head,LostBalance,TumbleBack,HitGround,Faint
+
+--- s016: sprite/0016/0000/0001/credits.txt ---
+2020-10-07 17:58:43.383280	<@!204460364023201793>	CUR	PMDCollab_1	Walk,Attack,Strike,Shoot,FlapAround,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+2026-11-17 02:21:38.303757	<@!1519393734008115314>	CUR	CC_BY-NC_4	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,FlapAround,Swing,Double,Rotate,Hop,EventSleep,Wake,Eat,Tumble,Pose,Pull,Pain,Float,DeepBreath,Nod,Sit,LookUp,Sink,Trip,Laying,LeapForth,Head,Cringe,LostBalance,TumbleBack,HitGround,Faint
+
+--- p017: sprite/0017/credits.txt ---
+2020-10-07 17:58:43.385275	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,FlapAround,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s017: sprite/0017/0000/0001/credits.txt ---
+2020-10-07 17:58:43.387269	<@!276949114212712449>	CUR	PMDCollab_1	Walk,Attack,Strike,Shoot,FlapAround,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+2023-12-25 06:29:57.732416	<@!193530896211509248>	CUR	PMDCollab_2	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,FlapAround,Swing,Double,Rotate,Hop
+
+--- p018: sprite/0018/credits.txt ---
+2020-10-07 17:58:43.388267	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,FlapAround,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s018: sprite/0018/0000/0001/credits.txt ---
+2020-10-07 17:58:43.390262	<@!204460364023201793>	CUR	PMDCollab_1	Walk,Attack,Strike,Shoot,FlapAround,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+2023-12-25 06:30:07.191967	<@!204460364023201793>	CUR	PMDCollab_2	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,FlapAround,Swing,Double,Rotate,Hop
+
+--- p019: sprite/0019/credits.txt ---
+2020-10-07 17:58:43.392257	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,TailWhip,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s019: sprite/0019/0000/0001/credits.txt ---
+2023-07-24 02:55:45.784585	<@!576876006636519434>	CUR	PMDCollab_2	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Strike,TailWhip,Swing,Double,Rotate,Hop
+
+--- p020: sprite/0020/credits.txt ---
+2020-10-07 17:58:43.398241	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,TailWhip,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s020: sprite/0020/0000/0001/credits.txt ---
+2020-10-07 17:58:43.400234	<@!204460364023201793>	CUR	PMDCollab_1	Attack,Charge,Double,Hop,Hurt,Idle,Rotate,Shoot,Sleep,Swing,TailWhip,Walk
+2022-05-23 06:13:55.032392	<@!270755102178934785>	CUR	PMDCollab_1	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,TailWhip,Swing,Double,Rotate,Hop
+
+--- p021: sprite/0021/credits.txt ---
+2020-10-07 17:58:43.403228	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,Hover,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s021: sprite/0021/0000/0001/credits.txt ---
+2020-10-07 17:58:43.405223	<@!204460364023201793>	CUR	PMDCollab_1	Walk,Attack,Strike,Shoot,Hover,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p022: sprite/0022/credits.txt ---
+2020-10-07 17:58:43.407216	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,Hover,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s022: sprite/0022/0000/0001/credits.txt ---
+2020-10-07 17:58:43.408213	<@!204460364023201793>	CUR	PMDCollab_1	Walk,Attack,Strike,Shoot,Hover,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p023: sprite/0023/credits.txt ---
+2020-10-07 17:58:43.411209	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,SpAttack,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+2026-05-10 01:47:17.896026	<@!356635814668664832>	CUR	CC_BY-NC_4	EventSleep,Wake,Eat,Tumble,Pose,Pull,Pain,Float,DeepBreath,Nod,Sit,LookUp,Sink,Trip,Laying,LeapForth,Head,Cringe,LostBalance,TumbleBack,HitGround,Faint
+
+--- s023: sprite/0023/0000/0001/credits.txt ---
+2026-05-13 19:09:13.444602	<@!356635814668664832>	CUR	CC_BY-NC_4	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Strike,SpAttack,Swing,Double,Rotate,Hop,EventSleep,Wake,Eat,Tumble,Pose,Pull,Pain,Float,DeepBreath,Nod,Sit,LookUp,Sink,Trip,Laying,LeapForth,Head,Cringe,LostBalance,TumbleBack,HitGround,Faint
+
+--- p024: sprite/0024/credits.txt ---
+2022-12-16 19:40:57.548341	CHUNSOFT	CUR	Unspecified	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Strike,Twirl,Swing,Double,Rotate,Hop
+
+--- s024: sprite/0024/0000/0001/credits.txt ---
+2023-04-14 17:20:33.675884	<@!593113130213572610>	CUR	PMDCollab_1	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Strike,Twirl,Swing,Double,Rotate,Hop
+2023-10-20 17:18:47.470406	<@!276949114212712449>	CUR	PMDCollab_2	"
+
+--- p025: sprite/0025/credits.txt ---
+2020-10-07 17:58:43.416193	CHUNSOFT	CUR	Unspecified	Walk,Attack,QuickStrike,Shoot,Shock,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate,EventSleep,Wake,Eat,Tumble,Pose,Pull,Pain,Float,DeepBreath,Nod,Sit,LookUp,Sink,Trip,Laying,LeapForth,Head,Cringe,LostBalance,TumbleBack,Faint,HitGround
+
+--- s025: sprite/0025/0000/0001/credits.txt ---
+2020-10-07 17:58:43.418186	<@!204460364023201793>	CUR	PMDCollab_1	Walk,Attack,QuickStrike,Shoot,Shock,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate,EventSleep,Wake,Eat,Tumble,Pose,Pull,Pain,Float,DeepBreath,Nod,Sit,LookUp,Sink,Trip,Laying,LeapForth,Head,Cringe,LostBalance,TumbleBack,Faint,HitGround
+
+--- p026: sprite/0026/credits.txt ---
+2020-10-07 17:58:43.421179	CHUNSOFT	CUR	Unspecified	Walk,Attack,QuickStrike,Shoot,Shock,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+2025-12-23 02:47:04.237398	<@!217653022094786560>	CUR	CC_BY-NC_4	EventSleep,Wake,Eat,Tumble,Pose,Pull,Pain,Float,DeepBreath,Nod,Sit,LookUp,Sink,Trip,Laying,LeapForth,Head,Cringe,LostBalance,TumbleBack,HitGround,Faint
+2025-12-23 02:50:14.012801	<@!276369635304275968>	CUR	CC_BY-NC_4	Trip,HitGround,Faint
+
+--- s026: sprite/0026/0000/0001/credits.txt ---
+2023-07-22 03:37:54.322156	<@!350050109741858829>	CUR	PMDCollab_2	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Shock,Swing,Double,Rotate,Hop,QuickStrike
+
+--- p027: sprite/0027/credits.txt ---
+2020-10-07 17:58:43.425171	CHUNSOFT	CUR	Unspecified	Attack,Charge,Double,Hop,Hurt,Idle,Rotate,Sleep,Strike,Swing,Walk,Withdraw
+2021-11-08 23:42:12.507887	<@!237286997645983744>	CUR	PMDCollab_1	EventSleep,Laying,Wake
+2023-09-27 03:52:56.017938	<@!169247379453640706>	CUR	PMDCollab_2	EventSleep,Wake,Eat,Tumble,Pose,Pull,Pain,Float,DeepBreath,Nod,Sit,LookUp,Sink,Trip,Laying,LeapForth,Head,Cringe,LostBalance,TumbleBack,HitGround,Faint
+2023-10-05 00:08:19.400287	<@!169247379453640706>	CUR	PMDCollab_2	Eat,Sit
+2023-10-05 01:31:41.533822	<@!169247379453640706>	CUR	PMDCollab_2	Pull,Sit
+
+--- s027: sprite/0027/0000/0001/credits.txt ---
+2024-07-04 19:38:36.822114	<@!576876006636519434>	CUR	CC_BY-NC_4	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Strike,Withdraw,Swing,Double,Rotate,Hop,EventSleep,Wake,Eat,Tumble,Pose,Pull,Pain,Float,DeepBreath,Nod,Sit,LookUp,Sink,Trip,Laying,LeapForth,Head,Cringe,LostBalance,TumbleBack,HitGround,Faint
+
+--- p028: sprite/0028/credits.txt ---
+2020-10-07 17:58:43.429159	CHUNSOFT	CUR	Unspecified	Attack,Charge,Double,Hop,Hurt,Idle,Rotate,Sleep,Strike,Swing,Walk,Withdraw
+2021-10-10 13:15:42.860541	<@!356635814668664832>	CUR	PMDCollab_1	Attack,Charge,Cringe,DeepBreath,Double,Eat,EventSleep,Faint,Float,Head,HitGround,Hop,Hurt,Idle,Laying,LeapForth,LookUp,LostBalance,Nod,Pain,Pose,Pull,Rotate,Sink,Sit,Sleep,Strike,Swing,Trip,Tumble,TumbleBack,Wake,Walk,Withdraw
+2022-01-13 02:05:13.806016	<@!365627932888268800>	OLD	PMDCollab_1	Nod
+2022-04-23 04:26:34.345263	<@!356635814668664832>	CUR	PMDCollab_1	Eat,Sit
+
+--- s028: sprite/0028/0000/0001/credits.txt ---
+2020-10-07 17:58:43.431151	<@!204460364023201793>	CUR	PMDCollab_1	Attack,Charge,Double,Hop,Hurt,Idle,Rotate,Sleep,Strike,Swing,Walk,Withdraw
+2021-10-13 06:45:00.280150	<@!365627932888268800>	CUR	PMDCollab_1	Attack,Charge,Cringe,DeepBreath,Double,Eat,EventSleep,Faint,Float,Head,HitGround,Hop,Hurt,Idle,Laying,LeapForth,LookUp,LostBalance,Nod,Pain,Pose,Pull,Rotate,Sink,Sit,Sleep,Strike,Swing,Trip,Tumble,TumbleBack,Wake,Walk,Withdraw
+2022-01-13 05:29:07.623353	<@!365627932888268800>	CUR	PMDCollab_1	Attack,Charge,Cringe,DeepBreath,Double,Eat,EventSleep,Faint,Float,Head,HitGround,Hop,Hurt,Idle,Laying,LeapForth,LookUp,LostBalance,Nod,Pain,Pose,Pull,Rotate,Sink,Sit,Sleep,Strike,Swing,Trip,Tumble,TumbleBack,Wake,Walk,Withdraw
+2022-04-23 11:03:33.496151	<@!356635814668664832>	CUR	PMDCollab_1	Eat,Sit
+2022-04-24 02:04:37.909332	<@!365627932888268800>	CUR	PMDCollab_1	Attack,Charge,DeepBreath,Double,EventSleep,Faint,Float,Head,HitGround,Hop,Idle,Laying,Nod,Pose,Rotate,Strike,Trip,Tumble,TumbleBack,Wake,Walk
+
+--- p029: sprite/0029/credits.txt ---
+2020-10-07 17:58:43.432151	CHUNSOFT	CUR	Unspecified	Walk,Attack,MultiScratch,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s029: sprite/0029/0000/0001/credits.txt ---
+2020-10-07 17:58:43.433146	<@!232091727094218752>	CUR	PMDCollab_1	Walk,Attack,MultiScratch,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p030: sprite/0030/credits.txt ---
+2020-10-07 17:58:43.434146	CHUNSOFT	CUR	Unspecified	Walk,Attack,MultiScratch,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s030: sprite/0030/0000/0001/credits.txt ---
+2020-10-07 17:58:43.436140	<@!117780585635643396>	CUR	PMDCollab_1	Walk,Attack,MultiScratch,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+2023-09-08 04:28:37.414448	<@!544245909639397378>	CUR	PMDCollab_2	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,MultiScratch,Swing,Double,Rotate,Hop
+
+--- p031: sprite/0031/credits.txt ---
+2020-10-07 17:58:43.437137	CHUNSOFT	CUR	Unspecified	Walk,Attack,MultiScratch,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s031: sprite/0031/0000/0001/credits.txt ---
+2023-07-31 22:07:48.944611	<@!356635814668664832>	CUR	PMDCollab_2	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,MultiScratch,Twirl,Swing,Double,Rotate,Hop
+
+--- p032: sprite/0032/credits.txt ---
+2020-10-07 17:58:43.439130	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,Appeal,SpAttack,Emit,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s032: sprite/0032/0000/0001/credits.txt ---
+2020-10-07 17:58:43.440127	<@!234720295292895232>	CUR	PMDCollab_1	Walk,Attack,Strike,Shoot,Appeal,SpAttack,Emit,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p033: sprite/0033/credits.txt ---
+2020-10-07 17:58:43.441125	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,Appeal,SpAttack,Emit,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s033: sprite/0033/0000/0001/credits.txt ---
+2020-10-07 17:58:43.444144	<@!200318546750865418>	CUR	PMDCollab_1	Walk,Attack,Strike,Shoot,Appeal,SpAttack,Emit,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p034: sprite/0034/credits.txt ---
+2020-10-07 17:58:43.445116	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,Rumble,Sound,RearUp,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s034: sprite/0034/0000/0001/credits.txt ---
+2020-10-07 17:58:43.446112	<@!234720295292895232>	CUR	PMDCollab_1	Walk,Attack,Strike,Shoot,Rumble,Sound,RearUp,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p035: sprite/0035/credits.txt ---
+2020-10-07 17:58:43.447108	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Withdraw,Dance,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s035: sprite/0035/0000/0001/credits.txt ---
+2020-10-07 17:58:43.448107	<@!234720295292895232>	CUR	PMDCollab_1	Walk,Attack,Strike,Withdraw,Dance,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p036: sprite/0036/credits.txt ---
+2020-10-07 17:58:43.449104	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Withdraw,Dance,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s036: sprite/0036/0000/0001/credits.txt ---
+2020-10-07 17:58:43.451100	<@!234720295292895232>	CUR	PMDCollab_1	Walk,Attack,Strike,Withdraw,Dance,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p037: sprite/0037/credits.txt ---
+2020-10-07 17:58:43.452098	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,Appeal,SpAttack,RearUp,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate,EventSleep,Wake,Eat,Tumble,Pose,Pull,Pain,Float,DeepBreath,Nod,Sit,LookUp,Sink,Trip,Laying,LeapForth,Head,Cringe,LostBalance,TumbleBack,Faint,HitGround
+
+--- s037: sprite/0037/0000/0001/credits.txt ---
+2020-10-07 17:58:43.453093	<@!95650095034273792>	CUR	PMDCollab_1	Walk,Attack,Strike,Shoot,Appeal,SpAttack,RearUp,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate,EventSleep,Wake,Eat,Tumble,Pose,Pull,Pain,Float,DeepBreath,Nod,Sit,LookUp,Sink,Trip,Laying,LeapForth,Head,Cringe,LostBalance,TumbleBack,Faint,HitGround
+
+--- p038: sprite/0038/credits.txt ---
+2022-12-17 00:12:55.888411	CHUNSOFT	CUR	Unspecified	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Strike,Appeal,SpAttack,RearUp,Swing,Double,Rotate,Hop
+2022-12-17 20:31:06.098012	<@!544245909639397378>	CUR	PMDCollab_1	Walk,Attack,EventSleep,Wake,Eat,Tumble,Pose,Pull,Pain,Float,DeepBreath,Nod,Sit,LookUp,Sink,Trip,Laying,LeapForth,Head,Cringe,LostBalance,TumbleBack,HitGround,Faint
+
+--- s038: sprite/0038/0000/0001/credits.txt ---
+2023-01-30 04:46:07.073234	<@!356635814668664832>	CUR	PMDCollab_1	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Strike,Appeal,SpAttack,RearUp,Swing,Double,Rotate,Hop,EventSleep,Wake,Eat,Tumble,Pose,Pull,Pain,Float,DeepBreath,Nod,Sit,LookUp,Sink,Trip,Laying,LeapForth,Head,Cringe,LostBalance,TumbleBack,HitGround,Faint
+
+--- p039: sprite/0039/credits.txt ---
+2020-10-07 17:58:43.456087	CHUNSOFT	CUR	Unspecified	Walk,Attack,Slam,Shoot,Withdraw,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+2025-03-11 02:56:35.847602	<@!702275233125630042>	CUR	CC_BY-NC_4	EventSleep,Wake,Eat,Tumble,Pose,Pull,Pain,Float,DeepBreath,Nod,Sit,LookUp,Sink,Trip,Laying,LeapForth,Head,Cringe,LostBalance,TumbleBack,HitGround,Faint
+2025-03-16 10:21:23.990862	<@!702275233125630042>	CUR	CC_BY-NC_4	Nod
+
+--- s039: sprite/0039/0000/0001/credits.txt ---
+2025-04-12 05:51:48.873190	<@!356635814668664832>	CUR	CC_BY-NC_4	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Slam,Withdraw,Swing,Double,Rotate,Hop,EventSleep,Wake,Eat,Tumble,Pose,Pull,Pain,Float,DeepBreath,Nod,Sit,LookUp,Sink,Trip,Laying,LeapForth,Head,Cringe,LostBalance,TumbleBack,HitGround,Faint
+
+--- p040: sprite/0040/credits.txt ---
+2022-12-16 19:40:53.548733	CHUNSOFT	CUR	Unspecified	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Slam,Withdraw,Swing,Double,Rotate,Hop
+
+--- s040: sprite/0040/0000/0001/credits.txt ---
+2023-04-09 14:41:44.422344	<@!593113130213572610>	CUR	PMDCollab_1	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Slam,Withdraw,Swing,Double,Rotate,Hop
+2023-10-20 17:54:30.297780	<@!95650095034273792>	CUR	PMDCollab_2	"
+
+--- p041: sprite/0041/credits.txt ---
+2022-12-16 19:41:09.853923	CHUNSOFT	CUR	Unspecified	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Strike,Swing,Double,Rotate,Hop,Hover
+
+--- s041: sprite/0041/0000/0001/credits.txt ---
+2023-02-17 17:53:42.961170	<@!234720295292895232>	CUR	PMDCollab_1	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Strike,Swing,Double,Rotate,Hop,Hover
+
+--- p042: sprite/0042/credits.txt ---
+2020-10-07 17:58:43.464065	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,Hover,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s042: sprite/0042/0000/0001/credits.txt ---
+2020-10-07 17:58:43.465060	<@!234720295292895232>	CUR	PMDCollab_1	Walk,Attack,Strike,Shoot,Hover,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p043: sprite/0043/credits.txt ---
+2020-10-07 17:58:43.468055	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s043: sprite/0043/0000/0001/credits.txt ---
+2020-10-07 17:58:43.469052	<@!234720295292895232>	CUR	PMDCollab_1	Walk,Attack,Strike,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p044: sprite/0044/credits.txt ---
+2020-10-07 17:58:43.470049	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s044: sprite/0044/0000/0001/credits.txt ---
+2020-10-07 17:58:43.471047	<@!234720295292895232>	CUR	PMDCollab_1	Walk,Attack,Strike,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p045: sprite/0045/credits.txt ---
+2020-10-07 17:58:43.474038	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s045: sprite/0045/0000/0001/credits.txt ---
+2020-10-07 17:58:43.475034	<@!234720295292895232>	OLD	PMDCollab_1	Walk,Attack,Strike,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+2023-03-24 00:21:33.837764	<@!356635814668664832>	CUR	PMDCollab_1	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Twirl,Swing,Double,Rotate,Hop
+
+--- p046: sprite/0046/credits.txt ---
+2020-10-07 17:58:43.478026	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s046: sprite/0046/0000/0001/credits.txt ---
+2020-10-07 17:58:43.479025	<@!234720295292895232>	CUR	PMDCollab_1	Walk,Attack,Strike,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p047: sprite/0047/credits.txt ---
+2020-10-07 17:58:43.481018	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s047: sprite/0047/0000/0001/credits.txt ---
+2023-08-30 06:08:37.170796	<@!576876006636519434>	CUR	PMDCollab_2	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Strike,Twirl,Swing,Double,Rotate,Hop
+
+--- p048: sprite/0048/credits.txt ---
+2020-10-07 17:58:43.483018	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+2026-01-25 18:03:05.145792	<@!275075929905168384>	CUR	CC_BY-NC_4	EventSleep,Wake,Eat,Tumble,Pose,Pull,Pain,Float,DeepBreath,Nod,Sit,LookUp,Sink,Trip,Laying,LeapForth,Head,Cringe,LostBalance,TumbleBack,HitGround,Faint
+
+--- s048: sprite/0048/0000/0001/credits.txt ---
+2020-10-07 17:58:43.484013	<@!234720295292895232>	CUR	PMDCollab_1	Walk,Attack,Strike,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+2026-03-24 04:26:58.935649	<@!356635814668664832>	CUR	CC_BY-NC_4	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Twirl,Swing,Double,Rotate,Hop,EventSleep,Wake,Eat,Tumble,Pose,Pull,Pain,Float,DeepBreath,Nod,Sit,LookUp,Sink,Trip,Laying,LeapForth,Head,Cringe,LostBalance,TumbleBack,HitGround,Faint
+
+--- p049: sprite/0049/credits.txt ---
+2020-10-07 17:58:43.485007	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,FlapAround,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s049: sprite/0049/0000/0001/credits.txt ---
+2020-10-07 17:58:43.486005	<@!200318546750865418>	CUR	PMDCollab_1	Walk,Attack,Strike,Shoot,FlapAround,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p050: sprite/0050/credits.txt ---
+2022-12-16 20:06:33.182862	CHUNSOFT	CUR	Unspecified	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Strike,Twirl,Swing,Double,Rotate,Hop
+2025-09-12 21:14:30.049805	<@!117780585635643396>	OLD	CC_BY-NC_4	Pose
+
+--- s050: sprite/0050/0000/0001/credits.txt ---
+2023-04-14 22:15:54.791050	<@!200385851069300736>	CUR	PMDCollab_1	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Strike,Twirl,Swing,Double,Rotate,Hop
+2025-09-12 21:48:53.077650	<@!117780585635643396>	OLD	CC_BY-NC_4	Pose
+
+--- p051: sprite/0051/credits.txt ---
+2022-12-16 20:06:37.767376	CHUNSOFT	CUR	Unspecified	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Strike,SpAttack,Swing,Double,Rotate,Hop
+2025-09-12 21:14:37.896970	<@!117780585635643396>	OLD	CC_BY-NC_4	Pose
+
+--- s051: sprite/0051/0000/0001/credits.txt ---
+2023-04-15 00:59:31.031515	<@!200385851069300736>	CUR	PMDCollab_1	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Strike,SpAttack,Swing,Double,Rotate,Hop
+2025-09-12 21:48:59.376848	<@!117780585635643396>	OLD	CC_BY-NC_4	Pose
+
+--- p052: sprite/0052/credits.txt ---
+2020-10-07 17:58:43.491989	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,MultiStrike,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate,EventSleep,Wake,Eat,Tumble,Pose,Pull,Pain,Float,DeepBreath,Nod,Sit,LookUp,Sink,Trip,Laying,LeapForth,Head,Cringe,LostBalance,TumbleBack,Faint,HitGround
+
+--- s052: sprite/0052/0000/0001/credits.txt ---
+2020-10-07 17:58:43.492991	<@!200385851069300736>	CUR	PMDCollab_1	Walk,Attack,Strike,Shoot,MultiStrike,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate,EventSleep,Wake,Eat,Tumble,Pose,Pull,Pain,Float,DeepBreath,Nod,Sit,LookUp,Sink,Trip,Laying,LeapForth,Head,Cringe,LostBalance,TumbleBack,Faint,HitGround
+
+--- p053: sprite/0053/credits.txt ---
+2020-10-07 17:58:43.493985	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,SpAttack,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s053: sprite/0053/0000/0001/credits.txt ---
+2020-10-07 17:58:43.495012	<@!200385851069300736>	CUR	PMDCollab_1	Walk,Attack,Strike,Shoot,SpAttack,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p054: sprite/0054/credits.txt ---
+2022-12-16 20:06:38.135514	CHUNSOFT	CUR	Unspecified	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,MultiScratch,Twirl,Swing,Double,Rotate,Hop,Pose
+
+--- s054: sprite/0054/0000/0001/credits.txt ---
+2022-12-27 22:07:23.558313	<@!195280695009083392>	CUR	PMDCollab_1	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,MultiScratch,Twirl,Swing,Double,Rotate,Hop,Pose
+2024-03-05 19:06:57.050384	<@!576876006636519434>	CUR	CC_BY-NC_4	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,MultiScratch,Swing,Double,Rotate,Hop,Pose
+
+--- p055: sprite/0055/credits.txt ---
+2020-10-07 17:58:43.498972	CHUNSOFT	CUR	Unspecified	Walk,Attack,MultiScratch,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s055: sprite/0055/0000/0001/credits.txt ---
+2020-10-07 17:58:43.499970	<@!200385851069300736>	CUR	PMDCollab_1	Walk,Attack,MultiScratch,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p056: sprite/0056/credits.txt ---
+2020-10-07 17:58:43.500964	CHUNSOFT	CUR	Unspecified	Walk,Attack,Chop,MultiStrike,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s056: sprite/0056/0000/0001/credits.txt ---
+2020-10-07 17:58:43.502960	<@!200385851069300736>	CUR	PMDCollab_1	Walk,Attack,Chop,MultiStrike,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p057: sprite/0057/credits.txt ---
+2020-10-07 17:58:43.504955	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,MultiStrike,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s057: sprite/0057/0000/0001/credits.txt ---
+2020-10-07 17:58:43.505953	<@!200385851069300736>	OLD	PMDCollab_1	Walk,Attack,Strike,Shoot,MultiStrike,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+2023-12-01 18:57:19.255416	<@!350050109741858829>	CUR	PMDCollab_2	Idle,Walk,Sleep,Hurt,Attack,Charge,Strike,MultiStrike,Swing,Double,Rotate,Hop
+
+--- p058: sprite/0058/credits.txt ---
+2020-10-07 17:58:43.507947	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,SpAttack,Rumble,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+2024-04-24 10:39:15.896788	<@!356635814668664832>	CUR	CC_BY-NC_4	Eat,Cringe
+2026-07-28 00:43:16.483827	<@!1377429093997477928>	CUR	CC_BY-NC_4	EventSleep
+
+--- s058: sprite/0058/0000/0001/credits.txt ---
+2020-10-07 17:58:43.509943	<@!117780585635643396>	CUR	PMDCollab_1	Walk,Attack,Strike,Shoot,SpAttack,Rumble,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+2024-04-25 20:37:35.345570	<@!356635814668664832>	CUR	CC_BY-NC_4	Eat,Cringe
+
+--- p059: sprite/0059/credits.txt ---
+2020-10-07 17:58:43.511936	CHUNSOFT	CUR	Unspecified	Walk,Attack,QuickStrike,Shoot,SpAttack,Rumble,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s059: sprite/0059/0000/0001/credits.txt ---
+2020-10-07 17:58:43.512933	<@!234720295292895232>	CUR	PMDCollab_1	Walk,Attack,QuickStrike,Shoot,SpAttack,Rumble,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+2023-03-11 07:00:33.430506	<@!544245909639397378>	CUR	PMDCollab_1	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Rumble,Swing,Double,Rotate,Hop,QuickStrike
+
+--- p060: sprite/0060/credits.txt ---
+2020-10-07 17:58:43.513930	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,RearUp,Appeal,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s060: sprite/0060/0000/0001/credits.txt ---
+2020-10-07 17:58:43.514927	<@!200385851069300736>	CUR	PMDCollab_1	Walk,Attack,Strike,Shoot,RearUp,Appeal,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p061: sprite/0061/credits.txt ---
+2020-10-07 17:58:43.515924	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,RearUp,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s061: sprite/0061/0000/0001/credits.txt ---
+2020-10-07 17:58:43.516922	<@!200385851069300736>	CUR	PMDCollab_1	Attack,Charge,Double,Hop,Hurt,Idle,RearUp,Rotate,Shoot,Sleep,Swing,Walk
+2022-05-24 04:23:05.601555	<@!270755102178934785>	CUR	PMDCollab_1	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,RearUp,Swing,Double,Rotate,Hop
+
+--- p062: sprite/0062/credits.txt ---
+2020-10-07 17:58:43.517919	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,RearUp,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s062: sprite/0062/0000/0001/credits.txt ---
+2020-10-07 17:58:43.518916	<@!200385851069300736>	CUR	PMDCollab_1	Walk,Attack,Strike,Shoot,RearUp,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p063: sprite/0063/credits.txt ---
+2020-10-07 17:58:43.520911	CHUNSOFT	CUR	Unspecified	Walk,Attack,Jab,Strike,SpAttack,Shoot,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+2024-04-20 08:37:17.096204	<@!356635814668664832>	CUR	CC_BY-NC_4	EventSleep,Wake,Eat,Tumble,Pose,Pull,Pain,Float,DeepBreath,Nod,Sit,LookUp,Sink,Trip,Laying,LeapForth,Head,Cringe,LostBalance,TumbleBack,HitGround,Faint
+2024-04-24 10:38:58.753469	<@!356635814668664832>	CUR	CC_BY-NC_4	EventSleep,Wake,Float,Laying
+
+--- s063: sprite/0063/0000/0001/credits.txt ---
+2020-10-07 17:58:43.521910	<@!234720295292895232>	CUR	PMDCollab_1	Attack,Charge,Double,Hop,Hurt,Idle,Rotate,Shoot,Sleep,Strike,Swing,Walk
+2022-05-24 04:23:15.578696	<@!270755102178934785>	CUR	PMDCollab_1	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Strike,Swing,Double,Rotate,Hop
+2024-04-24 23:03:27.289820	<@!356635814668664832>	CUR	CC_BY-NC_4	EventSleep,Wake,Eat,Tumble,Pose,Pull,Pain,Float,DeepBreath,Nod,Sit,LookUp,Sink,Trip,Laying,LeapForth,Head,Cringe,LostBalance,TumbleBack,HitGround,Faint
+
+--- p064: sprite/0064/credits.txt ---
+2020-10-07 17:58:43.522906	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,SpAttack,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s064: sprite/0064/0000/0001/credits.txt ---
+2020-10-07 17:58:43.523903	<@!200385851069300736>	CUR	PMDCollab_1	Walk,Attack,Strike,Shoot,SpAttack,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p065: sprite/0065/credits.txt ---
+2022-12-16 20:06:45.260653	CHUNSOFT	CUR	Unspecified	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Strike,SpAttack,Swing,Double,Rotate,Hop
+
+--- s065: sprite/0065/0000/0001/credits.txt ---
+2023-04-15 16:54:43.425415	<@!593113130213572610>	CUR	PMDCollab_1	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Strike,SpAttack,Swing,Double,Rotate,Hop
+2023-10-23 06:35:22.658660	<@!356635814668664832>	CUR	PMDCollab_2	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,SpAttack,Swing,Double,Rotate,Hop
+
+--- p066: sprite/0066/credits.txt ---
+2022-12-17 00:12:51.188119	CHUNSOFT	CUR	Unspecified	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Strike,Kick,Swing,Double,Rotate,Hop,Pose
+2022-12-20 11:53:56.258311	<@!237286997645983744>	CUR	PMDCollab_1	EventSleep,Wake,Eat,Tumble,Pull,Pain,Float,Nod,Sit,LookUp,Sink,Trip,Laying,LeapForth,Head,Cringe,LostBalance,TumbleBack,HitGround,Faint
+
+--- s066: sprite/0066/0000/0001/credits.txt ---
+2023-04-15 02:35:06.565124	<@!234720295292895232>	OLD	PMDCollab_1	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Strike,Kick,Swing,Double,Rotate,Hop,EventSleep,Wake,Eat,Tumble,Pose,Pull,Pain,Float,Nod,Sit,LookUp,Sink,Trip,Laying,LeapForth,Head,Cringe,LostBalance,TumbleBack,HitGround,Faint
+2024-02-09 19:09:06.377639	<@!593113130213572610>	CUR	PMDCollab_2	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Strike,Kick,Swing,Double,Rotate,Hop,EventSleep,Wake,Eat,Tumble,Pose,Pull,Pain,Float,Nod,Sit,LookUp,Sink,Trip,Laying,LeapForth,Head,Cringe,LostBalance,TumbleBack,HitGround,Faint
+
+--- p067: sprite/0067/credits.txt ---
+2020-10-07 17:58:43.531884	CHUNSOFT	CUR	Unspecified	Walk,Attack,Punch,Shoot,Kick,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s067: sprite/0067/0000/0001/credits.txt ---
+2020-10-07 17:58:43.532881	<@!234720295292895232>	CUR	PMDCollab_1	Walk,Attack,Punch,Shoot,Kick,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p068: sprite/0068/credits.txt ---
+2020-10-07 17:58:43.533877	CHUNSOFT	CUR	Unspecified	Walk,Attack,Punch,Shoot,Kick,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s068: sprite/0068/0000/0001/credits.txt ---
+2020-10-07 17:58:43.534876	<@!234720295292895232>	CUR	PMDCollab_1	Walk,Attack,Punch,Shoot,Kick,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p069: sprite/0069/credits.txt ---
+2020-10-07 17:58:43.535873	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s069: sprite/0069/0000/0001/credits.txt ---
+2020-10-07 17:58:43.536870	<@!117780585635643396>	CUR	PMDCollab_1	Walk,Attack,Strike,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p070: sprite/0070/credits.txt ---
+2020-10-07 17:58:43.537866	CHUNSOFT	CUR	Unspecified	Walk,Attack,MultiStrike,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s070: sprite/0070/0000/0001/credits.txt ---
+2020-10-07 17:58:43.538865	<@!200318546750865418>	CUR	PMDCollab_1	Walk,Attack,MultiStrike,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p071: sprite/0071/credits.txt ---
+2020-10-07 17:58:43.539863	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s071: sprite/0071/0000/0001/credits.txt ---
+2023-09-09 16:32:45.569176	<@!356635814668664832>	CUR	PMDCollab_2	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Strike,Twirl,Swing,Double,Rotate,Hop
+
+--- p072: sprite/0072/credits.txt ---
+2020-10-07 17:58:43.542853	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Slam,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s072: sprite/0072/0000/0001/credits.txt ---
+2020-10-07 17:58:43.544848	<@!234720295292895232>	CUR	PMDCollab_1	Walk,Attack,Strike,Slam,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p073: sprite/0073/credits.txt ---
+2020-10-07 17:58:43.546843	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Slam,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s073: sprite/0073/0000/0001/credits.txt ---
+2020-10-07 17:58:43.547841	<@!234720295292895232>	CUR	PMDCollab_1	Walk,Attack,Strike,Slam,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p074: sprite/0074/credits.txt ---
+2020-10-07 17:58:43.548838	CHUNSOFT	CUR	Unspecified	Walk,Attack,Punch,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s074: sprite/0074/0000/0001/credits.txt ---
+2020-10-07 17:58:43.549835	<@!200385851069300736>	CUR	PMDCollab_1	Walk,Attack,Punch,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p075: sprite/0075/credits.txt ---
+2020-10-07 17:58:43.550832	CHUNSOFT	CUR	Unspecified	Walk,Attack,Slam,SpAttack,Rumble,Shoot,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+2024-03-08 03:18:31.185092	<@!356635814668664832>	CUR	CC_BY-NC_4	Special0
+2024-03-13 02:27:37.813866	<@!356635814668664832>	CUR	CC_BY-NC_4	Tumble,Cringe,TumbleBack
+
+--- s075: sprite/0075/0000/0001/credits.txt ---
+2024-03-18 05:12:56.629868	<@!356635814668664832>	CUR	CC_BY-NC_4	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Slam,Rumble,SpAttack,Swing,Double,Rotate,Hop,Tumble,Cringe,TumbleBack,Special0
+
+--- p076: sprite/0076/credits.txt ---
+2022-12-16 23:48:21.416574	CHUNSOFT	CUR	Unspecified	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Strike,Withdraw,Swing,Double,Rotate,Hop
+2024-12-18 09:55:51.875707	<@!356635814668664832>	CUR	CC_BY-NC_4	Special0
+
+--- s076: sprite/0076/0000/0001/credits.txt ---
+2023-05-21 20:01:06.484268	<@!200385851069300736>	CUR	PMDCollab_2	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Strike,Withdraw,Swing,Double,Rotate,Hop
+2024-12-19 07:38:32.065006	<@!356635814668664832>	CUR	CC_BY-NC_4	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Withdraw,Swing,Double,Rotate,Hop,Special0
+
+--- p077: sprite/0077/credits.txt ---
+2020-10-07 17:58:43.554821	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,RearUp,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+2025-03-11 05:13:10.454377	<@!702275233125630042>	CUR	CC_BY-NC_4	EventSleep,Wake,Eat,Tumble,Pose,Pull,Pain,Float,DeepBreath,Nod,Sit,LookUp,Sink,Trip,Laying,LeapForth,Head,Cringe,LostBalance,TumbleBack,HitGround,Faint
+2025-03-18 05:33:22.818298	<@!702275233125630042>	CUR	CC_BY-NC_4	Wake,Nod,HitGround,Faint
+
+--- s077: sprite/0077/0000/0001/credits.txt ---
+2020-10-07 17:58:43.555819	<@!234720295292895232>	CUR	PMDCollab_1	Walk,Attack,Strike,Shoot,RearUp,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+2023-04-16 23:23:32.329671	<@!356635814668664832>	CUR	PMDCollab_1	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,RearUp,Swing,Double,Rotate,Hop
+2025-04-12 05:50:13.166267	<@!356635814668664832>	CUR	CC_BY-NC_4	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,RearUp,Swing,Double,Rotate,Hop,EventSleep,Wake,Eat,Tumble,Pose,Pull,Pain,Float,DeepBreath,Nod,Sit,LookUp,Sink,Trip,Laying,LeapForth,Head,Cringe,LostBalance,TumbleBack,HitGround,Faint
+
+--- p078: sprite/0078/credits.txt ---
+2020-10-07 17:58:43.556816	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,RearUp,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s078: sprite/0078/0000/0001/credits.txt ---
+2020-10-07 17:58:43.558811	<@!200385851069300736>	CUR	PMDCollab_1	Attack,Charge,Double,Hop,Hurt,Idle,RearUp,Rotate,Shoot,Sleep,Swing,Walk
+2022-01-26 01:41:14.510254	<@!217899432652308480>	CUR	PMDCollab_1	Attack,Charge,Double,Hop,Hurt,Idle,RearUp,Rotate,Shoot,Sleep,Swing,Walk
+
+--- p079: sprite/0079/credits.txt ---
+2020-10-07 17:58:43.559808	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s079: sprite/0079/0000/0001/credits.txt ---
+2025-11-03 03:47:31.831390	<@!576876006636519434>	CUR	CC_BY-NC_4	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Strike,Twirl,Swing,Double,Rotate,Hop
+
+--- p080: sprite/0080/credits.txt ---
+2020-10-07 17:58:43.562800	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,Appeal,Shake,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s080: sprite/0080/0000/0001/credits.txt ---
+2020-10-07 17:58:43.564795	<@!234720295292895232>	CUR	PMDCollab_1	Walk,Attack,Strike,Shoot,Appeal,Shake,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p081: sprite/0081/credits.txt ---
+2022-12-16 20:06:45.473215	CHUNSOFT	CUR	Unspecified	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Strike,SpAttack,Swing,Double,Rotate,Hop
+
+--- s081: sprite/0081/0000/0001/credits.txt ---
+2023-04-19 17:43:41.891586	<@!200385851069300736>	CUR	PMDCollab_1	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Strike,SpAttack,Swing,Double,Rotate,Hop
+
+--- p082: sprite/0082/credits.txt ---
+2020-10-07 17:58:43.567786	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,SpAttack,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s082: sprite/0082/0000/0001/credits.txt ---
+2020-10-07 17:58:43.568784	<@!200385851069300736>	CUR	PMDCollab_1	Walk,Attack,Strike,Shoot,SpAttack,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p083: sprite/0083/credits.txt ---
+2020-10-07 17:58:43.569782	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s083: sprite/0083/0000/0001/credits.txt ---
+2020-10-07 17:58:43.570779	<@!95650095034273792>	CUR	PMDCollab_1	Walk,Attack,Strike,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p084: sprite/0084/credits.txt ---
+2020-10-07 17:58:43.571775	CHUNSOFT	CUR	Unspecified	Walk,Attack,MultiStrike,Shoot,Jab,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s084: sprite/0084/0000/0001/credits.txt ---
+2020-10-07 17:58:43.572773	<@!200318546750865418>	CUR	PMDCollab_1	Walk,Attack,MultiStrike,Shoot,Jab,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p085: sprite/0085/credits.txt ---
+2020-10-07 17:58:43.576765	CHUNSOFT	CUR	Unspecified	Walk,Attack,MultiStrike,Shoot,Jab,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s085: sprite/0085/0000/0001/credits.txt ---
+2020-10-07 17:58:43.577759	<@!200318546750865418>	CUR	PMDCollab_1	Walk,Attack,MultiStrike,Shoot,Jab,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p086: sprite/0086/credits.txt ---
+2020-10-07 17:58:43.581749	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s086: sprite/0086/0000/0001/credits.txt ---
+2020-10-07 17:58:43.582746	<@!234720295292895232>	CUR	PMDCollab_1	Walk,Attack,Strike,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p087: sprite/0087/credits.txt ---
+2020-10-07 17:58:43.583744	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s087: sprite/0087/0000/0001/credits.txt ---
+2020-10-07 17:58:43.584741	<@!234720295292895232>	CUR	PMDCollab_1	Walk,Attack,Strike,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p088: sprite/0088/credits.txt ---
+2024-05-06 05:41:25.438424	CHUNSOFT	CUR	CC_BY-NC_4	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Strike,Twirl,Swing,Double,Rotate,Hop
+
+--- s088: sprite/0088/0000/0001/credits.txt ---
+2024-12-01 20:02:16.645399	<@!356635814668664832>	CUR	CC_BY-NC_4	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Strike,Twirl,Swing,Double,Rotate,Hop
+
+--- p089: sprite/0089/credits.txt ---
+2023-09-08 17:19:11.478244	CHUNSOFT	CUR	Unspecified	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Strike,Twirl,Swing,Double,Rotate,Hop
+
+--- s089: sprite/0089/0000/0001/credits.txt ---
+2024-12-01 18:34:03.161753	<@!350050109741858829>	CUR	CC_BY-NC_4	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Strike,Twirl,Swing,Double,Rotate,Hop
+
+--- p090: sprite/0090/credits.txt ---
+2020-10-07 17:58:43.590725	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,Withdraw,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s090: sprite/0090/0000/0001/credits.txt ---
+2020-10-07 17:58:43.592721	<@!200385851069300736>	CUR	PMDCollab_1	Walk,Attack,Strike,Shoot,Withdraw,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p091: sprite/0091/credits.txt ---
+2020-10-07 17:58:43.594715	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,Withdraw,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s091: sprite/0091/0000/0001/credits.txt ---
+2020-10-07 17:58:43.595711	<@!200385851069300736>	CUR	PMDCollab_1	Walk,Attack,Strike,Shoot,Withdraw,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+2023-04-05 22:26:24.259825	<@!356635814668664832>	CUR	PMDCollab_1	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Withdraw,Swing,Double,Rotate,Hop
+
+--- p092: sprite/0092/credits.txt ---
+2020-10-07 17:58:43.596710	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,Lick,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s092: sprite/0092/0000/0001/credits.txt ---
+2020-10-07 17:58:43.597708	<@!200385851069300736>	CUR	PMDCollab_1	Walk,Attack,Strike,Shoot,Lick,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+2022-10-27 00:09:30.969666	<@!576876006636519434>	CUR	PMDCollab_1	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Lick,Swing,Double,Rotate,Hop
+
+--- p093: sprite/0093/credits.txt ---
+2022-12-16 20:06:58.019393	CHUNSOFT	CUR	Unspecified	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,MultiStrike,Lick,Swing,Double,Rotate,Hop
+
+--- s093: sprite/0093/0000/0001/credits.txt ---
+2023-02-17 17:53:52.326129	<@!234720295292895232>	CUR	PMDCollab_1	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,MultiStrike,Lick,Swing,Double,Rotate,Hop
+
+--- p094: sprite/0094/credits.txt ---
+2022-12-17 00:13:11.432426	CHUNSOFT	CUR	Unspecified	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Strike,Lick,Twirl,Swing,Double,Rotate,Hop
+2023-04-22 22:29:17.717502	<@!237286997645983744>	CUR	PMDCollab_1	EventSleep,Wake,Eat,Tumble,Pose,Pull,Pain,Float,DeepBreath,Nod,Sit,LookUp,Sink,Trip,Laying,LeapForth,Head,Cringe,LostBalance,TumbleBack,HitGround,Faint
+
+--- s094: sprite/0094/0000/0001/credits.txt ---
+2023-04-22 18:07:34.430170	<@!234720295292895232>	CUR	PMDCollab_1	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Strike,Lick,Twirl,Swing,Double,Rotate,Hop
+2023-04-22 22:32:05.469683	<@!237286997645983744>	CUR	PMDCollab_1	EventSleep,Wake,Eat,Tumble,Pose,Pull,Pain,Float,DeepBreath,Nod,Sit,LookUp,Sink,Trip,Laying,LeapForth,Head,Cringe,LostBalance,TumbleBack,HitGround,Faint
+
+--- p095: sprite/0095/credits.txt ---
+2020-10-07 17:58:43.602694	CHUNSOFT	CUR	Unspecified	Walk,Attack,Slam,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s095: sprite/0095/0000/0001/credits.txt ---
+2020-10-07 17:58:43.603691	<@!200385851069300736>	CUR	PMDCollab_1	Walk,Attack,Slam,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p096: sprite/0096/credits.txt ---
+2022-12-16 20:06:54.472920	CHUNSOFT	CUR	Unspecified	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Slam,Twirl,Swing,Double,Rotate,Hop
+
+--- s096: sprite/0096/0000/0001/credits.txt ---
+2023-04-22 02:26:36.069848	<@!200385851069300736>	CUR	PMDCollab_1	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Slam,Twirl,Swing,Double,Rotate,Hop
+
+--- p097: sprite/0097/credits.txt ---
+2020-10-07 17:58:43.608677	CHUNSOFT	CUR	Unspecified	Walk,Attack,Punch,Shoot,SpAttack,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s097: sprite/0097/0000/0001/credits.txt ---
+2020-10-07 17:58:43.610672	<@!95650095034273792>	CUR	PMDCollab_1	Walk,Attack,Punch,Shoot,SpAttack,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p098: sprite/0098/credits.txt ---
+2020-10-07 17:58:43.613663	CHUNSOFT	CUR	Unspecified	Walk,Attack,Slam,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s098: sprite/0098/0000/0001/credits.txt ---
+2020-10-07 17:58:43.614661	<@!234720295292895232>	CUR	PMDCollab_1	Walk,Attack,Slam,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+2023-08-04 05:48:38.230891	<@!350050109741858829>	CUR	PMDCollab_2	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Slam,Swing,Double,Rotate,Hop
+
+--- p099: sprite/0099/credits.txt ---
+2020-10-07 17:58:43.615658	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s099: sprite/0099/0000/0001/credits.txt ---
+2020-10-07 17:58:43.617653	<@!234720295292895232>	CUR	PMDCollab_1	Walk,Attack,Strike,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p100: sprite/0100/credits.txt ---
+2020-10-07 17:58:43.618650	CHUNSOFT	CUR	Unspecified	Attack,Charge,Double,Hop,Hurt,Idle,Rotate,Sleep,Swing,Twirl,Walk
+2022-06-05 04:07:40.969287	<@!237286997645983744>	CUR	PMDCollab_1	EventSleep,Wake,Eat,Tumble,Pose,Pull,Pain,Float,DeepBreath,Nod,Sit,LookUp,Sink,Trip,Laying,LeapForth,Head,Cringe,LostBalance,TumbleBack,HitGround,Faint
+2023-03-13 02:49:36.058081	<@!237286997645983744>	CUR	PMDCollab_1	EventSleep,Wake,Tumble,Pose,Pull,Pain,Float,DeepBreath,Nod,Sit,LookUp,Sink,Trip,Laying,LeapForth,Head,Cringe,LostBalance,TumbleBack,HitGround,Faint
+
+--- s100: sprite/0100/0000/0001/credits.txt ---
+2020-10-07 17:58:43.620644	<@!234720295292895232>	OLD	PMDCollab_1	Attack,Charge,Double,Hop,Hurt,Idle,Rotate,Sleep,Swing,Twirl,Walk
+2022-06-05 12:30:28.598963	<@!237286997645983744>	OLD	PMDCollab_1	EventSleep,Wake,Eat,Tumble,Pose,Pull,Pain,Float,DeepBreath,Nod,Sit,LookUp,Sink,Trip,Laying,LeapForth,Head,Cringe,LostBalance,TumbleBack,HitGround,Faint
+2023-03-13 02:51:53.797868	<@!237286997645983744>	OLD	PMDCollab_1	Idle,Walk,Attack,Charge,Twirl,Swing,Double,Rotate,Hop,EventSleep,Wake,Tumble,Pose,Pull,Pain,Float,DeepBreath,Nod,Sit,LookUp,Sink,Trip,Laying,LeapForth,Head,Cringe,LostBalance,TumbleBack,HitGround,Faint
+2023-03-13 02:52:02.007739	<@!237286997645983744>	OLD	PMDCollab_1	Idle,Walk,Attack,Charge,Twirl,Swing,Double,Rotate,Hop,EventSleep,Wake,Tumble,Pose,Pull,Pain,Float,DeepBreath,Nod,Sit,LookUp,Sink,Trip,Laying,LeapForth,Head,Cringe,LostBalance,TumbleBack,HitGround,Faint
+2023-03-13 02:52:07.450580	<@!237286997645983744>	OLD	PMDCollab_1	Idle,Walk,Attack,Charge,Twirl,Swing,Double,Rotate,Hop,EventSleep,Wake,Tumble,Pose,Pull,Pain,Float,DeepBreath,Nod,Sit,LookUp,Sink,Trip,Laying,LeapForth,Head,Cringe,LostBalance,TumbleBack,HitGround,Faint
+2024-02-17 00:54:29.700076	<@!356635814668664832>	CUR	PMDCollab_2	Idle,Walk,Sleep,Hurt,Attack,Charge,Twirl,Swing,Double,Rotate,Hop,EventSleep,Wake,Eat,Tumble,Pose,Pull,Pain,Float,DeepBreath,Nod,Sit,LookUp,Sink,Trip,Laying,LeapForth,Head,Cringe,LostBalance,TumbleBack,HitGround,Faint
+
+--- p101: sprite/0101/credits.txt ---
+2020-10-07 17:58:43.621644	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,RearUp,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s101: sprite/0101/0000/0001/credits.txt ---
+2020-10-07 17:58:43.622639	<@!234720295292895232>	CUR	PMDCollab_1	Attack,Charge,Double,Hop,Hurt,Idle,Rotate,Sleep,Swing,Twirl,Walk
+2022-01-26 01:41:21.917146	<@!217899432652308480>	CUR	PMDCollab_1	Attack,Charge,Double,Hop,Hurt,Idle,Rotate,Sleep,Swing,Twirl,Walk
+
+--- p102: sprite/0102/credits.txt ---
+2020-10-07 17:58:43.623636	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s102: sprite/0102/0000/0001/credits.txt ---
+2020-10-07 17:58:43.625633	<@!215699178553212929>	CUR	PMDCollab_1	Attack,Charge,Double,Hop,Hurt,Idle,Rotate,Shoot,Sleep,Swing,Twirl,Walk
+2022-01-26 01:41:56.843241	<@!217899432652308480>	CUR	PMDCollab_1	Attack,Charge,Double,Hop,Hurt,Idle,Rotate,Shoot,Sleep,Swing,Twirl,Walk
+
+--- p103: sprite/0103/credits.txt ---
+2020-10-07 17:58:43.626631	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,Shake,Dance,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s103: sprite/0103/0000/0001/credits.txt ---
+2020-10-07 17:58:43.627626	<@!117780585635643396>	CUR	PMDCollab_1	Attack,Charge,Dance,Double,Hop,Hurt,Idle,Rotate,Shoot,Sleep,Swing,Walk
+2022-01-26 15:10:40.006894	<@!217899432652308480>	CUR	PMDCollab_1	Attack,Charge,Dance,Double,Hop,Hurt,Idle,Rotate,Shoot,Sleep,Swing,Walk
+
+--- p104: sprite/0104/credits.txt ---
+2022-12-17 00:12:56.028560	CHUNSOFT	CUR	Unspecified	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Strike,SpAttack,Swing,Double,Rotate,Hop,Pose
+2023-01-02 22:54:59.449267	<@!356635814668664832>	CUR	PMDCollab_1	EventSleep,Wake,Eat,Tumble,Pose,Pull,Float,Nod,Sit,LookUp,Sink,Trip,Laying,LeapForth,Head,Cringe,LostBalance,TumbleBack,HitGround,Faint
+2023-03-18 06:05:50.508814	<@!965734014604410990>	CUR	PMDCollab_1	DeepBreath
+2026-10-11 21:52:15.062676	<@!965734014604410990>	CUR	CC_BY-NC_4	DeepBreath
+2026-10-25 06:09:07.952293	<@!1519393734008115314>	CUR	CC_BY-NC_4	Pain
+
+--- s104: sprite/0104/0000/0001/credits.txt ---
+2023-03-09 11:27:02.180544	<@!356635814668664832>	CUR	PMDCollab_1	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Strike,SpAttack,Swing,Double,Rotate,Hop,EventSleep,Wake,Eat,Tumble,Pose,Pull,Float,Nod,Sit,LookUp,Sink,Trip,Laying,LeapForth,Head,Cringe,LostBalance,TumbleBack,HitGround,Faint
+2023-03-18 15:59:27.774388	<@!965734014604410990>	OLD	PMDCollab_1	DeepBreath
+2023-10-23 06:35:39.118238	<@!356635814668664832>	CUR	PMDCollab_2	Idle,Walk,Sleep,Hurt,Attack,Charge,Strike,SpAttack,Swing,Double,Rotate,Hop,EventSleep,Wake,Eat,Tumble,Pose,Pull,Float,DeepBreath,Nod,Sit,LookUp,Sink,Trip,Laying,LeapForth,Head,Cringe,LostBalance,TumbleBack,HitGround,Faint
+2026-10-15 22:37:23.761034	<@!356635814668664832>	CUR	CC_BY-NC_4	Idle,Walk,Sleep,Hurt,Attack,Charge,Strike,SpAttack,Swing,Double,Rotate,Hop,EventSleep,Wake,Eat,Tumble,Pose,Pull,Float,DeepBreath,Nod,Sit,LookUp,Sink,Trip,Laying,LeapForth,Head,Cringe,LostBalance,TumbleBack,HitGround,Faint
+2026-10-26 00:04:32.679890	<@!1519393734008115314>	CUR	CC_BY-NC_4	Pain
+
+--- p105: sprite/0105/credits.txt ---
+2020-10-07 17:58:43.631617	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Punch,Shoot,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s105: sprite/0105/0000/0001/credits.txt ---
+2020-10-07 17:58:43.632613	<@!200385851069300736>	CUR	PMDCollab_1	Walk,Attack,Strike,Punch,Shoot,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p106: sprite/0106/credits.txt ---
+2020-10-07 17:58:43.634608	CHUNSOFT	CUR	Unspecified	Walk,Attack,Kick,Shoot,Withdraw,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s106: sprite/0106/0000/0001/credits.txt ---
+2020-10-07 17:58:43.635605	<@!234720295292895232>	CUR	PMDCollab_1	Walk,Attack,Kick,Shoot,Withdraw,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p107: sprite/0107/credits.txt ---
+2020-10-07 17:58:43.636603	CHUNSOFT	CUR	Unspecified	Walk,Attack,Punch,Shoot,Uppercut,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s107: sprite/0107/0000/0001/credits.txt ---
+2020-10-07 17:58:43.637599	<@!234720295292895232>	CUR	PMDCollab_1	Walk,Attack,Punch,Shoot,Uppercut,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p108: sprite/0108/credits.txt ---
+2020-10-07 17:58:43.638598	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,Lick,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s108: sprite/0108/0000/0001/credits.txt ---
+2020-10-07 17:58:43.639593	<@!117780585635643396>	CUR	PMDCollab_1	Walk,Attack,Strike,Shoot,Lick,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p109: sprite/0109/credits.txt ---
+2022-12-16 20:07:09.282889	CHUNSOFT	CUR	Unspecified	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Twirl,Gas,Swing,Double,Rotate,Hop
+
+--- s109: sprite/0109/0000/0001/credits.txt ---
+2023-04-21 18:01:09.035743	<@!234720295292895232>	CUR	PMDCollab_1	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Twirl,Gas,Swing,Double,Rotate,Hop
+
+--- p110: sprite/0110/credits.txt ---
+2020-10-07 17:58:43.645579	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,Swell,Gas,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s110: sprite/0110/0000/0001/credits.txt ---
+2020-10-07 17:58:43.646577	<@!200385851069300736>	CUR	PMDCollab_1	Walk,Attack,Strike,Shoot,Swell,Gas,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p111: sprite/0111/credits.txt ---
+2020-10-07 17:58:43.648570	CHUNSOFT	CUR	Unspecified	Walk,Attack,Stomp,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s111: sprite/0111/0000/0001/credits.txt ---
+2020-10-07 17:58:43.649568	<@!234720295292895232>	CUR	PMDCollab_1	Walk,Attack,Stomp,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p112: sprite/0112/credits.txt ---
+2020-10-07 17:58:43.651562	CHUNSOFT	CUR	Unspecified	Walk,Attack,Stomp,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s112: sprite/0112/0000/0001/credits.txt ---
+2020-10-07 17:58:43.653556	<@!234720295292895232>	CUR	PMDCollab_1	Walk,Attack,Stomp,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p113: sprite/0113/credits.txt ---
+2020-10-07 17:58:43.655551	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,SpAttack,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s113: sprite/0113/0000/0001/credits.txt ---
+2020-10-07 17:58:43.656548	<@!234720295292895232>	CUR	PMDCollab_1	Walk,Attack,Strike,Shoot,SpAttack,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p114: sprite/0114/credits.txt ---
+2020-10-07 17:58:43.657547	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,Shake,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s114: sprite/0114/0000/0001/credits.txt ---
+2020-10-07 17:58:43.659543	<@!200318546750865418>	CUR	PMDCollab_1	Walk,Attack,Strike,Shoot,Shake,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p115: sprite/0115/credits.txt ---
+2020-10-07 17:58:43.661535	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,SpAttack,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s115: sprite/0115/0000/0001/credits.txt ---
+2025-05-18 04:44:04.470736	<@!356635814668664832>	CUR	CC_BY-NC_4	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Strike,SpAttack,Swing,Double,Rotate,Hop
+
+--- p116: sprite/0116/credits.txt ---
+2020-10-07 17:58:43.664528	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s116: sprite/0116/0000/0001/credits.txt ---
+2020-10-07 17:58:43.665526	<@!162389028061052928>	CUR	PMDCollab_1	Walk,Attack,Strike,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p117: sprite/0117/credits.txt ---
+2020-10-07 17:58:43.666523	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s117: sprite/0117/0000/0001/credits.txt ---
+2020-10-07 17:58:43.667519	<@!234720295292895232>	CUR	PMDCollab_1	Walk,Attack,Strike,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p118: sprite/0118/credits.txt ---
+2020-10-07 17:58:43.668517	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,RearUp,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s118: sprite/0118/0000/0001/credits.txt ---
+2020-10-07 17:58:43.670514	<@!234720295292895232>	CUR	PMDCollab_1	Walk,Attack,Strike,Shoot,RearUp,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p119: sprite/0119/credits.txt ---
+2020-10-07 17:58:43.672508	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,RearUp,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s119: sprite/0119/0000/0001/credits.txt ---
+2020-10-07 17:58:43.674501	<@!234720295292895232>	CUR	PMDCollab_1	Walk,Attack,Strike,Shoot,RearUp,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p120: sprite/0120/credits.txt ---
+2020-10-07 17:58:43.676497	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s120: sprite/0120/0000/0001/credits.txt ---
+2020-10-07 17:58:43.678490	<@!218764902913802240>	CUR	PMDCollab_1	Walk,Attack,Strike,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p121: sprite/0121/credits.txt ---
+2020-10-07 17:58:43.679488	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s121: sprite/0121/0000/0001/credits.txt ---
+2020-10-07 17:58:43.680485	<@!200318546750865418>	CUR	PMDCollab_1	Attack,Charge,Double,Hop,Hurt,Idle,Rotate,Shoot,Sleep,Swing,Walk
+2022-01-26 01:42:08.518498	<@!217899432652308480>	CUR	PMDCollab_1	Attack,Charge,Double,Hop,Hurt,Idle,Rotate,Shoot,Sleep,Swing,Walk
+
+--- p122: sprite/0122/credits.txt ---
+2020-10-07 17:58:43.681482	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s122: sprite/0122/0000/0001/credits.txt ---
+2020-10-07 17:58:43.682480	<@!95650095034273792>	CUR	PMDCollab_1	Walk,Attack,Strike,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p123: sprite/0123/credits.txt ---
+2020-10-07 17:58:43.683476	CHUNSOFT	CUR	Unspecified	Walk,Attack,Slice,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s123: sprite/0123/0000/0001/credits.txt ---
+2020-10-07 17:58:43.684474	<@!234720295292895232>	CUR	PMDCollab_1	Walk,Attack,Slice,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p124: sprite/0124/credits.txt ---
+2020-10-07 17:58:43.685471	CHUNSOFT	CUR	Unspecified	Walk,Attack,Slap,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s124: sprite/0124/0000/0001/credits.txt ---
+2020-10-07 17:58:43.686468	<@!117780585635643396>	CUR	PMDCollab_1	Walk,Attack,Slap,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+2023-02-02 23:33:53.926220	<@!576876006636519434>	CUR	PMDCollab_1	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Slap,Swing,Double,Rotate,Hop
+
+--- p125: sprite/0125/credits.txt ---
+2020-10-07 17:58:43.687465	CHUNSOFT	CUR	Unspecified	Walk,Attack,Punch,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s125: sprite/0125/0000/0001/credits.txt ---
+2020-10-07 17:58:43.688463	<@!207188665959448576>	CUR	PMDCollab_1	Walk,Attack,Punch,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p126: sprite/0126/credits.txt ---
+2020-10-07 17:58:43.689460	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s126: sprite/0126/0000/0001/credits.txt ---
+2020-10-07 17:58:43.690458	<@!95650095034273792>	CUR	PMDCollab_1	Walk,Attack,Strike,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p127: sprite/0127/credits.txt ---
+2020-10-07 17:58:43.691455	CHUNSOFT	CUR	Unspecified	Walk,Attack,Slice,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s127: sprite/0127/0000/0001/credits.txt ---
+2020-10-07 17:58:43.693451	<@!200385851069300736>	CUR	PMDCollab_1	Walk,Attack,Slice,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p128: sprite/0128/credits.txt ---
+2020-10-07 17:58:43.695446	CHUNSOFT	CUR	Unspecified	Walk,Attack,Stomp,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s128: sprite/0128/0000/0001/credits.txt ---
+2020-10-07 17:58:43.696443	<@!200385851069300736>	CUR	PMDCollab_1	Walk,Attack,Stomp,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p129: sprite/0129/credits.txt ---
+2020-10-07 17:58:43.697441	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,SpAttack,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s129: sprite/0129/0000/0001/credits.txt ---
+2020-10-07 17:58:43.698436	<@!207188665959448576>	CUR	PMDCollab_1	Attack,Charge,Double,Hop,Hurt,Idle,Rotate,Shoot,Sleep,Swing,Walk
+2022-01-26 15:10:28.997266	<@!217899432652308480>	CUR	PMDCollab_1	Attack,Charge,Double,Hop,Hurt,Idle,Rotate,Shoot,Sleep,Swing,Walk
+
+--- p130: sprite/0130/credits.txt ---
+2023-05-04 14:55:15.921758	CHUNSOFT	CUR	Unspecified	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Strike,Rumble,RearUp,Swing,Double,Rotate,Hop
+
+--- s130: sprite/0130/0000/0001/credits.txt ---
+2024-12-01 19:01:54.162498	<@!217899432652308480>	CUR	CC_BY-NC_4	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Strike,Rumble,RearUp,Swing,Double,Rotate,Hop
+2024-12-01 19:55:07.203789	<@!356635814668664832>	CUR	CC_BY-NC_4	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,RearUp,Swing,Double,Rotate,Hop
+
+--- p131: sprite/0131/credits.txt ---
+2020-10-07 17:58:43.706416	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,Sound,RearUp,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s131: sprite/0131/0000/0001/credits.txt ---
+2020-10-07 17:58:43.708410	<@!173896352554549248>	CUR	PMDCollab_1	Walk,Attack,Strike,Shoot,Sound,RearUp,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p132: sprite/0132/credits.txt ---
+2020-10-07 17:58:43.709410	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+2026-10-26 00:37:25.225566	<@!330751862590406656>	CUR	CC_BY-NC_4	EventSleep,Wake,Eat,Tumble,Pose,Pull,Pain,Float,DeepBreath,Nod,Sit,LookUp,Sink,Trip,Laying,LeapForth,Head,Cringe,LostBalance,TumbleBack,HitGround,Faint
+
+--- s132: sprite/0132/0000/0001/credits.txt ---
+2024-03-01 02:24:31.375293	<@!576876006636519434>	CUR	CC_BY-NC_4	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Strike,Twirl,Swing,Double,Rotate,Hop
+
+--- p133: sprite/0133/credits.txt ---
+2020-10-07 17:58:43.712400	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,Appeal,TailWhip,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate,EventSleep,Wake,Eat,Tumble,Pose,Pull,Pain,Float,DeepBreath,Nod,Sit,LookUp,Sink,Trip,Laying,LeapForth,Head,Cringe,LostBalance,TumbleBack,Faint,HitGround
+
+--- s133: sprite/0133/0000/0001/credits.txt ---
+2020-10-07 17:58:43.714394	<@!95650095034273792>	OLD	PMDCollab_1	Walk,Attack,Strike,Shoot,Appeal,TailWhip,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate,EventSleep,Wake,Eat,Tumble,Pose,Pull,Pain,Float,DeepBreath,Nod,Sit,LookUp,Sink,Trip,Laying,LeapForth,Head,Cringe,LostBalance,TumbleBack,Faint,HitGround
+2023-04-30 22:17:43.408184	<@!544245909639397378>	CUR	PMDCollab_1	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,TailWhip,Swing,Double,Rotate,Hop,EventSleep,Wake,Eat,Tumble,Pose,Pull,Pain,Float,DeepBreath,Nod,Sit,LookUp,Sink,Trip,Laying,LeapForth,Head,Cringe,LostBalance,TumbleBack,HitGround,Faint
+
+--- p134: sprite/0134/credits.txt ---
+2020-10-07 17:58:43.716391	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,SpAttack,RearUp,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s134: sprite/0134/0000/0001/credits.txt ---
+2024-07-24 17:11:27.846730	<@!356635814668664832>	CUR	CC_BY-NC_4	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Strike,SpAttack,RearUp,Swing,Double,Rotate,Hop
+
+--- p135: sprite/0135/credits.txt ---
+2020-10-07 17:58:43.719381	CHUNSOFT	CUR	Unspecified	Attack,Charge,Double,Hop,Hurt,Idle,Rotate,Shock,Shoot,Sleep,Swing,Walk
+2021-05-09 08:03:16.469247	<@!474262233442942995>	CUR	PMDCollab_1	Attack,Charge,Cringe,DeepBreath,Double,Eat,EventSleep,Faint,Float,Head,HitGround,Hop,Hurt,Idle,Laying,LeapForth,LookUp,LostBalance,Nod,Pain,Pose,Pull,Rotate,Shock,Shoot,Sink,Sit,Sleep,Swing,Trip,Tumble,TumbleBack,Wake,Walk
+
+--- s135: sprite/0135/0000/0001/credits.txt ---
+2020-10-07 17:58:43.720379	<@!95650095034273792>	CUR	PMDCollab_1	Attack,Charge,Double,Hop,Hurt,Idle,Rotate,Shock,Shoot,Sleep,Swing,Walk
+2021-07-06 05:11:55.863140	<@!593113130213572610>	CUR	PMDCollab_1	Cringe,DeepBreath,Eat,EventSleep,Faint,Float,Head,HitGround,Laying,LeapForth,LookUp,LostBalance,Nod,Pain,Pose,Pull,Sink,Sit,Trip,Tumble,TumbleBack,Wake
+
+--- p136: sprite/0136/credits.txt ---
+2020-10-07 17:58:43.722373	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,Appeal,TailWhip,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+2024-06-13 09:55:30.372631	<@!722542425196724289>	CUR	CC_BY-NC_4	EventSleep,Wake,Eat,Pose,Pull,Pain,Float,DeepBreath,Nod,Sink,Laying,Head,Cringe,LostBalance
+2024-07-06 07:30:13.316346	<@!702275233125630042>	CUR	CC_BY-NC_4	EventSleep,Wake,Tumble,Pose,Pull,Pain,Float,DeepBreath,Nod,Sit,LookUp,Sink,Trip,Laying,LeapForth,Head,Cringe,LostBalance,TumbleBack,HitGround,Faint
+2024-07-15 15:25:49.675866	<@!702275233125630042>	CUR	CC_BY-NC_4	Tumble,Sink,LostBalance,TumbleBack
+
+--- s136: sprite/0136/0000/0001/credits.txt ---
+2020-10-07 17:58:43.723370	<@!234720295292895232>	CUR	PMDCollab_1	Walk,Attack,Strike,Shoot,Appeal,TailWhip,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+2023-01-29 01:16:05.981856	<@!576876006636519434>	CUR	PMDCollab_1	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,TailWhip,Swing,Double,Rotate,Hop
+2024-07-24 04:31:19.249587	<@!228595807132057600>	CUR	CC_BY-NC_4	EventSleep,Wake,Eat,Tumble,Pose,Pull,Pain,Float,DeepBreath,Nod,Sit,LookUp,Sink,Trip,Laying,LeapForth,Head,Cringe,LostBalance,TumbleBack,HitGround,Faint
+2024-07-25 02:56:56.424893	<@!228595807132057600>	CUR	CC_BY-NC_4	Charge,Shoot,Wake,Eat,Pose,Pain,DeepBreath,Head
+
+--- p137: sprite/0137/credits.txt ---
+2020-10-07 17:58:43.724368	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,SpAttack,RearUp,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s137: sprite/0137/0000/0001/credits.txt ---
+2020-10-07 17:58:43.725365	<@!234720295292895232>	CUR	PMDCollab_1	Walk,Attack,Strike,Shoot,SpAttack,RearUp,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p138: sprite/0138/credits.txt ---
+2020-10-07 17:58:43.727360	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,Withdraw,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s138: sprite/0138/0000/0001/credits.txt ---
+2020-10-07 17:58:43.728357	<@!234720295292895232>	CUR	PMDCollab_1	Walk,Attack,Strike,Shoot,Withdraw,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p139: sprite/0139/credits.txt ---
+2020-10-07 17:58:43.730353	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,Withdraw,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s139: sprite/0139/0000/0001/credits.txt ---
+2020-10-07 17:58:43.731350	<@!234720295292895232>	CUR	PMDCollab_1	Walk,Attack,Strike,Shoot,Withdraw,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p140: sprite/0140/credits.txt ---
+2020-10-07 17:58:43.732347	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+2026-03-05 06:39:22.234932	<@!275075929905168384>	CUR	CC_BY-NC_4	EventSleep,Wake,Eat,Tumble,Pose,Pull,Pain,Float,DeepBreath,Nod,Sit,LookUp,Sink,Trip,Laying,LeapForth,Head,Cringe,LostBalance,TumbleBack,HitGround,Faint
+2026-03-15 04:09:04.552415	<@!275075929905168384>	CUR	CC_BY-NC_4	Pose,Nod,Sit,LookUp,Sink,LeapForth,Head,HitGround,Faint
+
+--- s140: sprite/0140/0000/0001/credits.txt ---
+2026-03-23 23:12:21.911651	<@!356635814668664832>	CUR	CC_BY-NC_4	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Strike,Twirl,Swing,Double,Rotate,Hop,EventSleep,Wake,Eat,Tumble,Pose,Pull,Pain,Float,DeepBreath,Nod,Sit,LookUp,Sink,Trip,Laying,LeapForth,Head,Cringe,LostBalance,TumbleBack,HitGround,Faint
+
+--- p141: sprite/0141/credits.txt ---
+2020-10-07 17:58:43.734340	CHUNSOFT	CUR	Unspecified	Walk,Attack,MultiStrike,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s141: sprite/0141/0000/0001/credits.txt ---
+2020-10-07 17:58:43.735338	<@!234720295292895232>	CUR	PMDCollab_1	Walk,Attack,MultiStrike,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p142: sprite/0142/credits.txt ---
+2020-10-07 17:58:43.736336	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,Hover,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s142: sprite/0142/0000/0001/credits.txt ---
+2020-10-07 17:58:43.737333	<@!200385851069300736>	CUR	PMDCollab_1	Walk,Attack,Strike,Shoot,Hover,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p143: sprite/0143/credits.txt ---
+2020-10-07 17:58:43.739327	CHUNSOFT	CUR	Unspecified	Walk,Attack,Stomp,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s143: sprite/0143/0000/0001/credits.txt ---
+2020-10-07 17:58:43.740325	<@!200385851069300736>	CUR	PMDCollab_1	Walk,Attack,Stomp,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p144: sprite/0144/credits.txt ---
+2023-05-04 17:21:45.663338	CHUNSOFT	CUR	Unspecified	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Strike,SpAttack,RearUp,Swing,Double,Rotate,Hop
+
+--- s144: sprite/0144/0000/0001/credits.txt ---
+2024-12-01 19:01:13.487945	<@!200385851069300736>	CUR	CC_BY-NC_4	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Strike,SpAttack,RearUp,Swing,Double,Rotate,Hop
+2024-12-01 23:18:41.075691	<@!356635814668664832>	CUR	CC_BY-NC_4	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,RearUp,Swing,Double,Rotate,Hop
+
+--- p145: sprite/0145/credits.txt ---
+2023-05-04 17:22:01.976723	CHUNSOFT	CUR	Unspecified	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Strike,Emit,SpAttack,Swing,Double,Rotate,Hop
+
+--- s145: sprite/0145/0000/0001/credits.txt ---
+2024-05-21 03:00:30.616328	<@!356635814668664832>	CUR	CC_BY-NC_4	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Strike,Emit,SpAttack,Swing,Double,Rotate,Hop
+
+--- p146: sprite/0146/credits.txt ---
+2023-05-04 17:21:54.081407	CHUNSOFT	CUR	Unspecified	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Strike,Swing,Double,Rotate,Hop,Hover
+
+--- s146: sprite/0146/0000/0001/credits.txt ---
+2024-12-01 20:01:10.376651	<@!356635814668664832>	CUR	CC_BY-NC_4	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Strike,Swing,Double,Rotate,Hop,Hover
+
+--- p147: sprite/0147/credits.txt ---
+2020-10-07 17:58:43.748303	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,SpAttack,RearUp,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+2024-07-18 23:05:22.804957	<@!702275233125630042>	CUR	CC_BY-NC_4	EventSleep,Wake,Tumble,Pain,Float,Laying,TumbleBack
+
+--- s147: sprite/0147/0000/0001/credits.txt ---
+2020-10-07 17:58:43.749300	<@!171030521009274881>	CUR	PMDCollab_1	Walk,Attack,Strike,Shoot,SpAttack,RearUp,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p148: sprite/0148/credits.txt ---
+2020-10-07 17:58:43.750299	CHUNSOFT	CUR	Unspecified	Walk,Attack,MultiStrike,Shoot,Ricochet,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- s148: sprite/0148/0000/0001/credits.txt ---
+2020-10-07 17:58:43.751295	<@!95650095034273792>	CUR	PMDCollab_1	Walk,Attack,MultiStrike,Shoot,Ricochet,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+
+--- p149: sprite/0149/credits.txt ---
+2020-10-07 17:58:43.752293	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,Withdraw,Emit,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+2025-11-09 03:55:24.114365	<@!268261643178344448>	CUR	CC_BY-NC_4	Special0
+2025-11-09 03:58:59.331082	<@!157796074457661440>	CUR	CC_BY-NC_4	Special0
+2025-11-09 03:59:05.496762	<@!157796074457661440>	CUR	CC_BY-NC_4	Special0
+
+--- s149: sprite/0149/0000/0001/credits.txt ---
+2025-12-05 21:12:53.686038	<@!157796074457661440>	CUR	CC_BY-NC_4	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Strike,Emit,Withdraw,Swing,Double,Rotate,Hop,Special0
+
+--- p150: sprite/0150/credits.txt ---
+2020-10-07 17:58:43.755287	CHUNSOFT	CUR	Unspecified	Attack,Charge,Double,Hop,Hover,Hurt,Idle,Punch,Rotate,Shoot,Sleep,Swing,Walk
+2022-04-14 00:56:01.712419	<@!702275233125630042>	CUR	PMDCollab_1	Attack,Charge,Cringe,DeepBreath,Double,Eat,EventSleep,Faint,Float,Head,HitGround,Hop,Hover,Hurt,Idle,Laying,LeapForth,LookUp,LostBalance,Nod,Pain,Pose,Pull,Punch,Rotate,Shoot,Sink,Sit,Sleep,Swing,Trip,Tumble,TumbleBack,Wake,Walk
+
+--- s150: sprite/0150/0000/0001/credits.txt ---
+2020-10-07 17:58:43.756282	<@!200385851069300736>	CUR	PMDCollab_1	Attack,Charge,Double,Hop,Hover,Hurt,Idle,Punch,Rotate,Shoot,Sleep,Swing,Walk
+2022-04-15 06:01:55.903048	<@!702275233125630042>	CUR	PMDCollab_1	Cringe,DeepBreath,Eat,EventSleep,Faint,Float,Head,HitGround,Laying,LeapForth,LookUp,LostBalance,Nod,Pain,Pose,Pull,Sink,Sit,Trip,Tumble,TumbleBack,Wake
+
+--- p151: sprite/0151/credits.txt ---
+2020-10-07 17:58:43.757279	CHUNSOFT	CUR	Unspecified	Walk,Attack,Strike,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+2024-07-02 16:38:18.898184	<@!702275233125630042>	CUR	CC_BY-NC_4	EventSleep,Wake,Eat,Tumble,Pose,Pull,Pain,Float,DeepBreath,Nod,Sit,LookUp,Sink,Trip,Laying,LeapForth,Head,Cringe,LostBalance,TumbleBack,HitGround,Faint
+
+--- s151: sprite/0151/0000/0001/credits.txt ---
+2020-10-07 17:58:43.758278	<@!200318546750865418>	CUR	PMDCollab_1	Walk,Attack,Strike,Shoot,Twirl,Sleep,Hurt,Idle,Swing,Double,Hop,Charge,Rotate
+2024-07-16 02:28:09.880224	<@!237286997645983744>	CUR	CC_BY-NC_4	Walk,Hurt,Swing,Double,Hop,EventSleep,Wake,Eat,Tumble,Pose,Pull,Pain,Float,DeepBreath,Nod,Sit,LookUp,Sink,Trip,Laying,LeapForth,Head,Cringe,LostBalance,TumbleBack,HitGround,Faint

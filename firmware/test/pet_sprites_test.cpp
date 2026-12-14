@@ -1,5 +1,6 @@
 #include "PetSprites.h"
 #include "PetCatalog.h"
+#include "KantoCatalog.h"
 #include <assert.h>
 #include <stdio.h>
 #include <vector>
@@ -61,12 +62,12 @@ static void corruption() {
 }
 static void realPacks() {
   unsigned actions=0, frames=0; size_t bytes=0;
-  for (const Species &s: SPECIES) {
-    assert(species(s.id)==&s && familyIndex(s.family)>=0);
-    assert(s.move_count>=1 && s.move_count<=2);
-    for(unsigned m=0;m<s.move_count;++m) assert(s.moves[m].id && s.moves[m].name);
-    if(s.next) assert(species(s.next) && species(s.next)->family==s.family);
-    char name[80]; snprintf(name,sizeof name,"assets/pokemon/p%03u.bin",s.id);
+  for (unsigned dex=1;dex<=KANTO_COUNT;++dex) for (char variant: {'p','s'}) {
+    const auto *s=kanto(dex);
+    assert(s && s->id==dex && kanto(s->family)->family==s->family);
+    assert(kantoSpecies(dex)->id==dex && !strcmp(kantoSpecies(dex)->name,s->name));
+    for(unsigned next:s->next) if(next) assert(kanto(next) && kanto(next)->family==s->family);
+    char name[80]; snprintf(name,sizeof name,"assets/pokemon/%c%03u.bin",variant,dex);
     std::ifstream input(name,std::ios::binary); assert(input.good());
     std::vector<uint8_t> b((std::istreambuf_iterator<char>(input)),std::istreambuf_iterator<char>());
     SpritePack p; SpriteFrame out; assert(p.open(b.data(),b.size()));
@@ -103,6 +104,7 @@ static void realPacks() {
     }
     assert(offset==b.size());
     assert(p.frame(255,0,out) && out.action==0);
+    assert(p.frame(1,0,out) && out.action==1);
     rejected(std::vector<uint8_t>(b.begin(),b.end()-1));
     for(unsigned trial=0;trial<64;++trial) {
       std::vector<uint8_t> mutated=b;
@@ -113,13 +115,17 @@ static void realPacks() {
     }
   }
   assert(!species(0) && !species(65535) && familyIndex(2)==-1);
+  assert(!kanto(0) && !kanto(KANTO_COUNT+1) && !kantoSpecies(65535));
+  assert(kanto(133)->next[0]==134 && kanto(133)->next[1]==135 && kanto(133)->next[2]==136);
+  for (auto kind : kanto(133)->evolution) assert(kind==EvolutionKind::Item);
+  assert(kanto(147)->rarity==1 && kanto(150)->rarity==2 && kanto(149)->rarity==255);
   assert(species(25)->evolution==EvolutionKind::Item && !strcmp(species(25)->item,"Thunder Stone"));
   assert(species(93)->evolution==EvolutionKind::Trade);
   assert(species(1)->primary==PokemonType::Grass && species(1)->secondary==PokemonType::Poison);
   assert(species(6)->primary==PokemonType::Fire && species(6)->secondary==PokemonType::Flying);
   assert(species(74)->primary==PokemonType::Rock && species(74)->secondary==PokemonType::Ground);
-  assert(actions==273 && frames==1574 && bytes==4264444);
-  printf("pet sprites: 32 packs, %u actions, %u frames, %zu bytes; corruption/truncation/fuzz passed\n",actions,frames,bytes);
+  assert(actions==2380 && frames==6100 && bytes==4707484);
+  printf("pet sprites: %u packs, %u actions, %u frames, %zu bytes; corruption/truncation/fuzz passed\n",2*KANTO_COUNT,actions,frames,bytes);
 }
 int main() {
   std::vector<uint8_t> b=minimal(); SpritePack p; SpriteFrame f;

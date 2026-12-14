@@ -21,7 +21,7 @@ using namespace vfd;
 // Items and texts
 // ---------------------------------------------------------------------------------------------------------------------
 
-enum Item : uint8_t { THEME, CLOCK, UNITS, LANG, BRIGHT, CITY, CYCLE, HOLIDAYS, NIGHT, PAGES, HELP, WIFI, ABOUT, ITEM_COUNT };
+enum Item : uint8_t { THEME, CLOCK, UNITS, LANG, BRIGHT, CITY, CYCLE, HOLIDAYS, NIGHT, PAGES, HELP, WIFI, ABOUT, ROTATION, ITEM_COUNT };
 
 struct ItemText {
   const char *en, *tr;            // in the list
@@ -42,6 +42,7 @@ static const ItemText ITEMS[ITEM_COUNT] = {
   { "HELP", "YARDIM", nullptr, nullptr },
   { "WI-FI", "WI-FI", nullptr, nullptr },
   { "ABOUT", "HAKKINDA", nullptr, nullptr },
+  { "ROTATION", "EKRAN YÖNÜ", "DISPLAY AND TOUCH ORIENTATION", "EKRAN VE DOKUNMA YÖNÜ" },
 };
 
 // The tutorial, one screen per page of it. Lines fit the panel (33 glyphs at size 2).
@@ -306,6 +307,7 @@ static void change(int dir)
     case CLOCK: apply(settings::h24() ? "h24=0\n" : "h24=1\n"); break;
     case UNITS: apply(settings::fahrenheit() ? "unit=c\n" : "unit=f\n"); break;
     case LANG: apply(settings::tr() ? "lang=en\n" : "lang=tr\n"); break;
+    case ROTATION: apply(settings::rotate180() ? "rotate180=0\n" : "rotate180=1\n"); break;
     case BRIGHT: {
       int b = board().brightness();
       if (b < 0) break;
@@ -405,6 +407,7 @@ static void drawValue()
       note = settings::fahrenheit() ? "FAHRENHEIT" : L("CELSIUS", "SANTİGRAT");
       break;
     case LANG: value = settings::tr() ? "TÜRKÇE" : "ENGLISH"; break;
+    case ROTATION: value = settings::rotate180() ? L("UPSIDE DOWN", "TERS") : L("NORMAL", "NORMAL"); break;
     case BRIGHT: {
       int b = board().brightness();
       value = b < 0 ? String("-") : String(b) + "%";

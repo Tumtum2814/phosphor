@@ -2,6 +2,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 python3 tools/generate_pet_assets.py --check
+python3 tools/kanto_assets.py
 build="${TMPDIR:-$HOME/.hermes/cache/scratch}/phosphor-pet-sprites-$$"
 mkdir -p "$build"
 trap 'rm -rf "$build"' EXIT

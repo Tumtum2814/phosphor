@@ -2,6 +2,8 @@ build/
 firmware/secrets.h
 .DS_Store
 *.bin
+!assets/pokemon/p[0-9][0-9][0-9].bin
+!assets/pokemon/s[0-9][0-9][0-9].bin
 !design/plugins/assets/p063.bin
 !design/plugins/assets/p064.bin
 !design/plugins/assets/p065.bin

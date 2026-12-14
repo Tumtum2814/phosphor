@@ -63,6 +63,7 @@ static const PageInfo PAGES[] = {
   { Mode::Lava, "lava", "LAVA LAMP", "LAV LAMBASI", true },
   { Mode::Tools, "tools", "TOOLS", "ARAÇLAR", true },
   { Mode::Play, "play", "PLAY", "OYUN", true },
+  { Mode::Pokemon, "pokemon", "POKEMON", "POKEMON", true },
   { Mode::Settings, "settings", "SETTINGS", "AYARLAR", false },
 };
 static constexpr int PAGE_COUNT = sizeof(PAGES) / sizeof(PAGES[0]);
@@ -75,6 +76,17 @@ static bool pageInRing(int i)
   return !(p.can_hide && settings::pageHidden(p.key));
 }
 static bool pageListed(const PageInfo &p) { return (p.mode != Mode::Play && p.mode != Mode::Tools) || Apps_Count(p.mode) > 0; }
+
+// Use the same pet lifecycle and save as the former Play tile.
+static void syncPokemonPage()
+{
+  static bool open = false;
+  const bool next = state.mode == Mode::Pokemon && !settings::pageHidden("pokemon");
+  if (open == next) return;
+  open = next;
+  if (open) APP_POKEMON.enter();
+  else APP_POKEMON.exit();
+}
 
 static const char *const WEEKDAYS_TR[] = { "PAZ", "PZT", "SAL", "ÇAR", "PER", "CUM", "CMT" };
 static const char *const WEEKDAYS_EN[] = { "SUN", "MON", "TUE", "WED", "THU", "FRI", "SAT" };
@@ -971,9 +983,6 @@ void Gadget_Begin(uint16_t *canvas, I2cMasterBus *bus, void (*amp)(bool))
   UpdateCheck_Begin([]() { return Radio_On(); });  // check only; waits while the radio plays
   Motion_Begin(bus);
   PetApp_Begin();
-  if (!Apps_RegisterPlugin(&APP_POKEMON, Mode::Play, APPS_PLUGIN_API_VERSION, true)) {
-    Serial.println("Pokemon plugin registration failed");
-  }
   integrations::begin();
   NetworkApps_Begin();
   if (!Apps_RegisterPlugin(&APP_SPOTIFY, Mode::Play, APPS_PLUGIN_API_VERSION, true)) {
@@ -1114,6 +1123,8 @@ void Gadget_Tick(const DateTime &now)
   }
   timerTick();
   Apps_Tick();
+  syncPokemonPage();
+  if (state.mode == Mode::Pokemon) APP_POKEMON.tick();
   Study_Tick();
   Motion_Update();
 }
@@ -1122,11 +1133,12 @@ bool Gadget_Draws(Mode m)
 {
   return m == Mode::Clock || m == Mode::Radio || m == Mode::Weather || m == Mode::Aquarium || m == Mode::Snow || m == Mode::Timer ||
          m == Mode::Fire || m == Mode::Sea || m == Mode::Study || m == Mode::Wave || m == Mode::Lava ||
-         m == Mode::Hourglass || m == Mode::Settings || m == Mode::Tools || m == Mode::Play || m == Mode::App;
+         m == Mode::Hourglass || m == Mode::Settings || m == Mode::Tools || m == Mode::Play || m == Mode::Pokemon || m == Mode::App;
 }
 
 void Gadget_Render(const DateTime &now)
 {
+  syncPokemonPage();
   switch (state.mode) {
     case Mode::Clock: drawClock(now); break;
     case Mode::Radio: drawRadio(now); break;
@@ -1153,6 +1165,7 @@ void Gadget_Render(const DateTime &now)
       else state.mode = Mode::Clock, state.dirty = true;  // /page play while no app is there
       break;
     case Mode::App: Apps_Draw(now); break;
+    case Mode::Pokemon: APP_POKEMON.draw(now); break;
     default: break;
   }
   // volume bar over the other pages while it changes (the radio page has it in its title line)
@@ -1161,7 +1174,7 @@ void Gadget_Render(const DateTime &now)
     frame(140, 62, 360, 46, DIM);
     drawVolumeBar(158, 78);
   }
-  bool full = state.mode == Mode::App && Apps_FullScreen();  // the lamp is one color all over
+  bool full = state.mode == Mode::Pokemon || (state.mode == Mode::App && Apps_FullScreen());
   if (state.mode != Mode::Hourglass && !full) theme::decorate();
   if (bannerOn() && !ringing && !full) ClockFaces_Banner(banner);  // the hourglass stands alone on black, no machine border
   if (state.mode == Mode::Radio && radio_world) RadioFaces_Border();
@@ -1193,6 +1206,7 @@ static uint32_t frameMsBase(Mode m)
     case Mode::Timer: return phase == Phase::Running || phase == Phase::Done ? 60 : 400;
     case Mode::Settings: return SettingsUi_Busy() ? 150 : 1000;
     case Mode::App: return Apps_FrameMs();
+    case Mode::Pokemon: return APP_POKEMON.frame_ms();
     default: return 0;
   }
 }
@@ -1208,6 +1222,7 @@ static void goPage(int dir)
   } while (!pageInRing(idx));
   Mode next = PAGES[idx].mode;
   state.mode = next;
+  syncPokemonPage();
   state.mode_until_ms = 0;
   state.dirty = true;
 }
@@ -1311,6 +1326,10 @@ void Gadget_Gesture(Gesture g, int x, int y)
   if (state.mode == Mode::App && Apps_Gesture(g, x, y)) {  // an open app owns taps, holds and its own swipes
     state.dirty = true;
     return;
+  }
+  if (state.mode == Mode::Pokemon && !settings::pageHidden("pokemon")) {
+    syncPokemonPage();
+    if (APP_POKEMON.gesture(g, x, y)) { state.dirty = true; return; }
   }
   switch (g) {
     case Gesture::SwipeLeft: goPage(1); return;

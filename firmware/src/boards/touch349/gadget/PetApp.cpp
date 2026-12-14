@@ -1,7 +1,10 @@
 #if defined(BOARD_TOUCH349) || defined(PET_HOST_TEST)
 #include "PetApp.h"
 #include "PetCatalog.h"
+#include "KantoCatalog.h"
 #include "PetSprites.h"
+#include "PetTime.h"
+#include "PetGames.h"
 #include "Vfd.h"
 #include "Theme.h"
 #include "ThemeFonts.h"
@@ -17,12 +20,28 @@
 
 // Ambient landscape first; the inspector and 44px controls are separate surfaces.
 namespace {
-enum View : uint8_t { Habitat, Stats, CareMenu, Families, Moves, Options, Evolution };
+enum View : uint8_t { Habitat, Stats, CareMenu, Families, Moves, Options, Evolution, Berries, Practice, Playing, GameResult, Endings, EndingConfirm, Goodbye, Dex, Medals };
+constexpr unsigned dexCount=151, dexPageSize=12;
+unsigned dexPage=0;
 pet::World saved;
 Preferences prefs;
 bool initialized=false, opened=false, dirty=false, storage=false, save_error=false, reduced=false, option_dirty=false;
 View page=Habitat;
 uint32_t last_tick=0, clock_ms=0, since_save=0, retry_ms=0;
+bool time_dirty=false;
+pet::Game game{};
+pet::Ending ending=pet::Ending::Release;
+uint32_t goodbye_ms=0;
+const char *endingName(pet::Ending kind) {
+  switch(kind) {
+    case pet::Ending::Farewell:return "FAREWELL";
+    case pet::Ending::Runaway:return "RUNAWAY";
+    default:return "RELEASE";
+  }
+}
+#ifdef PET_HOST_TEST
+DateTime host_rtc={};
+#endif
 uint32_t response_ms=0, notice_ms=0, level_ms=0, evolve_ms=0, move_ms=0, cooldown_ms=0, wander_ms=2000;
 int32_t pos=310000, target=310000; // fixed point: no fractional movement lost at high loop rates
 int food=-1;
@@ -36,18 +55,29 @@ bool assets_missing=true, transition_missing=false;
 using vfd::rect;
 using vfd::frame;
 pet::State &state() { return pet::current(saved); }
+const pet::Species *species(uint16_t id) {
+  const auto *classic=pet::species(id);
+  return classic?classic:pet::kantoSpecies(id);
+}
 int clampi(int x,int a,int b) { return x<a?a:x>b?b:x; }
 uint32_t countdown(uint32_t v,uint32_t dt) { return v>dt?v-dt:0; }
-uint32_t starterRandom() {
+uint32_t entropy() {
 #if defined(PET_HOST_TEST)
-  return uint32_t(random(0x7fffffffL)) % pet::STARTER_COUNT;
+  return uint32_t(random(0x7fffffffL));
 #else
-  // ESP32 hardware RNG; STARTER_COUNT is eight, so modulo introduces no bias.
-  return esp_random() % pet::STARTER_COUNT;
+  return esp_random();
 #endif
 }
 void notice(const char *s) { snprintf(notice_text,sizeof(notice_text),"%s",s); notice_ms=1800; }
 void changed() { dirty=true; }
+uint32_t rtcSeconds() {
+#ifdef PET_HOST_TEST
+  const DateTime t=host_rtc;
+#else
+  const DateTime t=board().now();
+#endif
+  return pet::civilSeconds(t.year,t.month,t.day,t.hour,t.minute,t.second);
+}
 uint32_t sprite_generation=0;
 void syncSprites() {
   uint32_t generation=assets::generation();
@@ -60,9 +90,10 @@ void syncSprites() {
 }
 void loadSprite(uint16_t id) {
   syncSprites();
-  if (!assets::ok() || loaded==id) return;
-  loaded=id;
-  char name[8]; snprintf(name,sizeof(name),"p%03u",unsigned(id));
+  const uint16_t key=id|(state().shiny?0x100:0);
+  if (!assets::ok() || loaded==key) return;
+  loaded=key;
+  char name[8]; snprintf(name,sizeof(name),"%c%03u",state().shiny?'s':'p',unsigned(id));
   uint32_t size=0; const uint8_t *bytes=assets::find(name,&size);
   assets_missing=!pack.open(bytes,size);
 }
@@ -72,40 +103,51 @@ void loadTransition() {
   if (!state().accepted) {
     transition.open(nullptr,0); transition_id=0; transition_missing=false; return;
   }
-  if (transition_id==state().accepted) return;
-  transition_id=state().accepted; char name[8];snprintf(name,sizeof(name),"p%03u",unsigned(transition_id));
-  uint32_t size=0; const uint8_t *bytes=transition_id?assets::find(name,&size):nullptr;
-  transition_missing=transition_id && !transition.open(bytes,size);
+  const uint16_t key=state().accepted|(state().shiny?0x100:0);
+  if (transition_id==key) return;
+  transition_id=key; char name[8];snprintf(name,sizeof(name),"%c%03u",state().shiny?'s':'p',unsigned(state().accepted));
+  uint32_t size=0; const uint8_t *bytes=assets::find(name,&size);
+  transition_missing=!transition.open(bytes,size);
 }
 void save(bool force=false) {
-  if (!dirty || (!force && (since_save<10000 || retry_ms))) return;
+  if (!dirty && !time_dirty) return;
+  if (!force && (since_save<((dirty||save_error)?10000u:300000u) || retry_ms)) return;
+  const uint32_t epoch=rtcSeconds();
+  if (epoch>saved.saved_epoch) saved.saved_epoch=epoch;
   uint8_t bytes[pet::SAVE_CAPACITY];
   size_t n=pet::encode(saved,bytes,sizeof(bytes));
   if (!storage) storage=prefs.begin("pet3",false);
   bool ok=storage && n && prefs.putBytes("world",bytes,n)==n;
   if (ok && option_dirty) { ok=prefs.putBool("reduced",reduced)==1; if(ok)option_dirty=false; }
-  if (ok) { dirty=false; save_error=false; since_save=0; }
+  if (ok) { dirty=time_dirty=false; save_error=false; since_save=retry_ms=0; }
   else { save_error=true; retry_ms=10000; }
 }
 void resetMotion() {
   page=Habitat; pos=target=310000; food=-1; pose=state().sleeping?3:0;
   response_ms=notice_ms=level_ms=move_ms=cooldown_ms=0; wander_ms=2000;
   evolve_ms=state().accepted?(reduced?250:2400):0; loaded=0; transition_id=0;
+  goodbye_ms=0;
   if(saved.stage==pet::LifeStage::Companion){loadSprite(state().species);if(state().accepted)loadTransition();}
   else {pack.open(nullptr,0);transition.open(nullptr,0);assets_missing=false;transition_missing=false;}
 }
 void enter() {
   if (!initialized) PetApp_Begin();
+  const uint32_t epoch=rtcSeconds();
+  if (epoch>saved.saved_epoch) {
+    const uint32_t gap=pet::awayMilliseconds(saved.saved_epoch,epoch);
+    if (gap) pet::advanceOffline(saved,gap);
+    saved.saved_epoch=epoch;
+    changed();save(true);
+  }
   opened=true; last_tick=millis(); resetMotion();
 }
-void leave() { save(true); opened=false; }
+void tick();
+void leave() { tick(); save(true); opened=false; }
 void afterCare(pet::Care action) {
-  uint8_t before=pet::level(state());
-  if (pet::care(state(),action)) changed();
-  if (pet::level(state())>before) { gained_level=pet::level(state()); level_ms=2400; notice("LEVEL UP!"); }
+  if (pet::care(saved,action,rtcSeconds())) changed();
 }
 void startMove(unsigned i) {
-  const auto *s=pet::species(state().species);
+  const auto *s=species(state().species);
   if (!s || i>=s->move_count) return;
   if (state().sleeping) { notice("WAKE FIRST"); return; }
   if (cooldown_ms || state().accepted) { notice("MOVE COOLING DOWN"); return; }
@@ -115,24 +157,36 @@ void startMove(unsigned i) {
 }
 void tick() {
   if (!opened) return;
-  uint32_t now=millis(),dt=now-last_tick; last_tick=now; dt=dt>100?100:dt;
-  if (!dt) return;
-  clock_ms+=dt; since_save=min(uint32_t(10000),since_save+dt); retry_ms=countdown(retry_ms,dt);
+  const uint32_t now=millis(),elapsed=now-last_tick; last_tick=now;
+  if (!elapsed) return;
+  const uint32_t dt=min(uint32_t(100),elapsed);
+  clock_ms+=dt; since_save+=min(uint32_t(300000)-since_save,elapsed); retry_ms=countdown(retry_ms,elapsed);
   response_ms=countdown(response_ms,dt); notice_ms=countdown(notice_ms,dt); level_ms=countdown(level_ms,dt);
   move_ms=countdown(move_ms,dt); cooldown_ms=countdown(cooldown_ms,dt); wander_ms=countdown(wander_ms,dt);
-  if(saved.stage!=pet::LifeStage::Companion){
+  if(page==Goodbye) {
+    goodbye_ms=countdown(goodbye_ms,elapsed);
+    if (!goodbye_ms) {
+      if(pet::end(saved,ending)){changed();resetMotion();save(true);}
+      else page=Habitat;
+    }
+  } else if(saved.stage!=pet::LifeStage::Companion){
     const pet::LifeStage before=saved.stage;const uint32_t egg_ms=saved.egg_elapsed_ms;
-    const uint8_t taps=saved.egg_taps;pet::advance(saved,dt);
-    if(before!=saved.stage||egg_ms!=saved.egg_elapsed_ms||taps!=saved.egg_taps){changed();if(saved.stage==pet::LifeStage::ChooseStarter){notice("THE EGG IS READY!");save(true);}}
+    pet::advance(saved,elapsed);
+    if(egg_ms!=saved.egg_elapsed_ms)time_dirty=true;
+    if(before!=saved.stage){changed();resetMotion();notice(saved.stage==pet::LifeStage::Companion?species(state().species)->name:"THE EGG IS READY!");save(true);}
   } else if (state().accepted) {
     evolve_ms=countdown(evolve_ms,dt);
-    if (!evolve_ms && pet::finish(state())) { changed(); loadSprite(state().species); notice(pet::species(state().species)->name); save(true); }
+    if (!evolve_ms && pet::finish(saved)) { changed(); loadSprite(state().species); notice(species(state().species)->name); save(true); }
   } else {
-    const pet::State before=state();
-    pet::advance(state(),dt);
-    if(before.elapsed_s!=state().elapsed_s || before.sub_ms!=state().sub_ms ||
-       before.care_wait_ms!=state().care_wait_ms || before.xp!=state().xp ||
-       before.sleeping!=state().sleeping || memcmp(before.needs,state().needs,sizeof(before.needs))) changed();
+    const uint8_t before=pet::level(state());
+    if(elapsed<=60000)pet::advance(saved,elapsed);
+    else pet::advanceOffline(saved,elapsed); // long system stalls are not unattended live neglect
+    time_dirty=true;
+    if (pet::level(state())>before) { gained_level=pet::level(state()); level_ms=2400; }
+    if (page==Playing) {
+      game.advance(elapsed);
+      if(game.finished){if(pet::train(saved,game.kind==pet::GameKind::Strength,game.score,rtcSeconds()))changed();page=GameResult;}
+    }
     if (state().sleeping) pose=3;
     else if (response_ms || move_ms || level_ms) { /* short local response */ }
     else {
@@ -154,7 +208,11 @@ bool gesture(Gesture g,int x,int y) {
   if (x<0||x>=640||y<0||y>=172) return false;
   if(saved.stage==pet::LifeStage::Egg){
     if(hit(x,y,220,38,200,104)){
-      if(pet::tapEgg(saved)){changed();notice(saved.stage==pet::LifeStage::ChooseStarter?"THE EGG IS READY!":"A CRACK APPEARS...");save(true);}
+      if(pet::tapEgg(saved)){
+        changed();
+        if(saved.stage==pet::LifeStage::Companion)resetMotion();
+        notice(saved.stage==pet::LifeStage::Companion?species(state().species)->name:saved.stage==pet::LifeStage::ChooseStarter?"THE EGG IS READY!":"A CRACK APPEARS...");save(true);
+      }
     }
     return true;
   }
@@ -163,22 +221,54 @@ bool gesture(Gesture g,int x,int y) {
       const int bx=14+(i%3)*204,by=38+(i/3)*42;
       if(!hit(x,y,bx,by,184,32))continue;
       const uint16_t *options=pet::starterIds();
-      const uint16_t id=i==0?options[starterRandom()]:options[i-1];
-      if(pet::chooseStarter(saved,id)){changed();resetMotion();notice(pet::species(id)->name);save(true);}
+      const uint16_t id=i==0?options[entropy()%pet::STARTER_COUNT]:options[i-1];
+      if(pet::chooseStarter(saved,id)){changed();resetMotion();notice(species(id)->name);save(true);}
       return true;
     }
     return true;
   }
   if (state().accepted) return true;
+  if(page==Goodbye)return true;
+  if(g!=Gesture::Tap && page!=Habitat)return true;
   if (page==Evolution) {
     if (hit(x,y,144,112,166)) {
-      if (pet::accept(state())) { changed(); evolve_ms=reduced?250:2400; loadTransition(); move_ms=0; target=pos; page=Habitat; save(true); }
+      if (pet::accept(saved)) { changed(); evolve_ms=reduced?250:2400; loadTransition(); move_ms=0; target=pos; page=Habitat; save(true); }
     } else if (hit(x,y,330,112,166)) { pet::defer(state()); changed(); page=Stats; save(true); }
     return true;
   }
   if (hit(x,y,596,55,44,63)) { page=page==Habitat?Stats:Habitat; return true; }
+  if(page==Dex){
+    if(hit(x,y,320,122,85) && dexPage) --dexPage;
+    else if(hit(x,y,412,122,74) && (dexPage+1)*dexPageSize<dexCount) ++dexPage;
+    else if(hit(x,y,496,122,86))page=Medals;
+    return true;
+  }
+  if(page==Medals){if(hit(x,y,496,122,86))page=Dex;return true;}
+  if(page==EndingConfirm){
+    if(hit(x,y,144,111,165) && pet::canEnd(state(),ending)){page=Goodbye;goodbye_ms=reduced?800:2400;}
+    else if(hit(x,y,330,111,165))page=Endings;
+    return true;
+  }
+  if(page==Endings){
+    const pet::Ending kinds[]={pet::Ending::Farewell,pet::Ending::Release,pet::Ending::Runaway};
+    for(unsigned i=0;i<3;++i)if(hit(x,y,22+184*i,69,168)&&pet::canEnd(state(),kinds[i])){ending=kinds[i];page=EndingConfirm;break;}
+    return true;
+  }
+  if(page==Playing){if(g==Gesture::Tap)game.tap(x,y);return true;}
+  if(page==GameResult){if(hit(x,y,220,104,180))page=Habitat;return true;}
+  if(page==Practice){
+    if(g==Gesture::Tap && (hit(x,y,22,70,260)||hit(x,y,310,70,260))){game.start(x<310?pet::GameKind::Agility:pet::GameKind::Strength);page=Playing;}
+    return true;
+  }
+  if(page==Berries){
+    const pet::Care choices[]={pet::Care::BerryA,pet::Care::BerryB,pet::Care::BerryC,pet::Care::Candy};
+    for(unsigned i=0;i<4;++i)if(hit(x,y,22+i*140,70,130)){
+      afterCare(choices[i]);notice(i==3?"CANDY!":"YUM");pose=4;target=pos;food=-1;response_ms=2000;page=Habitat;break;
+    }
+    return true;
+  }
   if (page==Stats) {
-    if (hit(x,y,20,44,192) && pet::pending(state())) page=Evolution;
+    if (hit(x,y,20,44,192) && pet::offer(state())) page=Evolution;
     else if (hit(x,y,224,116,84)) page=CareMenu;
     else if (hit(x,y,316,116,84)) page=Families;
     else if (hit(x,y,408,116,84)) page=Moves;
@@ -187,16 +277,18 @@ bool gesture(Gesture g,int x,int y) {
   }
   if (page==CareMenu) {
     const pet::Care actions[]={pet::Care::Feed,pet::Care::Play,pet::Care::Sleep,pet::Care::Clean};
-    const char *labels[]={"YUM","HAPPY","RESTING","SPARKLING"};
     for(int i=0;i<4;i++) if(hit(x,y,22+i*140,70,130)) {
       if (i!=2 && state().sleeping) { notice("WAKE FIRST"); return true; }
-      afterCare(actions[i]); notice(i==2&&!state().sleeping?"AWAKE":labels[i]);
-      pose=i==0?4:i==2&&state().sleeping?3:i==1?7:9;
+      if(i==0){page=Berries;return true;}
+      if(i==1){page=Practice;return true;}
+      afterCare(actions[i]); notice(i==3?"SPARKLING":state().sleeping?"RESTING":"AWAKE");
+      pose=state().sleeping?3:9;
       target=pos; food=-1; response_ms=2000; page=Habitat; return true;
     }
     return true;
   }
   if (page==Families) {
+    if(hit(x,y,18+3*151,123,140,34) && pet::selectTouring(saved)){changed();resetMotion();save(true);return true;}
     for(unsigned i=0;i<pet::FAMILY_COUNT;i++) if(hit(x,y,18+(i%4)*151,43+(i/4)*40,140,34)) {
       save(true);
       if (pet::selectFamily(saved,pet::FAMILY_IDS[i])) { changed(); resetMotion(); save(true); }
@@ -211,7 +303,12 @@ bool gesture(Gesture g,int x,int y) {
   if (page==Options) {
     if(hit(x,y,22,68,260)) { reduced=!reduced; option_dirty=true; changed(); }
     if(hit(x,y,310,68,260)) { save(true); notice(save_error?"SAVE FAILED / RETRY":"PROGRESS SAVED"); }
+    if(hit(x,y,22,118,260)) page=Endings;
+    else if(hit(x,y,310,118,260)){dexPage=0;page=Dex;}
     return true;
+  }
+  if (g==Gesture::LongPress && abs(x-int(pos/1000))<75 && y>=40&&y<142 && pet::canEnd(state(),pet::Ending::Release)) {
+    ending=pet::Ending::Release;page=EndingConfirm;return true;
   }
   if (state().sleeping) { notice("RESTING"); return true; }
   if (abs(x-int(pos/1000))<75 && y>=40&&y<142) {
@@ -299,7 +396,7 @@ void landscape() {
     {0x183a66,0x355b87,0x567e97,0x86a6ad,0x244f41,0x396448,0x729753,0xd7bd77},
     {0x181a50,0x383878,0x7060a0,0xb090b0,0x283c20,0x405c28,0x5c8030,0xb8b060}};
   uint16_t e[8]; for(int i=0;i<8;i++)e[i]=rgb(colors[theme::current()][i]);
-  const pet::Species *sp=pet::species(state().species);
+  const pet::Species *sp=species(state().species);
   if(hasType(*sp,pet::PokemonType::Water)){e[1]=rgb(0x204956);e[2]=rgb(0x396c79);e[4]=rgb(0x244a49);e[6]=rgb(0x7da9a1);}
   if(hasType(*sp,pet::PokemonType::Ghost)){e[0]=rgb(theme::current()==theme::VFD?0x080d19:0x24243c);e[1]=rgb(0x303447);e[2]=rgb(0x4d5265);e[4]=rgb(0x303d3c);e[6]=rgb(0x768383);}
   if(hasType(*sp,pet::PokemonType::Electric)){e[3]=rgb(0xb8b88b);e[7]=rgb(0xd4c381);}
@@ -318,6 +415,10 @@ void landscape() {
   typeDecor(sp->primary,e,false);
   if(sp->secondary!=pet::PokemonType::None)typeDecor(sp->secondary,e,true);
   props(e);
+  for(unsigned i=0;i<state().poops && i<3;++i){
+    const int x=190+int(i)*115;const auto dirt=rgb(0x9b6743);
+    rect(x,155,20,5,dirt);rect(x+3,151,14,4,dirt);rect(x+7,148,6,3,dirt);
+  }
 }
 void creature(int x,int ground,uint8_t action,int maxScale=3,bool evolved=false) {
   loadSprite(state().species);
@@ -360,7 +461,8 @@ void clockOverlay(const DateTime &now){
 }
 void eggScreen(){
   vfd::clear();
-  text("A NEW EGG",22,12,vfd::HOT);
+  const char *tier[]={"COMMON EGG","RARE EGG","LEGENDARY EGG"};
+  text(saved.egg_target?tier[saved.egg_rarity]:"A NEW EGG",22,12,vfd::HOT);
   const int cx=320,cy=89;
   // A hand-built VFD egg silhouette; widening bottom bands expose three saved crack stages.
   for(int dy=-34;dy<=34;dy+=2){
@@ -386,13 +488,15 @@ void starterScreen(){
   }
 }
 void stats() {
-  vfd::clear(); const auto *s=pet::species(state().species);
-  text(s->name,22,10,vfd::LIT); char buf[64];snprintf(buf,sizeof(buf),"LV %u / XP %u",pet::level(state()),state().xp);text(buf,24,26,vfd::LIT);
-  creature(115,154,pose,pet::pending(state())?2:3);
-  if(pet::pending(state()))button("EVOLVE >",20,44,192,vfd::HOT);
+  vfd::clear(); const auto *s=species(state().species);
+  char buf[80];snprintf(buf,sizeof(buf),"%s%s",state().shiny?"SHINY ":"",s->name);text(buf,22,10,state().shiny?vfd::HOT:vfd::LIT);
+  snprintf(buf,sizeof(buf),"LV %u / AGE %lu H",unsigned(pet::level(state())),static_cast<unsigned long>(state().elapsed_s/3600));text(buf,24,26,vfd::LIT);
+  creature(115,154,pose,pet::offer(state())?2:3);
+  if(pet::offer(state()))button("EVOLVE >",20,44,192,vfd::HOT);
   const char *names[]={"FOOD","JOY","ENERGY","HYGIENE"};
   for(int i=0;i<4;i++){int y=17+i*22; text(names[i],232,y,vfd::LIT);rect(330,y,210,8,vfd::GHOST);rect(330,y,state().needs[i]*210/100,8,state().needs[i]<50?vfd::HOT:vfd::LIT);snprintf(buf,sizeof(buf),"%u",state().needs[i]);text(buf,548,y,vfd::LIT);}
-  text(save_error?"! SAVE FAILED / RETRY IN OPTIONS":assets_missing?"POKEMON ASSETS MISSING":"ACTIVE TIME ONLY / NO OFFLINE DECAY",224,104,save_error||assets_missing?vfd::HOT:vfd::DIM);
+  snprintf(buf,sizeof(buf),"BOND %u  WT %u  SLIPS %u  STR %u  SPD %u",unsigned(state().bond),unsigned(state().weight),unsigned(state().care_mistakes),unsigned(state().strength),unsigned(state().speed));
+  text(save_error?"! SAVE FAILED / RETRY IN OPTIONS":assets_missing?"POKEMON ASSETS MISSING":buf,224,104,save_error||assets_missing?vfd::HOT:vfd::DIM);
   button("CARE",224,116,84,vfd::LIT);button("FAMILY",316,116,84,vfd::LIT);button("MOVES",408,116,84,vfd::LIT);button("OPTIONS",500,116,84,vfd::LIT);
 }
 void draw(const DateTime &now) {
@@ -402,17 +506,71 @@ void draw(const DateTime &now) {
   if(saved.stage==pet::LifeStage::Egg)eggScreen();
   else if(saved.stage==pet::LifeStage::ChooseStarter)starterScreen();
   else if(page==Stats)stats();
-  else if(page==CareMenu){vfd::clear();text("CARE / TOUCH AN ACTION",22,18,vfd::HOT);const char *labels[]={"FEED","PLAY",state().sleeping?"WAKE":"SLEEP","CLEAN"};for(int i=0;i<4;i++)button(labels[i],22+i*140,70,130,vfd::LIT);text("ONLY MEANINGFUL CARE EARNS XP / COOLDOWN APPLIES",22,140,vfd::DIM);}
-  else if(page==Families){vfd::clear();text("CHOOSE A FAMILY / EACH HAS ITS OWN PROGRESS",20,17,vfd::HOT);for(unsigned i=0;i<pet::FAMILY_COUNT;i++){const auto *s=pet::species(pet::FAMILY_IDS[i]);int x=18+(i%4)*151,y=43+(i/4)*40;frame(x,y,140,34,s->family==pet::species(state().species)->family?vfd::HOT:vfd::LIT);text(s->name,x+(140-vfd::textWidth(s->name,1))/2,y+13,s->family==pet::species(state().species)->family?vfd::HOT:vfd::LIT);}}
-  else if(page==Moves){vfd::clear();text(pet::species(state().species)->name,22,14,vfd::HOT);text("VISUAL PLAY ONLY / NO BATTLE OR XP / 5S COOLDOWN",22,32,vfd::DIM);const auto *s=pet::species(state().species);for(unsigned i=0;i<s->move_count;i++)button(s->moves[i].name,22+i*280,66,264,vfd::LIT);}
-  else if(page==Options){vfd::clear();text("OPTIONS / SWIPE LEFT OR RIGHT TO EXIT APP",22,18,vfd::HOT);button(reduced?"MOTION: REDUCED":"MOTION: NORMAL",22,68,260,vfd::LIT);button("RETRY / SAVE NOW",310,68,260,vfd::LIT);text(save_error?"! NVS SAVE FAILED / PROGRESS STILL IN MEMORY":"SAVE EVERY 10S / ON EXIT / FAMILY / EVOLUTION",22,132,save_error?vfd::HOT:vfd::DIM);}
+  else if(page==CareMenu){vfd::clear();text("CARE / TOUCH AN ACTION",22,18,vfd::HOT);const char *labels[]={"FEED","PLAY / TRAIN",state().sleeping?"WAKE":"SLEEP","BATH"};for(int i=0;i<4;i++)button(labels[i],22+i*140,70,130,vfd::LIT);text("NEEDS CHANGE EVERY MINUTE / ONE LEVEL PER HOUR",22,140,vfd::DIM);}
+  else if(page==Berries){vfd::clear();text("FEED / FIND YOUR POKEMON'S FAVORITE",22,18,vfd::HOT);const char *labels[]={"RED BERRY","BLUE BERRY","GOLD BERRY","CANDY"};for(int i=0;i<4;i++)button(labels[i],22+i*140,70,130,i==3?vfd::HOT:vfd::LIT);text("BERRIES FILL FOOD / CANDY LIFTS JOY BUT ADDS WEIGHT",22,140,vfd::DIM);}
+  else if(page==Practice){vfd::clear();text("PLAY / TRAIN",22,18,vfd::HOT);button("TIMING GAME",22,70,260,vfd::LIT);button("STRENGTH BAG",310,70,260,vfd::LIT);text("PLAY TRAINS SPEED / THE BAG TRAINS STRENGTH",22,140,vfd::DIM);}
+  else if(page==Playing || page==GameResult){
+    vfd::clear();const bool strength=game.kind==pet::GameKind::Strength;
+    text(strength?"STRENGTH BAG":"TIMING GAME",22,15,vfd::HOT);
+    char b[48];snprintf(b,sizeof(b),"SCORE %u  /  %lu S",unsigned(game.score),static_cast<unsigned long>((game.remainingMs()+999)/1000));text(b,225,15,vfd::LIT);
+    if(page==GameResult){text("SESSION COMPLETE",220,76,vfd::HOT);button("BACK TO HABITAT",220,104,180,vfd::LIT);}
+    else {const int x=game.targetX(),y=game.targetY();frame(x-20,y-17,40,34,vfd::HOT);rect(x-13,y-11,26,22,vfd::DIM);rect(x-5,y-5,10,10,vfd::LIT);}
+  }
+  else if(page==Endings){
+    vfd::clear();text("LIFECYCLE / ENDINGS NEVER HAPPEN BY THEMSELVES",22,18,vfd::HOT);
+    const pet::Ending kinds[]={pet::Ending::Farewell,pet::Ending::Release,pet::Ending::Runaway};
+    for(unsigned i=0;i<3;++i)button(endingName(kinds[i]),22+184*i,69,168,pet::canEnd(state(),kinds[i])?vfd::HOT:vfd::DIM);
+    text("AN ENDING STARTS A NEW EGG FOR THIS FAMILY SLOT",22,140,vfd::DIM);
+  }
+  else if(page==EndingConfirm || page==Goodbye){
+    landscape();rect(108,31,423,128,vfd::BG);frame(108,31,423,128,vfd::DIM);
+    text(endingName(ending),144,50,vfd::HOT);
+    text(page==Goodbye?"SEE YOU AGAIN, FRIEND.":"THIS PET WILL LEAVE. START A NEW EGG?",144,77,vfd::LIT);
+    if(page==EndingConfirm){button("WITNESS",144,111,165,vfd::HOT);button("STAY",330,111,165,vfd::LIT);}
+  }
+  else if(page==Families){
+    vfd::clear();text("CHOOSE A FAMILY / EACH HAS ITS OWN PROGRESS",20,17,vfd::HOT);
+    for(unsigned i=0;i<=pet::FAMILY_COUNT;++i){
+      const bool touring=i==pet::FAMILY_COUNT;
+      if(touring&&!saved.touring.species)continue;
+      const char *label=touring?"TOURING PET":species(pet::FAMILY_IDS[i])->name;
+      const int x=18+(i%4)*151,y=43+(i/4)*40;
+      const auto ink=i==saved.active?vfd::HOT:vfd::LIT;
+      frame(x,y,140,34,ink);text(label,x+(140-vfd::textWidth(label,1))/2,y+13,ink);
+    }
+  }
+  else if(page==Moves){vfd::clear();const auto *s=species(state().species);text(s->name,22,14,vfd::HOT);text(s->move_count?"VISUAL PLAY ONLY / NO BATTLE OR XP / 5S COOLDOWN":"NO HABITAT MOVES FOR THIS SPECIES",22,32,vfd::DIM);for(unsigned i=0;i<s->move_count;i++)button(s->moves[i].name,22+i*280,66,264,vfd::LIT);}
+  else if(page==Options){vfd::clear();text("OPTIONS / SWIPE LEFT OR RIGHT TO EXIT APP",22,18,vfd::HOT);button(reduced?"MOTION: REDUCED":"MOTION: NORMAL",22,68,260,vfd::LIT);button("RETRY / SAVE NOW",310,68,260,vfd::LIT);button("LIFECYCLE / ENDINGS",22,118,260,vfd::LIT);button("POKEDEX / MEDALS",310,118,260,vfd::LIT);if(save_error)text("! NVS SAVE FAILED",310,42,vfd::HOT);}
+  else if(page==Dex){
+    vfd::clear();text("KANTO POKEDEX",22,14,vfd::HOT);
+    char summary[48];snprintf(summary,sizeof(summary),"%u/151 SEEN   %u/151 SHINY",unsigned(pet::registeredCount(saved)),unsigned(pet::registeredCount(saved,true)));text(summary,194,14,vfd::LIT);
+    for(unsigned i=0;i<dexPageSize && dexPage*dexPageSize+i<dexCount;++i){
+      const unsigned id=dexPage*dexPageSize+i+1;
+      const int x=22+(i%4)*143,y=47+(i/4)*23;
+      char b[28];const bool shiny=pet::registered(saved,id,true),seen=pet::registered(saved,id);
+      snprintf(b,sizeof(b),"%03u %s%s",id,seen?species(id)->name:"---",shiny?"*":"");text(b,x,y,shiny?vfd::HOT:seen?vfd::LIT:vfd::DIM);
+    }
+    button("PREV",320,122,85,vfd::LIT);button("NEXT",412,122,74,vfd::LIT);button("MEDALS",496,122,86,vfd::LIT);
+  }
+  else if(page==Medals){
+    vfd::clear();text("CARE RECORD",22,14,vfd::HOT);
+    char b[80];snprintf(b,sizeof(b),"STREAK %u / BEST %u / MILESTONE %u / TOTAL MEDALS %u",unsigned(saved.streak),unsigned(saved.best_streak),unsigned(pet::streakMilestone(saved)),unsigned(saved.medal_total));text(b,22,34,vfd::LIT);
+    const char *labels[]={"LEVEL 10","LEVEL 25","LEVEL 50","FAVORITE BERRY","7-DAY STREAK","MAX BOND","FINAL FORM","FIT"};
+    for(unsigned i=0;i<8;++i){const bool earned=state().medals&(1u<<i);const int x=22+(i%4)*143,y=60+(i/4)*21;snprintf(b,sizeof(b),"%c %s",earned?'+':'-',labels[i]);text(b,x,y,earned?vfd::HOT:vfd::DIM);}
+    snprintf(b,sizeof(b),"GENES %u/%u/%u%%   ATK %u DEF %u SPD %u",unsigned(state().genes[0]),unsigned(state().genes[1]),unsigned(state().genes[2]),unsigned(pet::battleStat(state(),0)),unsigned(pet::battleStat(state(),1)),unsigned(pet::battleStat(state(),2)));text(b,22,107,vfd::LIT);
+    button("POKEDEX",496,122,86,vfd::LIT);
+  }
   else {
     landscape();
     if(page==Evolution){
       rect(116,10,408,152,vfd::BG);frame(116,10,408,152,vfd::DIM);text("READY TO EVOLVE?",142,23,vfd::HOT);
-      char b[64]; auto *s=pet::species(state().species);auto *next=pet::species(pet::pending(state()));snprintf(b,sizeof(b),"%s > %s",s->name,next?next->name:"?");text(b,142,43,vfd::LIT);
+      char b[64]; const auto *s=species(state().species);const uint16_t nextId=pet::pending(saved);const auto *next=species(nextId);snprintf(b,sizeof(b),"%s > %s",s->name,next?next->name:"?");text(b,142,43,vfd::LIT);
       text("YOUR CHOICE. NO CHANGE UNTIL YOU TAP.",142,63,vfd::DIM);text("LATER KEEPS YOUR CURRENT POKEMON.",142,83,vfd::DIM);
-      text(s->evolution==pet::EvolutionKind::Item?"USE THUNDER STONE":s->evolution==pet::EvolutionKind::Trade?"SIMULATED TRADE / NOT NETWORK":"WITNESS EVOLUTION",142,98,vfd::HOT);
+      const auto *entry=pet::kanto(s->id);
+      auto method=pet::EvolutionKind::None;
+      for(unsigned i=0;i<3;++i)if(nextId&&entry->next[i]==nextId)method=entry->evolution[i];
+      const char *stone=s->id==25||nextId==135?"USE THUNDER STONE":nextId==134?"USE WATER STONE":nextId==136?"USE FIRE STONE":"USE EVOLUTION STONE";
+      text(method==pet::EvolutionKind::Item?stone:method==pet::EvolutionKind::Trade?"SIMULATED TRADE / NOT NETWORK":"WITNESS EVOLUTION",142,98,vfd::HOT);
       button("WITNESS",144,112,166,vfd::HOT);button("LATER",330,112,166,vfd::LIT);
     } else {
       rect(pos/1000-21,148,42,3,vfd::BG);
@@ -432,13 +590,16 @@ uint32_t frameMs(){return reduced?100:50;}
 
 void PetApp_Begin() {
   saved=pet::freshWorld(); storage=prefs.begin("pet3",false); save_error=!storage;
-  if(storage){uint8_t bytes[pet::SAVE_CAPACITY];size_t n=prefs.getBytesLength("world");if(n){if(n<=sizeof(bytes)&&prefs.getBytes("world",bytes,n)==n&&pet::decode(bytes,n,saved)){}else save_error=true;}}
+  bool restored=false;
+  if(storage){uint8_t bytes[pet::SAVE_CAPACITY];size_t n=prefs.getBytesLength("world");if(n){restored=n<=sizeof(bytes)&&prefs.getBytes("world",bytes,n)==n&&pet::decode(bytes,n,saved);if(!restored)save_error=true;}}
+  if(!restored)pet::seed(saved,entropy());
   reduced=storage&&prefs.getBool("reduced",false); option_dirty=false;
-  initialized=true; dirty=false; since_save=retry_ms=clock_ms=0; opened=false; resetMotion();
+  initialized=true; dirty=time_dirty=false; since_save=retry_ms=clock_ms=0; opened=false; resetMotion();
 }
 const App APP_POKEMON={"pokemon","POKEMON","POKEMON",icon,false,true,enter,leave,draw,gesture,tick,frameMs,nullptr,nullptr,nullptr};
 #ifdef PET_HOST_TEST
 namespace pet_host {
+void setRtc(const DateTime &t){host_rtc=t;}
 pet::World &world(){return saved;} int view(){return page;} int x(){return pos/1000;} int snack(){return food;}
 bool missing(){return assets_missing;} bool saveError(){return save_error;} uint32_t moveRemaining(){return move_ms;}
 void reset(){initialized=false;loaded=0;reduced=false;PetApp_Begin();}

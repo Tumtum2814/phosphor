@@ -35,9 +35,10 @@ VERSION="${PHOSPHOR_VERSION:-$(git describe --tags --always 2>/dev/null || echo 
 
 command -v arduino-cli >/dev/null || { echo "arduino-cli not found: https://arduino.github.io/arduino-cli/"; exit 1; }
 
-# Validate/generate the pet catalog and separate sprite resource pack inputs.
-# The generator checks the pinned source assets; artwork remains separately licensed.
-python3 tools/generate_pet_assets.py
+# Check legacy metadata and the separate Kanto resource inputs offline.
+# Artwork remains separately licensed.
+python3 tools/generate_pet_assets.py --check
+python3 tools/kanto_assets.py
 
 arduino-cli lib install "U8g2@${U8G2_VERSION}" "WiFiManager@${WIFIMANAGER_VERSION}" "SensorLib@${SENSORLIB_VERSION}" "ArduinoJson@${ARDUINOJSON_VERSION}"
 
@@ -62,6 +63,7 @@ else
     0x10000 "$BUILD/$SKETCH.ino.bin"
 fi
 python3 tools/pack_assets.py assets "$BUILD/assets.bin" "$VERSION"
+python3 tools/verify_pet_pack.py "$BUILD/assets.bin"
 echo "Version: $VERSION"
 echo "Built: $BUILD/$SKETCH.ino.bin (app), $BUILD/phosphor-full.bin (full flash image, write at 0x0),"
 echo "       $BUILD/assets.bin (asset pack, write at $ASSETS_OFFSET)"

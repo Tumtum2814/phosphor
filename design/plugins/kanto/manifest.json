@@ -1,0 +1,5646 @@
+{
+  "tamapoke": "5f377ea62b44abd727bff897b42f837de06c41b7",
+  "spritecollab": "939768a8b2b7576c22434c8fdccc88749e1e5b5e",
+  "pokeapi": "5787c890a4d0650e4c624bf1d17e5e7286b4500c",
+  "catalog": [
+    {
+      "id": 1,
+      "name": "Bulbasaur",
+      "family": 1,
+      "types": [
+        "Grass",
+        "Poison"
+      ],
+      "edges": [
+        [
+          2,
+          "Level",
+          16,
+          ""
+        ]
+      ],
+      "rarity": 0,
+      "stats": [
+        49,
+        49,
+        45
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Ivysaur",
+      "family": 1,
+      "types": [
+        "Grass",
+        "Poison"
+      ],
+      "edges": [
+        [
+          3,
+          "Level",
+          32,
+          ""
+        ]
+      ],
+      "rarity": 255,
+      "stats": [
+        62,
+        63,
+        60
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Venusaur",
+      "family": 1,
+      "types": [
+        "Grass",
+        "Poison"
+      ],
+      "edges": [],
+      "rarity": 255,
+      "stats": [
+        82,
+        83,
+        80
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Charmander",
+      "family": 4,
+      "types": [
+        "Fire",
+        "None"
+      ],
+      "edges": [
+        [
+          5,
+          "Level",
+          16,
+          ""
+        ]
+      ],
+      "rarity": 0,
+      "stats": [
+        52,
+        43,
+        65
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Charmeleon",
+      "family": 4,
+      "types": [
+        "Fire",
+        "None"
+      ],
+      "edges": [
+        [
+          6,
+          "Level",
+          36,
+          ""
+        ]
+      ],
+      "rarity": 255,
+      "stats": [
+        64,
+        58,
+        80
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Charizard",
+      "family": 4,
+      "types": [
+        "Fire",
+        "Flying"
+      ],
+      "edges": [],
+      "rarity": 255,
+      "stats": [
+        84,
+        78,
+        100
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Squirtle",
+      "family": 7,
+      "types": [
+        "Water",
+        "None"
+      ],
+      "edges": [
+        [
+          8,
+          "Level",
+          16,
+          ""
+        ]
+      ],
+      "rarity": 0,
+      "stats": [
+        48,
+        65,
+        43
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Wartortle",
+      "family": 7,
+      "types": [
+        "Water",
+        "None"
+      ],
+      "edges": [
+        [
+          9,
+          "Level",
+          36,
+          ""
+        ]
+      ],
+      "rarity": 255,
+      "stats": [
+        63,
+        80,
+        58
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Blastoise",
+      "family": 7,
+      "types": [
+        "Water",
+        "None"
+      ],
+      "edges": [],
+      "rarity": 255,
+      "stats": [
+        83,
+        100,
+        78
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Caterpie",
+      "family": 10,
+      "types": [
+        "Bug",
+        "None"
+      ],
+      "edges": [
+        [
+          11,
+          "Level",
+          7,
+          ""
+        ]
+      ],
+      "rarity": 0,
+      "stats": [
+        30,
+        35,
+        45
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Metapod",
+      "family": 10,
+      "types": [
+        "Bug",
+        "None"
+      ],
+      "edges": [
+        [
+          12,
+          "Level",
+          10,
+          ""
+        ]
+      ],
+      "rarity": 255,
+      "stats": [
+        20,
+        55,
+        30
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Butterfree",
+      "family": 10,
+      "types": [
+        "Bug",
+        "Flying"
+      ],
+      "edges": [],
+      "rarity": 255,
+      "stats": [
+        45,
+        50,
+        70
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Weedle",
+      "family": 13,
+      "types": [
+        "Bug",
+        "Poison"
+      ],
+      "edges": [
+        [
+          14,
+          "Level",
+          7,
+          ""
+        ]
+      ],
+      "rarity": 0,
+      "stats": [
+        35,
+        30,
+        50
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Kakuna",
+      "family": 13,
+      "types": [
+        "Bug",
+        "Poison"
+      ],
+      "edges": [
+        [
+          15,
+          "Level",
+          10,
+          ""
+        ]
+      ],
+      "rarity": 255,
+      "stats": [
+        25,
+        50,
+        35
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Beedrill",
+      "family": 13,
+      "types": [
+        "Bug",
+        "Poison"
+      ],
+      "edges": [],
+      "rarity": 255,
+      "stats": [
+        90,
+        40,
+        75
+      ]
+    },
+    {
+      "id": 16,
+      "name": "Pidgey",
+      "family": 16,
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "edges": [
+        [
+          17,
+          "Level",
+          18,
+          ""
+        ]
+      ],
+      "rarity": 0,
+      "stats": [
+        45,
+        40,
+        56
+      ]
+    },
+    {
+      "id": 17,
+      "name": "Pidgeotto",
+      "family": 16,
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "edges": [
+        [
+          18,
+          "Level",
+          36,
+          ""
+        ]
+      ],
+      "rarity": 255,
+      "stats": [
+        60,
+        55,
+        71
+      ]
+    },
+    {
+      "id": 18,
+      "name": "Pidgeot",
+      "family": 16,
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "edges": [],
+      "rarity": 255,
+      "stats": [
+        80,
+        75,
+        101
+      ]
+    },
+    {
+      "id": 19,
+      "name": "Rattata",
+      "family": 19,
+      "types": [
+        "Normal",
+        "None"
+      ],
+      "edges": [
+        [
+          20,
+          "Level",
+          20,
+          ""
+        ]
+      ],
+      "rarity": 0,
+      "stats": [
+        56,
+        35,
+        72
+      ]
+    },
+    {
+      "id": 20,
+      "name": "Raticate",
+      "family": 19,
+      "types": [
+        "Normal",
+        "None"
+      ],
+      "edges": [],
+      "rarity": 255,
+      "stats": [
+        81,
+        60,
+        97
+      ]
+    },
+    {
+      "id": 21,
+      "name": "Spearow",
+      "family": 21,
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "edges": [
+        [
+          22,
+          "Level",
+          20,
+          ""
+        ]
+      ],
+      "rarity": 0,
+      "stats": [
+        60,
+        30,
+        70
+      ]
+    },
+    {
+      "id": 22,
+      "name": "Fearow",
+      "family": 21,
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "edges": [],
+      "rarity": 255,
+      "stats": [
+        90,
+        65,
+        100
+      ]
+    },
+    {
+      "id": 23,
+      "name": "Ekans",
+      "family": 23,
+      "types": [
+        "Poison",
+        "None"
+      ],
+      "edges": [
+        [
+          24,
+          "Level",
+          22,
+          ""
+        ]
+      ],
+      "rarity": 0,
+      "stats": [
+        60,
+        44,
+        55
+      ]
+    },
+    {
+      "id": 24,
+      "name": "Arbok",
+      "family": 23,
+      "types": [
+        "Poison",
+        "None"
+      ],
+      "edges": [],
+      "rarity": 255,
+      "stats": [
+        95,
+        69,
+        80
+      ]
+    },
+    {
+      "id": 25,
+      "name": "Pikachu",
+      "family": 25,
+      "types": [
+        "Electric",
+        "None"
+      ],
+      "edges": [
+        [
+          26,
+          "Item",
+          0,
+          "Thunder Stone"
+        ]
+      ],
+      "rarity": 0,
+      "stats": [
+        55,
+        40,
+        90
+      ]
+    },
+    {
+      "id": 26,
+      "name": "Raichu",
+      "family": 25,
+      "types": [
+        "Electric",
+        "None"
+      ],
+      "edges": [],
+      "rarity": 255,
+      "stats": [
+        90,
+        55,
+        110
+      ]
+    },
+    {
+      "id": 27,
+      "name": "Sandshrew",
+      "family": 27,
+      "types": [
+        "Ground",
+        "None"
+      ],
+      "edges": [
+        [
+          28,
+          "Level",
+          22,
+          ""
+        ]
+      ],
+      "rarity": 0,
+      "stats": [
+        75,
+        85,
+        40
+      ]
+    },
+    {
+      "id": 28,
+      "name": "Sandslash",
+      "family": 27,
+      "types": [
+        "Ground",
+        "None"
+      ],
+      "edges": [],
+      "rarity": 255,
+      "stats": [
+        100,
+        110,
+        65
+      ]
+    },
+    {
+      "id": 29,
+      "name": "Nidoran♀",
+      "family": 29,
+      "types": [
+        "Poison",
+        "None"
+      ],
+      "edges": [
+        [
+          30,
+          "Level",
+          16,
+          ""
+        ]
+      ],
+      "rarity": 0,
+      "stats": [
+        47,
+        52,
+        41
+      ]
+    },
+    {
+      "id": 30,
+      "name": "Nidorina",
+      "family": 29,
+      "types": [
+        "Poison",
+        "None"
+      ],
+      "edges": [
+        [
+          31,
+          "Item",
+          0,
+          "Moon Stone"
+        ]
+      ],
+      "rarity": 255,
+      "stats": [
+        62,
+        67,
+        56
+      ]
+    },
+    {
+      "id": 31,
+      "name": "Nidoqueen",
+      "family": 29,
+      "types": [
+        "Poison",
+        "Ground"
+      ],
+      "edges": [],
+      "rarity": 255,
+      "stats": [
+        92,
+        87,
+        76
+      ]
+    },
+    {
+      "id": 32,
+      "name": "Nidoran♂",
+      "family": 32,
+      "types": [
+        "Poison",
+        "None"
+      ],
+      "edges": [
+        [
+          33,
+          "Level",
+          16,
+          ""
+        ]
+      ],
+      "rarity": 0,
+      "stats": [
+        57,
+        40,
+        50
+      ]
+    },
+    {
+      "id": 33,
+      "name": "Nidorino",
+      "family": 32,
+      "types": [
+        "Poison",
+        "None"
+      ],
+      "edges": [
+        [
+          34,
+          "Item",
+          0,
+          "Moon Stone"
+        ]
+      ],
+      "rarity": 255,
+      "stats": [
+        72,
+        57,
+        65
+      ]
+    },
+    {
+      "id": 34,
+      "name": "Nidoking",
+      "family": 32,
+      "types": [
+        "Poison",
+        "Ground"
+      ],
+      "edges": [],
+      "rarity": 255,
+      "stats": [
+        102,
+        77,
+        85
+      ]
+    },
+    {
+      "id": 35,
+      "name": "Clefairy",
+      "family": 35,
+      "types": [
+        "Fairy",
+        "None"
+      ],
+      "edges": [
+        [
+          36,
+          "Item",
+          0,
+          "Moon Stone"
+        ]
+      ],
+      "rarity": 0,
+      "stats": [
+        45,
+        48,
+        35
+      ]
+    },
+    {
+      "id": 36,
+      "name": "Clefable",
+      "family": 35,
+      "types": [
+        "Fairy",
+        "None"
+      ],
+      "edges": [],
+      "rarity": 255,
+      "stats": [
+        70,
+        73,
+        60
+      ]
+    },
+    {
+      "id": 37,
+      "name": "Vulpix",
+      "family": 37,
+      "types": [
+        "Fire",
+        "None"
+      ],
+      "edges": [
+        [
+          38,
+          "Item",
+          0,
+          "Fire Stone"
+        ]
+      ],
+      "rarity": 0,
+      "stats": [
+        41,
+        40,
+        65
+      ]
+    },
+    {
+      "id": 38,
+      "name": "Ninetales",
+      "family": 37,
+      "types": [
+        "Fire",
+        "None"
+      ],
+      "edges": [],
+      "rarity": 255,
+      "stats": [
+        76,
+        75,
+        100
+      ]
+    },
+    {
+      "id": 39,
+      "name": "Jigglypuff",
+      "family": 39,
+      "types": [
+        "Normal",
+        "Fairy"
+      ],
+      "edges": [
+        [
+          40,
+          "Item",
+          0,
+          "Moon Stone"
+        ]
+      ],
+      "rarity": 0,
+      "stats": [
+        45,
+        20,
+        20
+      ]
+    },
+    {
+      "id": 40,
+      "name": "Wigglytuff",
+      "family": 39,
+      "types": [
+        "Normal",
+        "Fairy"
+      ],
+      "edges": [],
+      "rarity": 255,
+      "stats": [
+        70,
+        45,
+        45
+      ]
+    },
+    {
+      "id": 41,
+      "name": "Zubat",
+      "family": 41,
+      "types": [
+        "Poison",
+        "Flying"
+      ],
+      "edges": [
+        [
+          42,
+          "Level",
+          22,
+          ""
+        ]
+      ],
+      "rarity": 0,
+      "stats": [
+        45,
+        35,
+        55
+      ]
+    },
+    {
+      "id": 42,
+      "name": "Golbat",
+      "family": 41,
+      "types": [
+        "Poison",
+        "Flying"
+      ],
+      "edges": [],
+      "rarity": 255,
+      "stats": [
+        80,
+        70,
+        90
+      ]
+    },
+    {
+      "id": 43,
+      "name": "Oddish",
+      "family": 43,
+      "types": [
+        "Grass",
+        "Poison"
+      ],
+      "edges": [
+        [
+          44,
+          "Level",
+          21,
+          ""
+        ]
+      ],
+      "rarity": 0,
+      "stats": [
+        50,
+        55,
+        30
+      ]
+    },
+    {
+      "id": 44,
+      "name": "Gloom",
+      "family": 43,
+      "types": [
+        "Grass",
+        "Poison"
+      ],
+      "edges": [
+        [
+          45,
+          "Item",
+          0,
+          "Leaf Stone"
+        ]
+      ],
+      "rarity": 255,
+      "stats": [
+        65,
+        70,
+        40
+      ]
+    },
+    {
+      "id": 45,
+      "name": "Vileplume",
+      "family": 43,
+      "types": [
+        "Grass",
+        "Poison"
+      ],
+      "edges": [],
+      "rarity": 255,
+      "stats": [
+        80,
+        85,
+        50
+      ]
+    },
+    {
+      "id": 46,
+      "name": "Paras",
+      "family": 46,
+      "types": [
+        "Bug",
+        "Grass"
+      ],
+      "edges": [
+        [
+          47,
+          "Level",
+          24,
+          ""
+        ]
+      ],
+      "rarity": 0,
+      "stats": [
+        70,
+        55,
+        25
+      ]
+    },
+    {
+      "id": 47,
+      "name": "Parasect",
+      "family": 46,
+      "types": [
+        "Bug",
+        "Grass"
+      ],
+      "edges": [],
+      "rarity": 255,
+      "stats": [
+        95,
+        80,
+        30
+      ]
+    },
+    {
+      "id": 48,
+      "name": "Venonat",
+      "family": 48,
+      "types": [
+        "Bug",
+        "Poison"
+      ],
+      "edges": [
+        [
+          49,
+          "Level",
+          31,
+          ""
+        ]
+      ],
+      "rarity": 0,
+      "stats": [
+        55,
+        50,
+        45
+      ]
+    },
+    {
+      "id": 49,
+      "name": "Venomoth",
+      "family": 48,
+      "types": [
+        "Bug",
+        "Poison"
+      ],
+      "edges": [],
+      "rarity": 255,
+      "stats": [
+        65,
+        60,
+        90
+      ]
+    },
+    {
+      "id": 50,
+      "name": "Diglett",
+      "family": 50,
+      "types": [
+        "Ground",
+        "None"
+      ],
+      "edges": [
+        [
+          51,
+          "Level",
+          26,
+          ""
+        ]
+      ],
+      "rarity": 0,
+      "stats": [
+        55,
+        25,
+        95
+      ]
+    },
+    {
+      "id": 51,
+      "name": "Dugtrio",
+      "family": 50,
+      "types": [
+        "Ground",
+        "None"
+      ],
+      "edges": [],
+      "rarity": 255,
+      "stats": [
+        100,
+        50,
+        120
+      ]
+    },
+    {
+      "id": 52,
+      "name": "Meowth",
+      "family": 52,
+      "types": [
+        "Normal",
+        "None"
+      ],
+      "edges": [
+        [
+          53,
+          "Level",
+          28,
+          ""
+        ]
+      ],
+      "rarity": 0,
+      "stats": [
+        45,
+        35,
+        90
+      ]
+    },
+    {
+      "id": 53,
+      "name": "Persian",
+      "family": 52,
+      "types": [
+        "Normal",
+        "None"
+      ],
+      "edges": [],
+      "rarity": 255,
+      "stats": [
+        70,
+        60,
+        115
+      ]
+    },
+    {
+      "id": 54,
+      "name": "Psyduck",
+      "family": 54,
+      "types": [
+        "Water",
+        "None"
+      ],
+      "edges": [
+        [
+          55,
+          "Level",
+          33,
+          ""
+        ]
+      ],
+      "rarity": 0,
+      "stats": [
+        52,
+        48,
+        55
+      ]
+    },
+    {
+      "id": 55,
+      "name": "Golduck",
+      "family": 54,
+      "types": [
+        "Water",
+        "None"
+      ],
+      "edges": [],
+      "rarity": 255,
+      "stats": [
+        82,
+        78,
+        85
+      ]
+    },
+    {
+      "id": 56,
+      "name": "Mankey",
+      "family": 56,
+      "types": [
+        "Fighting",
+        "None"
+      ],
+      "edges": [
+        [
+          57,
+          "Level",
+          28,
+          ""
+        ]
+      ],
+      "rarity": 0,
+      "stats": [
+        80,
+        35,
+        70
+      ]
+    },
+    {
+      "id": 57,
+      "name": "Primeape",
+      "family": 56,
+      "types": [
+        "Fighting",
+        "None"
+      ],
+      "edges": [],
+      "rarity": 255,
+      "stats": [
+        105,
+        60,
+        95
+      ]
+    },
+    {
+      "id": 58,
+      "name": "Growlithe",
+      "family": 58,
+      "types": [
+        "Fire",
+        "None"
+      ],
+      "edges": [
+        [
+          59,
+          "Item",
+          0,
+          "Fire Stone"
+        ]
+      ],
+      "rarity": 1,
+      "stats": [
+        70,
+        45,
+        60
+      ]
+    },
+    {
+      "id": 59,
+      "name": "Arcanine",
+      "family": 58,
+      "types": [
+        "Fire",
+        "None"
+      ],
+      "edges": [],
+      "rarity": 255,
+      "stats": [
+        110,
+        80,
+        95
+      ]
+    },
+    {
+      "id": 60,
+      "name": "Poliwag",
+      "family": 60,
+      "types": [
+        "Water",
+        "None"
+      ],
+      "edges": [
+        [
+          61,
+          "Level",
+          25,
+          ""
+        ]
+      ],
+      "rarity": 0,
+      "stats": [
+        50,
+        40,
+        90
+      ]
+    },
+    {
+      "id": 61,
+      "name": "Poliwhirl",
+      "family": 60,
+      "types": [
+        "Water",
+        "None"
+      ],
+      "edges": [
+        [
+          62,
+          "Item",
+          0,
+          "Water Stone"
+        ]
+      ],
+      "rarity": 255,
+      "stats": [
+        65,
+        65,
+        90
+      ]
+    },
+    {
+      "id": 62,
+      "name": "Poliwrath",
+      "family": 60,
+      "types": [
+        "Water",
+        "Fighting"
+      ],
+      "edges": [],
+      "rarity": 255,
+      "stats": [
+        95,
+        95,
+        70
+      ]
+    },
+    {
+      "id": 63,
+      "name": "Abra",
+      "family": 63,
+      "types": [
+        "Psychic",
+        "None"
+      ],
+      "edges": [
+        [
+          64,
+          "Level",
+          16,
+          ""
+        ]
+      ],
+      "rarity": 0,
+      "stats": [
+        20,
+        15,
+        90
+      ]
+    },
+    {
+      "id": 64,
+      "name": "Kadabra",
+      "family": 63,
+      "types": [
+        "Psychic",
+        "None"
+      ],
+      "edges": [
+        [
+          65,
+          "Trade",
+          0,
+          ""
+        ]
+      ],
+      "rarity": 255,
+      "stats": [
+        35,
+        30,
+        105
+      ]
+    },
+    {
+      "id": 65,
+      "name": "Alakazam",
+      "family": 63,
+      "types": [
+        "Psychic",
+        "None"
+      ],
+      "edges": [],
+      "rarity": 255,
+      "stats": [
+        50,
+        45,
+        120
+      ]
+    },
+    {
+      "id": 66,
+      "name": "Machop",
+      "family": 66,
+      "types": [
+        "Fighting",
+        "None"
+      ],
+      "edges": [
+        [
+          67,
+          "Level",
+          28,
+          ""
+        ]
+      ],
+      "rarity": 0,
+      "stats": [
+        80,
+        50,
+        35
+      ]
+    },
+    {
+      "id": 67,
+      "name": "Machoke",
+      "family": 66,
+      "types": [
+        "Fighting",
+        "None"
+      ],
+      "edges": [
+        [
+          68,
+          "Trade",
+          0,
+          ""
+        ]
+      ],
+      "rarity": 255,
+      "stats": [
+        100,
+        70,
+        45
+      ]
+    },
+    {
+      "id": 68,
+      "name": "Machamp",
+      "family": 66,
+      "types": [
+        "Fighting",
+        "None"
+      ],
+      "edges": [],
+      "rarity": 255,
+      "stats": [
+        130,
+        80,
+        55
+      ]
+    },
+    {
+      "id": 69,
+      "name": "Bellsprout",
+      "family": 69,
+      "types": [
+        "Grass",
+        "Poison"
+      ],
+      "edges": [
+        [
+          70,
+          "Level",
+          21,
+          ""
+        ]
+      ],
+      "rarity": 0,
+      "stats": [
+        75,
+        35,
+        40
+      ]
+    },
+    {
+      "id": 70,
+      "name": "Weepinbell",
+      "family": 69,
+      "types": [
+        "Grass",
+        "Poison"
+      ],
+      "edges": [
+        [
+          71,
+          "Item",
+          0,
+          "Leaf Stone"
+        ]
+      ],
+      "rarity": 255,
+      "stats": [
+        90,
+        50,
+        55
+      ]
+    },
+    {
+      "id": 71,
+      "name": "Victreebel",
+      "family": 69,
+      "types": [
+        "Grass",
+        "Poison"
+      ],
+      "edges": [],
+      "rarity": 255,
+      "stats": [
+        105,
+        65,
+        70
+      ]
+    },
+    {
+      "id": 72,
+      "name": "Tentacool",
+      "family": 72,
+      "types": [
+        "Water",
+        "Poison"
+      ],
+      "edges": [
+        [
+          73,
+          "Level",
+          30,
+          ""
+        ]
+      ],
+      "rarity": 0,
+      "stats": [
+        40,
+        35,
+        70
+      ]
+    },
+    {
+      "id": 73,
+      "name": "Tentacruel",
+      "family": 72,
+      "types": [
+        "Water",
+        "Poison"
+      ],
+      "edges": [],
+      "rarity": 255,
+      "stats": [
+        70,
+        65,
+        100
+      ]
+    },
+    {
+      "id": 74,
+      "name": "Geodude",
+      "family": 74,
+      "types": [
+        "Rock",
+        "Ground"
+      ],
+      "edges": [
+        [
+          75,
+          "Level",
+          25,
+          ""
+        ]
+      ],
+      "rarity": 0,
+      "stats": [
+        80,
+        100,
+        20
+      ]
+    },
+    {
+      "id": 75,
+      "name": "Graveler",
+      "family": 74,
+      "types": [
+        "Rock",
+        "Ground"
+      ],
+      "edges": [
+        [
+          76,
+          "Trade",
+          0,
+          ""
+        ]
+      ],
+      "rarity": 255,
+      "stats": [
+        95,
+        115,
+        35
+      ]
+    },
+    {
+      "id": 76,
+      "name": "Golem",
+      "family": 74,
+      "types": [
+        "Rock",
+        "Ground"
+      ],
+      "edges": [],
+      "rarity": 255,
+      "stats": [
+        120,
+        130,
+        45
+      ]
+    },
+    {
+      "id": 77,
+      "name": "Ponyta",
+      "family": 77,
+      "types": [
+        "Fire",
+        "None"
+      ],
+      "edges": [
+        [
+          78,
+          "Level",
+          40,
+          ""
+        ]
+      ],
+      "rarity": 1,
+      "stats": [
+        85,
+        55,
+        90
+      ]
+    },
+    {
+      "id": 78,
+      "name": "Rapidash",
+      "family": 77,
+      "types": [
+        "Fire",
+        "None"
+      ],
+      "edges": [],
+      "rarity": 255,
+      "stats": [
+        100,
+        70,
+        105
+      ]
+    },
+    {
+      "id": 79,
+      "name": "Slowpoke",
+      "family": 79,
+      "types": [
+        "Water",
+        "Psychic"
+      ],
+      "edges": [
+        [
+          80,
+          "Level",
+          37,
+          ""
+        ]
+      ],
+      "rarity": 0,
+      "stats": [
+        65,
+        65,
+        15
+      ]
+    },
+    {
+      "id": 80,
+      "name": "Slowbro",
+      "family": 79,
+      "types": [
+        "Water",
+        "Psychic"
+      ],
+      "edges": [],
+      "rarity": 255,
+      "stats": [
+        75,
+        110,
+        30
+      ]
+    },
+    {
+      "id": 81,
+      "name": "Magnemite",
+      "family": 81,
+      "types": [
+        "Electric",
+        "Steel"
+      ],
+      "edges": [
+        [
+          82,
+          "Level",
+          30,
+          ""
+        ]
+      ],
+      "rarity": 0,
+      "stats": [
+        35,
+        70,
+        45
+      ]
+    },
+    {
+      "id": 82,
+      "name": "Magneton",
+      "family": 81,
+      "types": [
+        "Electric",
+        "Steel"
+      ],
+      "edges": [],
+      "rarity": 255,
+      "stats": [
+        60,
+        95,
+        70
+      ]
+    },
+    {
+      "id": 83,
+      "name": "Farfetch’d",
+      "family": 83,
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "edges": [],
+      "rarity": 1,
+      "stats": [
+        90,
+        55,
+        60
+      ]
+    },
+    {
+      "id": 84,
+      "name": "Doduo",
+      "family": 84,
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "edges": [
+        [
+          85,
+          "Level",
+          31,
+          ""
+        ]
+      ],
+      "rarity": 0,
+      "stats": [
+        85,
+        45,
+        75
+      ]
+    },
+    {
+      "id": 85,
+      "name": "Dodrio",
+      "family": 84,
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "edges": [],
+      "rarity": 255,
+      "stats": [
+        110,
+        70,
+        110
+      ]
+    },
+    {
+      "id": 86,
+      "name": "Seel",
+      "family": 86,
+      "types": [
+        "Water",
+        "None"
+      ],
+      "edges": [
+        [
+          87,
+          "Level",
+          34,
+          ""
+        ]
+      ],
+      "rarity": 0,
+      "stats": [
+        45,
+        55,
+        45
+      ]
+    },
+    {
+      "id": 87,
+      "name": "Dewgong",
+      "family": 86,
+      "types": [
+        "Water",
+        "Ice"
+      ],
+      "edges": [],
+      "rarity": 255,
+      "stats": [
+        70,
+        80,
+        70
+      ]
+    },
+    {
+      "id": 88,
+      "name": "Grimer",
+      "family": 88,
+      "types": [
+        "Poison",
+        "None"
+      ],
+      "edges": [
+        [
+          89,
+          "Level",
+          38,
+          ""
+        ]
+      ],
+      "rarity": 1,
+      "stats": [
+        80,
+        50,
+        25
+      ]
+    },
+    {
+      "id": 89,
+      "name": "Muk",
+      "family": 88,
+      "types": [
+        "Poison",
+        "None"
+      ],
+      "edges": [],
+      "rarity": 255,
+      "stats": [
+        105,
+        75,
+        50
+      ]
+    },
+    {
+      "id": 90,
+      "name": "Shellder",
+      "family": 90,
+      "types": [
+        "Water",
+        "None"
+      ],
+      "edges": [
+        [
+          91,
+          "Item",
+          0,
+          "Water Stone"
+        ]
+      ],
+      "rarity": 0,
+      "stats": [
+        65,
+        100,
+        40
+      ]
+    },
+    {
+      "id": 91,
+      "name": "Cloyster",
+      "family": 90,
+      "types": [
+        "Water",
+        "Ice"
+      ],
+      "edges": [],
+      "rarity": 255,
+      "stats": [
+        95,
+        180,
+        70
+      ]
+    },
+    {
+      "id": 92,
+      "name": "Gastly",
+      "family": 92,
+      "types": [
+        "Ghost",
+        "Poison"
+      ],
+      "edges": [
+        [
+          93,
+          "Level",
+          25,
+          ""
+        ]
+      ],
+      "rarity": 0,
+      "stats": [
+        35,
+        30,
+        80
+      ]
+    },
+    {
+      "id": 93,
+      "name": "Haunter",
+      "family": 92,
+      "types": [
+        "Ghost",
+        "Poison"
+      ],
+      "edges": [
+        [
+          94,
+          "Trade",
+          0,
+          ""
+        ]
+      ],
+      "rarity": 255,
+      "stats": [
+        50,
+        45,
+        95
+      ]
+    },
+    {
+      "id": 94,
+      "name": "Gengar",
+      "family": 92,
+      "types": [
+        "Ghost",
+        "Poison"
+      ],
+      "edges": [],
+      "rarity": 255,
+      "stats": [
+        65,
+        60,
+        110
+      ]
+    },
+    {
+      "id": 95,
+      "name": "Onix",
+      "family": 95,
+      "types": [
+        "Rock",
+        "Ground"
+      ],
+      "edges": [],
+      "rarity": 1,
+      "stats": [
+        45,
+        160,
+        70
+      ]
+    },
+    {
+      "id": 96,
+      "name": "Drowzee",
+      "family": 96,
+      "types": [
+        "Psychic",
+        "None"
+      ],
+      "edges": [
+        [
+          97,
+          "Level",
+          26,
+          ""
+        ]
+      ],
+      "rarity": 0,
+      "stats": [
+        48,
+        45,
+        42
+      ]
+    },
+    {
+      "id": 97,
+      "name": "Hypno",
+      "family": 96,
+      "types": [
+        "Psychic",
+        "None"
+      ],
+      "edges": [],
+      "rarity": 255,
+      "stats": [
+        73,
+        70,
+        67
+      ]
+    },
+    {
+      "id": 98,
+      "name": "Krabby",
+      "family": 98,
+      "types": [
+        "Water",
+        "None"
+      ],
+      "edges": [
+        [
+          99,
+          "Level",
+          28,
+          ""
+        ]
+      ],
+      "rarity": 0,
+      "stats": [
+        105,
+        90,
+        50
+      ]
+    },
+    {
+      "id": 99,
+      "name": "Kingler",
+      "family": 98,
+      "types": [
+        "Water",
+        "None"
+      ],
+      "edges": [],
+      "rarity": 255,
+      "stats": [
+        130,
+        115,
+        75
+      ]
+    },
+    {
+      "id": 100,
+      "name": "Voltorb",
+      "family": 100,
+      "types": [
+        "Electric",
+        "None"
+      ],
+      "edges": [
+        [
+          101,
+          "Level",
+          30,
+          ""
+        ]
+      ],
+      "rarity": 0,
+      "stats": [
+        30,
+        50,
+        100
+      ]
+    },
+    {
+      "id": 101,
+      "name": "Electrode",
+      "family": 100,
+      "types": [
+        "Electric",
+        "None"
+      ],
+      "edges": [],
+      "rarity": 255,
+      "stats": [
+        50,
+        70,
+        150
+      ]
+    },
+    {
+      "id": 102,
+      "name": "Exeggcute",
+      "family": 102,
+      "types": [
+        "Grass",
+        "Psychic"
+      ],
+      "edges": [
+        [
+          103,
+          "Item",
+          0,
+          "Leaf Stone"
+        ]
+      ],
+      "rarity": 0,
+      "stats": [
+        40,
+        80,
+        40
+      ]
+    },
+    {
+      "id": 103,
+      "name": "Exeggutor",
+      "family": 102,
+      "types": [
+        "Grass",
+        "Psychic"
+      ],
+      "edges": [],
+      "rarity": 255,
+      "stats": [
+        95,
+        85,
+        55
+      ]
+    },
+    {
+      "id": 104,
+      "name": "Cubone",
+      "family": 104,
+      "types": [
+        "Ground",
+        "None"
+      ],
+      "edges": [
+        [
+          105,
+          "Level",
+          28,
+          ""
+        ]
+      ],
+      "rarity": 0,
+      "stats": [
+        50,
+        95,
+        35
+      ]
+    },
+    {
+      "id": 105,
+      "name": "Marowak",
+      "family": 104,
+      "types": [
+        "Ground",
+        "None"
+      ],
+      "edges": [],
+      "rarity": 255,
+      "stats": [
+        80,
+        110,
+        45
+      ]
+    },
+    {
+      "id": 106,
+      "name": "Hitmonlee",
+      "family": 106,
+      "types": [
+        "Fighting",
+        "None"
+      ],
+      "edges": [],
+      "rarity": 1,
+      "stats": [
+        120,
+        53,
+        87
+      ]
+    },
+    {
+      "id": 107,
+      "name": "Hitmonchan",
+      "family": 107,
+      "types": [
+        "Fighting",
+        "None"
+      ],
+      "edges": [],
+      "rarity": 1,
+      "stats": [
+        105,
+        79,
+        76
+      ]
+    },
+    {
+      "id": 108,
+      "name": "Lickitung",
+      "family": 108,
+      "types": [
+        "Normal",
+        "None"
+      ],
+      "edges": [],
+      "rarity": 1,
+      "stats": [
+        55,
+        75,
+        30
+      ]
+    },
+    {
+      "id": 109,
+      "name": "Koffing",
+      "family": 109,
+      "types": [
+        "Poison",
+        "None"
+      ],
+      "edges": [
+        [
+          110,
+          "Level",
+          35,
+          ""
+        ]
+      ],
+      "rarity": 0,
+      "stats": [
+        65,
+        95,
+        35
+      ]
+    },
+    {
+      "id": 110,
+      "name": "Weezing",
+      "family": 109,
+      "types": [
+        "Poison",
+        "None"
+      ],
+      "edges": [],
+      "rarity": 255,
+      "stats": [
+        90,
+        120,
+        60
+      ]
+    },
+    {
+      "id": 111,
+      "name": "Rhyhorn",
+      "family": 111,
+      "types": [
+        "Ground",
+        "Rock"
+      ],
+      "edges": [
+        [
+          112,
+          "Level",
+          42,
+          ""
+        ]
+      ],
+      "rarity": 1,
+      "stats": [
+        85,
+        95,
+        25
+      ]
+    },
+    {
+      "id": 112,
+      "name": "Rhydon",
+      "family": 111,
+      "types": [
+        "Ground",
+        "Rock"
+      ],
+      "edges": [],
+      "rarity": 255,
+      "stats": [
+        130,
+        120,
+        40
+      ]
+    },
+    {
+      "id": 113,
+      "name": "Chansey",
+      "family": 113,
+      "types": [
+        "Normal",
+        "None"
+      ],
+      "edges": [],
+      "rarity": 1,
+      "stats": [
+        5,
+        5,
+        50
+      ]
+    },
+    {
+      "id": 114,
+      "name": "Tangela",
+      "family": 114,
+      "types": [
+        "Grass",
+        "None"
+      ],
+      "edges": [],
+      "rarity": 1,
+      "stats": [
+        55,
+        115,
+        60
+      ]
+    },
+    {
+      "id": 115,
+      "name": "Kangaskhan",
+      "family": 115,
+      "types": [
+        "Normal",
+        "None"
+      ],
+      "edges": [],
+      "rarity": 1,
+      "stats": [
+        95,
+        80,
+        90
+      ]
+    },
+    {
+      "id": 116,
+      "name": "Horsea",
+      "family": 116,
+      "types": [
+        "Water",
+        "None"
+      ],
+      "edges": [
+        [
+          117,
+          "Level",
+          32,
+          ""
+        ]
+      ],
+      "rarity": 0,
+      "stats": [
+        40,
+        70,
+        60
+      ]
+    },
+    {
+      "id": 117,
+      "name": "Seadra",
+      "family": 116,
+      "types": [
+        "Water",
+        "None"
+      ],
+      "edges": [],
+      "rarity": 255,
+      "stats": [
+        65,
+        95,
+        85
+      ]
+    },
+    {
+      "id": 118,
+      "name": "Goldeen",
+      "family": 118,
+      "types": [
+        "Water",
+        "None"
+      ],
+      "edges": [
+        [
+          119,
+          "Level",
+          33,
+          ""
+        ]
+      ],
+      "rarity": 0,
+      "stats": [
+        67,
+        60,
+        63
+      ]
+    },
+    {
+      "id": 119,
+      "name": "Seaking",
+      "family": 118,
+      "types": [
+        "Water",
+        "None"
+      ],
+      "edges": [],
+      "rarity": 255,
+      "stats": [
+        92,
+        65,
+        68
+      ]
+    },
+    {
+      "id": 120,
+      "name": "Staryu",
+      "family": 120,
+      "types": [
+        "Water",
+        "None"
+      ],
+      "edges": [
+        [
+          121,
+          "Item",
+          0,
+          "Water Stone"
+        ]
+      ],
+      "rarity": 0,
+      "stats": [
+        45,
+        55,
+        85
+      ]
+    },
+    {
+      "id": 121,
+      "name": "Starmie",
+      "family": 120,
+      "types": [
+        "Water",
+        "Psychic"
+      ],
+      "edges": [],
+      "rarity": 255,
+      "stats": [
+        75,
+        85,
+        115
+      ]
+    },
+    {
+      "id": 122,
+      "name": "Mr. Mime",
+      "family": 122,
+      "types": [
+        "Psychic",
+        "Fairy"
+      ],
+      "edges": [],
+      "rarity": 1,
+      "stats": [
+        45,
+        65,
+        90
+      ]
+    },
+    {
+      "id": 123,
+      "name": "Scyther",
+      "family": 123,
+      "types": [
+        "Bug",
+        "Flying"
+      ],
+      "edges": [],
+      "rarity": 1,
+      "stats": [
+        110,
+        80,
+        105
+      ]
+    },
+    {
+      "id": 124,
+      "name": "Jynx",
+      "family": 124,
+      "types": [
+        "Ice",
+        "Psychic"
+      ],
+      "edges": [],
+      "rarity": 1,
+      "stats": [
+        50,
+        35,
+        95
+      ]
+    },
+    {
+      "id": 125,
+      "name": "Electabuzz",
+      "family": 125,
+      "types": [
+        "Electric",
+        "None"
+      ],
+      "edges": [],
+      "rarity": 1,
+      "stats": [
+        83,
+        57,
+        105
+      ]
+    },
+    {
+      "id": 126,
+      "name": "Magmar",
+      "family": 126,
+      "types": [
+        "Fire",
+        "None"
+      ],
+      "edges": [],
+      "rarity": 1,
+      "stats": [
+        95,
+        57,
+        93
+      ]
+    },
+    {
+      "id": 127,
+      "name": "Pinsir",
+      "family": 127,
+      "types": [
+        "Bug",
+        "None"
+      ],
+      "edges": [],
+      "rarity": 1,
+      "stats": [
+        125,
+        100,
+        85
+      ]
+    },
+    {
+      "id": 128,
+      "name": "Tauros",
+      "family": 128,
+      "types": [
+        "Normal",
+        "None"
+      ],
+      "edges": [],
+      "rarity": 1,
+      "stats": [
+        100,
+        95,
+        110
+      ]
+    },
+    {
+      "id": 129,
+      "name": "Magikarp",
+      "family": 129,
+      "types": [
+        "Water",
+        "None"
+      ],
+      "edges": [
+        [
+          130,
+          "Level",
+          20,
+          ""
+        ]
+      ],
+      "rarity": 0,
+      "stats": [
+        10,
+        55,
+        80
+      ]
+    },
+    {
+      "id": 130,
+      "name": "Gyarados",
+      "family": 129,
+      "types": [
+        "Water",
+        "Flying"
+      ],
+      "edges": [],
+      "rarity": 255,
+      "stats": [
+        125,
+        79,
+        81
+      ]
+    },
+    {
+      "id": 131,
+      "name": "Lapras",
+      "family": 131,
+      "types": [
+        "Water",
+        "Ice"
+      ],
+      "edges": [],
+      "rarity": 1,
+      "stats": [
+        85,
+        80,
+        60
+      ]
+    },
+    {
+      "id": 132,
+      "name": "Ditto",
+      "family": 132,
+      "types": [
+        "Normal",
+        "None"
+      ],
+      "edges": [],
+      "rarity": 1,
+      "stats": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "id": 133,
+      "name": "Eevee",
+      "family": 133,
+      "types": [
+        "Normal",
+        "None"
+      ],
+      "edges": [
+        [
+          134,
+          "Item",
+          0,
+          "Water Stone"
+        ],
+        [
+          135,
+          "Item",
+          0,
+          "Thunder Stone"
+        ],
+        [
+          136,
+          "Item",
+          0,
+          "Fire Stone"
+        ]
+      ],
+      "rarity": 0,
+      "stats": [
+        55,
+        50,
+        55
+      ]
+    },
+    {
+      "id": 134,
+      "name": "Vaporeon",
+      "family": 133,
+      "types": [
+        "Water",
+        "None"
+      ],
+      "edges": [],
+      "rarity": 255,
+      "stats": [
+        65,
+        60,
+        65
+      ]
+    },
+    {
+      "id": 135,
+      "name": "Jolteon",
+      "family": 133,
+      "types": [
+        "Electric",
+        "None"
+      ],
+      "edges": [],
+      "rarity": 255,
+      "stats": [
+        65,
+        60,
+        130
+      ]
+    },
+    {
+      "id": 136,
+      "name": "Flareon",
+      "family": 133,
+      "types": [
+        "Fire",
+        "None"
+      ],
+      "edges": [],
+      "rarity": 255,
+      "stats": [
+        130,
+        60,
+        65
+      ]
+    },
+    {
+      "id": 137,
+      "name": "Porygon",
+      "family": 137,
+      "types": [
+        "Normal",
+        "None"
+      ],
+      "edges": [],
+      "rarity": 1,
+      "stats": [
+        60,
+        70,
+        40
+      ]
+    },
+    {
+      "id": 138,
+      "name": "Omanyte",
+      "family": 138,
+      "types": [
+        "Rock",
+        "Water"
+      ],
+      "edges": [
+        [
+          139,
+          "Level",
+          40,
+          ""
+        ]
+      ],
+      "rarity": 1,
+      "stats": [
+        40,
+        100,
+        35
+      ]
+    },
+    {
+      "id": 139,
+      "name": "Omastar",
+      "family": 138,
+      "types": [
+        "Rock",
+        "Water"
+      ],
+      "edges": [],
+      "rarity": 255,
+      "stats": [
+        60,
+        125,
+        55
+      ]
+    },
+    {
+      "id": 140,
+      "name": "Kabuto",
+      "family": 140,
+      "types": [
+        "Rock",
+        "Water"
+      ],
+      "edges": [
+        [
+          141,
+          "Level",
+          40,
+          ""
+        ]
+      ],
+      "rarity": 1,
+      "stats": [
+        80,
+        90,
+        55
+      ]
+    },
+    {
+      "id": 141,
+      "name": "Kabutops",
+      "family": 140,
+      "types": [
+        "Rock",
+        "Water"
+      ],
+      "edges": [],
+      "rarity": 255,
+      "stats": [
+        115,
+        105,
+        80
+      ]
+    },
+    {
+      "id": 142,
+      "name": "Aerodactyl",
+      "family": 142,
+      "types": [
+        "Rock",
+        "Flying"
+      ],
+      "edges": [],
+      "rarity": 1,
+      "stats": [
+        105,
+        65,
+        130
+      ]
+    },
+    {
+      "id": 143,
+      "name": "Snorlax",
+      "family": 143,
+      "types": [
+        "Normal",
+        "None"
+      ],
+      "edges": [],
+      "rarity": 1,
+      "stats": [
+        110,
+        65,
+        30
+      ]
+    },
+    {
+      "id": 144,
+      "name": "Articuno",
+      "family": 144,
+      "types": [
+        "Ice",
+        "Flying"
+      ],
+      "edges": [],
+      "rarity": 2,
+      "stats": [
+        85,
+        100,
+        85
+      ]
+    },
+    {
+      "id": 145,
+      "name": "Zapdos",
+      "family": 145,
+      "types": [
+        "Electric",
+        "Flying"
+      ],
+      "edges": [],
+      "rarity": 2,
+      "stats": [
+        90,
+        85,
+        100
+      ]
+    },
+    {
+      "id": 146,
+      "name": "Moltres",
+      "family": 146,
+      "types": [
+        "Fire",
+        "Flying"
+      ],
+      "edges": [],
+      "rarity": 2,
+      "stats": [
+        100,
+        90,
+        90
+      ]
+    },
+    {
+      "id": 147,
+      "name": "Dratini",
+      "family": 147,
+      "types": [
+        "Dragon",
+        "None"
+      ],
+      "edges": [
+        [
+          148,
+          "Level",
+          30,
+          ""
+        ]
+      ],
+      "rarity": 1,
+      "stats": [
+        64,
+        45,
+        50
+      ]
+    },
+    {
+      "id": 148,
+      "name": "Dragonair",
+      "family": 147,
+      "types": [
+        "Dragon",
+        "None"
+      ],
+      "edges": [
+        [
+          149,
+          "Level",
+          55,
+          ""
+        ]
+      ],
+      "rarity": 255,
+      "stats": [
+        84,
+        65,
+        70
+      ]
+    },
+    {
+      "id": 149,
+      "name": "Dragonite",
+      "family": 147,
+      "types": [
+        "Dragon",
+        "Flying"
+      ],
+      "edges": [],
+      "rarity": 255,
+      "stats": [
+        134,
+        95,
+        80
+      ]
+    },
+    {
+      "id": 150,
+      "name": "Mewtwo",
+      "family": 150,
+      "types": [
+        "Psychic",
+        "None"
+      ],
+      "edges": [],
+      "rarity": 2,
+      "stats": [
+        110,
+        90,
+        130
+      ]
+    },
+    {
+      "id": 151,
+      "name": "Mew",
+      "family": 151,
+      "types": [
+        "Psychic",
+        "None"
+      ],
+      "edges": [],
+      "rarity": 2,
+      "stats": [
+        100,
+        100,
+        100
+      ]
+    }
+  ],
+  "sprites": {
+    "p001": {
+      "source": "tools/sdcard/mons/p001.bin",
+      "source_sha256": "45acc249ddc4ec08f42fa4e42f10f5c8c5fe627076da8ae92cb693e0807aa73e",
+      "credit": "sprite/0001/credits.txt",
+      "credit_sha256": "2f679733e9ac56ed51dd2cb1efd9376abc3b69f1993cc1d5f1fadec402faec47",
+      "bytes": 13479,
+      "sha256": "e31d1f6a87eca4adbdcbac6b2255d5a0eb00127e0259b1685cbb7185d4d2ff70",
+      "actions": 12
+    },
+    "s001": {
+      "source": "tools/sdcard/mons/ps001.bin",
+      "source_sha256": "f264acba008703729e60bfcb56098a0576ccf0203e050d1845e8758162bf85a7",
+      "credit": "sprite/0001/0000/0001/credits.txt",
+      "credit_sha256": "a78024c40dd6aa1a8fd346a097a66be6e7ec59b2bf9f0d6d073a819a42c17ecb",
+      "bytes": 13487,
+      "sha256": "263e1ea6e33278b383dbae224333b1ce5190f5e7cd041c2c73ee1cb3ef6c4d5d",
+      "actions": 12
+    },
+    "p002": {
+      "source": "tools/sdcard/mons/p002.bin",
+      "source_sha256": "2878b8b43d019ae660c4a3150dfa0db52b7dd4bc887e0feac02b6770db0b4a54",
+      "credit": "sprite/0002/credits.txt",
+      "credit_sha256": "e88df37b264785baaa6cb9755bb5d32bb7b2b6e8834957a9fa062f50f92ebcdd",
+      "bytes": 9697,
+      "sha256": "afd8c6fc4cd7d4b6e3c8a9063fe1530ebf9fbfb448628f0bbe4a3d24d6400ee2",
+      "actions": 7
+    },
+    "s002": {
+      "source": "tools/sdcard/mons/ps002.bin",
+      "source_sha256": "b39d61caabfc60bcd39ceba9c6f2f9d411aa2deca188c1866b160c55bbded9d9",
+      "credit": "sprite/0002/0000/0001/credits.txt",
+      "credit_sha256": "4f382d493ed74b7643715ff71dd149e25bb584c51495037f081f51266901eef4",
+      "bytes": 9697,
+      "sha256": "6899e42a2a7588048475264137dc21004e77efe8752aafbdedecfb2640537575",
+      "actions": 7
+    },
+    "p003": {
+      "source": "tools/sdcard/mons/p003.bin",
+      "source_sha256": "7d8a86c63aa1f3b73c0c77b5cadf99166a27519396f2b98c38ad490ea99d777b",
+      "credit": "sprite/0003/credits.txt",
+      "credit_sha256": "a0f0cc61b3bb93661a1eda2d526f07660bb1d735d298fb74a091ea46aeb5b608",
+      "bytes": 13347,
+      "sha256": "bc8a428e56a8d72943dac1f171a33db42673529c84ae8d670b18b67f2352ec4c",
+      "actions": 7
+    },
+    "s003": {
+      "source": "tools/sdcard/mons/ps003.bin",
+      "source_sha256": "f02bab43dfd115a7bee79fe0d5b76cb6f5ee58e74d4aa60d3bd8c57b2df61908",
+      "credit": "sprite/0003/0000/0001/credits.txt",
+      "credit_sha256": "12477af5a1b753cf4814e8641cfe423acf296a20aa41fad03dcc77bd21eb3284",
+      "bytes": 13347,
+      "sha256": "3d8ab95c4aac442fe4ebb07f733443110ff4f6660724258b1304bfe85a95355e",
+      "actions": 7
+    },
+    "p004": {
+      "source": "tools/sdcard/mons/p004.bin",
+      "source_sha256": "9c76c734948f1de831a97651019b51326caf9a4d8d4ffa469c160157a85acd04",
+      "credit": "sprite/0004/credits.txt",
+      "credit_sha256": "cc37827c20b6eff5f8fb6218cda14d008257980c4db66d9ef49527484bb7e2cf",
+      "bytes": 11939,
+      "sha256": "037346b5b3af9359cddf9b4e056ad8befe45a3dd0fa5871adaef7c6e0d78329d",
+      "actions": 12
+    },
+    "s004": {
+      "source": "tools/sdcard/mons/ps004.bin",
+      "source_sha256": "704f7242d07cda281022fbe5b7b5706609085373997c5c0c771369fdbd60b8fc",
+      "credit": "sprite/0004/0000/0001/credits.txt",
+      "credit_sha256": "032c0b00d26221b85be91dc8b4154aa392f3aedc6088fc3b43de23691978310c",
+      "bytes": 11947,
+      "sha256": "6c0762329b5b7ad88d0faa31407dec9e5cf7a92a6e13fed4657273d4f91debd3",
+      "actions": 12
+    },
+    "p005": {
+      "source": "tools/sdcard/mons/p005.bin",
+      "source_sha256": "969eb795dc35366f727c64461de41d5f82a5b99acb5a47ec4a9f2ee504f30654",
+      "credit": "sprite/0005/credits.txt",
+      "credit_sha256": "d55df22912ec9d65baec27efab03f777ab1488396b5abc3ecfd859e1a8873b7d",
+      "bytes": 15035,
+      "sha256": "372ef0d1012be4b7e369b5862b39ef23123ba1b7009f7e489cdbb388d74466e6",
+      "actions": 12
+    },
+    "s005": {
+      "source": "tools/sdcard/mons/ps005.bin",
+      "source_sha256": "d9ae6280c67dd924c883d9c88871f603464b5674c1242af046affb88e8cba6ab",
+      "credit": "sprite/0005/0000/0001/credits.txt",
+      "credit_sha256": "5fe5bca6ec158e0cb0ff94b76dc4e764f6ace96bd4c93ae06a9e873778d81c34",
+      "bytes": 15035,
+      "sha256": "f12230845d89014e76b497db5ece446edd2fc26bc74db1e44c6bfbd38723dcf0",
+      "actions": 12
+    },
+    "p006": {
+      "source": "tools/sdcard/mons/p006.bin",
+      "source_sha256": "a8f72bc46f5862faca6f936bb20b27ebb7261635ea62b44052405408bd568011",
+      "credit": "sprite/0006/credits.txt",
+      "credit_sha256": "3a275f456ec2bc3fa899ce4b84bd584f27daab8d5e04101435b2db5c39088088",
+      "bytes": 16305,
+      "sha256": "f6822268a4d25e279f3a878131d5905464ce5b9b66d8d04e23e374d01b1c9340",
+      "actions": 7
+    },
+    "s006": {
+      "source": "tools/sdcard/mons/ps006.bin",
+      "source_sha256": "65881a25eb8154a7d434b44cb2e9cda5d103d05b73b7da131ffaaec11385b15b",
+      "credit": "sprite/0006/0000/0001/credits.txt",
+      "credit_sha256": "73792184662da24f8c9a08c682e6e53b7ee0fe0940356c8c8ee94cad5062b6ad",
+      "bytes": 16315,
+      "sha256": "84455b57a64b0b2a0782566d6ac8ec522093b38b62c4bb2042812d93454cc11c",
+      "actions": 7
+    },
+    "p007": {
+      "source": "tools/sdcard/mons/p007.bin",
+      "source_sha256": "b491bb232cdefd9d216146289a8cdb9d3d2c1f52c133db42677730861ddce121",
+      "credit": "sprite/0007/credits.txt",
+      "credit_sha256": "b21862e27005032445b4c380713439f4908e72fbd2c6f881c9585931b03af0fb",
+      "bytes": 11557,
+      "sha256": "3a65c7d206f9d209db0aff4274ed121414aec93225fbe9a18943716a82b35d11",
+      "actions": 12
+    },
+    "s007": {
+      "source": "tools/sdcard/mons/ps007.bin",
+      "source_sha256": "7b43b9d679bccff3229e0985dacc193d95f9533ecd7c60f92e06dec751f03bd4",
+      "credit": "sprite/0007/0000/0001/credits.txt",
+      "credit_sha256": "37177b715b6bf53dac663d06675612bd1fa3026aa0e612340f6beaed49a56c04",
+      "bytes": 11559,
+      "sha256": "e46c9653d293de2a2b0474edba4d8019ae1cc5e32d7eff04407a55f1ed33e9f8",
+      "actions": 12
+    },
+    "p008": {
+      "source": "tools/sdcard/mons/p008.bin",
+      "source_sha256": "2a142407fcf9c6079f5fb0a7c62da2b875735996a19537135293ee53351f67b0",
+      "credit": "sprite/0008/credits.txt",
+      "credit_sha256": "f6584e33621120bc23eb53a95cc370c460465744b3296555faf239d96dba52c9",
+      "bytes": 10647,
+      "sha256": "1627411d7ecc4babef47b1cf2d913fdfd174c08145ce4ddb337fa3d7e36c7bb2",
+      "actions": 7
+    },
+    "s008": {
+      "source": "tools/sdcard/mons/ps008.bin",
+      "source_sha256": "33377b4a9e226bebb9f36ccf5c01c318ccac0b354bd30469168de8a563867c8e",
+      "credit": "sprite/0008/0000/0001/credits.txt",
+      "credit_sha256": "98d3963a22468beffb1736b982d5bda09ff4d0ad7572c3777995e9345b7d0ce4",
+      "bytes": 10651,
+      "sha256": "9afb7445e28fe90944b8298e8fe219bf72534ea5ce016c03c6736ac520b13f40",
+      "actions": 7
+    },
+    "p009": {
+      "source": "tools/sdcard/mons/p009.bin",
+      "source_sha256": "fc73dec05e2b624a851cf8edcfff354adf4d0f7f16c788fb61f338c1cdf2921a",
+      "credit": "sprite/0009/credits.txt",
+      "credit_sha256": "2fc33440148a7c3cc3211c2ad517af3613750b3ff8cb3cb44db8200e9cb04276",
+      "bytes": 15905,
+      "sha256": "2ad89d9968056971ae6ab7e123a8a24021be470999bbbd0e2ea098544ead696e",
+      "actions": 7
+    },
+    "s009": {
+      "source": "tools/sdcard/mons/ps009.bin",
+      "source_sha256": "21e65f54f2deeff6412582469834532bf48c366b4f9ce5d70c36dfb8cf752dee",
+      "credit": "sprite/0009/0000/0001/credits.txt",
+      "credit_sha256": "fa1aff9db5c1226bf5d260b7eb8bdd5a47eca325489a7f7ebdb92c954d1269fc",
+      "bytes": 15907,
+      "sha256": "865b35ab30784536a679079d085346b2a7e4be0f1b8c378877394fd94ac429ae",
+      "actions": 7
+    },
+    "p010": {
+      "source": "tools/sdcard/mons/p010.bin",
+      "source_sha256": "0c07a820b354912ae1c2fc49f6c812adb1734ad73cc2fe8649925563f5301b8e",
+      "credit": "sprite/0010/credits.txt",
+      "credit_sha256": "cef72539781e8f44564f1ffcdca300821f37094f9fcc4bf5ea59009f7a4cdfba",
+      "bytes": 7265,
+      "sha256": "6976b578bdefb528c5018bf57f8836fccc1c28d3cf899578abe1e46a0a72420b",
+      "actions": 7
+    },
+    "s010": {
+      "source": "tools/sdcard/mons/ps010.bin",
+      "source_sha256": "b99188775f432357dcc8d2e1b7a74709d2ba9e81e2b64a7194cebee284803ec8",
+      "credit": "sprite/0010/0000/0001/credits.txt",
+      "credit_sha256": "8b69b6f4ea64c054f18b9cddab2d02b9853bf42befca9d37afbc17d7880fe558",
+      "bytes": 7265,
+      "sha256": "2b648bc29d64606978c5c7f7e01e92baf7482ddfde1a193722d78d1f6d2647a8",
+      "actions": 7
+    },
+    "p011": {
+      "source": "tools/sdcard/mons/p011.bin",
+      "source_sha256": "fe4175beae5e5b7d77c990d27b173fcc4c71d150a9a667d76736300343a3a883",
+      "credit": "sprite/0011/credits.txt",
+      "credit_sha256": "ce7ff557dcf4204f93401b3e2d2d05d400c25de4b502c9b02a1d67325d04661b",
+      "bytes": 17193,
+      "sha256": "8e4206bd1b28651ef8d65171b3931903878e1d5977e5900258c04de003958769",
+      "actions": 7
+    },
+    "s011": {
+      "source": "tools/sdcard/mons/ps011.bin",
+      "source_sha256": "8a42ab16cf599baa07029cbc5b0ea18c4b7df850577c177c65689df5d23904c4",
+      "credit": "sprite/0011/0000/0001/credits.txt",
+      "credit_sha256": "a95a77d054b1f9d18a8a8d23c17e8bf5cabe161680d58d7023755bbb31520eef",
+      "bytes": 17193,
+      "sha256": "c04205d3cdd1f9d24bfd6669241c982bee067c6afdd628463afab209d63db95c",
+      "actions": 7
+    },
+    "p012": {
+      "source": "tools/sdcard/mons/p012.bin",
+      "source_sha256": "c10ccef4df0f72cd5fa7af211fafd255db77ac177a7a7f0c7df9048688fd7199",
+      "credit": "sprite/0012/credits.txt",
+      "credit_sha256": "8bf440ca74ce2ddb7f907216f15d8e73638fe3d18890b3fa670683380bac0717",
+      "bytes": 20005,
+      "sha256": "d7622dcb8653c7a09eab361b2c424b9fbbe6140bc48e1f32bdfc78b02ab436af",
+      "actions": 7
+    },
+    "s012": {
+      "source": "tools/sdcard/mons/ps012.bin",
+      "source_sha256": "c4b0f65bbf70b5822449414ef3d56a4e0f7794daa2f58ef54fefc2f7ac0c0beb",
+      "credit": "sprite/0012/0000/0001/credits.txt",
+      "credit_sha256": "0c9e2ece966c188ecf7bc9585640728f6e92ad651ddf76fd86e9c29c9d475332",
+      "bytes": 20009,
+      "sha256": "2fe188be693e85b10f3c5488c21f0ee88371be4f4c5729ad6534717d5589fa49",
+      "actions": 7
+    },
+    "p013": {
+      "source": "tools/sdcard/mons/p013.bin",
+      "source_sha256": "ff583e74e0e6fc5368a02dfe79a58c6bcf6f04ceabae8068e13eebe798f0336f",
+      "credit": "sprite/0013/credits.txt",
+      "credit_sha256": "77d3d4c7301ca66d7cede0604649516d7d191a8d2b4031f6455503c7c57baaf8",
+      "bytes": 6621,
+      "sha256": "3b84b7b6c63f409fba84f0616044e943b8c375121d1db63643487df733992c7e",
+      "actions": 7
+    },
+    "s013": {
+      "source": "tools/sdcard/mons/ps013.bin",
+      "source_sha256": "05a271e78ef3c7af238cc6d8c26094fd6f72095ae48669a6930e5a1cc14f19bb",
+      "credit": "sprite/0013/0000/0001/credits.txt",
+      "credit_sha256": "7a7c593e5d63011ddc79e604e49b279ddfd8ed11867e637a6dd0dfb965d40fc6",
+      "bytes": 6621,
+      "sha256": "0c20095e12b4ff73861951942af6d220cd3c6ff51acc98f6d26756d154168b04",
+      "actions": 7
+    },
+    "p014": {
+      "source": "tools/sdcard/mons/p014.bin",
+      "source_sha256": "4e1ac6f31385c30042acf1af93940c016b64b9521f28561bad6dc9d901134098",
+      "credit": "sprite/0014/credits.txt",
+      "credit_sha256": "f049fa651c26aa0a4cb5500671275460969bfd1ee68c9cb59da78bbe643dd50a",
+      "bytes": 8359,
+      "sha256": "955468aa6dfee7ba28eae38c942f579e852db8fd2f50af8d82ce879ed39c05d7",
+      "actions": 7
+    },
+    "s014": {
+      "source": "tools/sdcard/mons/ps014.bin",
+      "source_sha256": "b3baca6af6dc5cf88893595a4bd147f19d87e1ce064a1e67476d427facf3b7c6",
+      "credit": "sprite/0014/0000/0001/credits.txt",
+      "credit_sha256": "1dd065b78a04ca02a3a0f24abbb273dee36eeff67b4c23a2353e1516a8570c56",
+      "bytes": 8359,
+      "sha256": "517d281b2bb51eb43745b4543bb34965a1a3dca720e59054a76149db51723531",
+      "actions": 7
+    },
+    "p015": {
+      "source": "tools/sdcard/mons/p015.bin",
+      "source_sha256": "01b1fb5cc1e3d15b26b7bf24647dbec0fcacd195251317fcff8818028d492d69",
+      "credit": "sprite/0015/credits.txt",
+      "credit_sha256": "1a9a06986a6895ec217513479bdf125d483c010624d63117aabad77cc2011dff",
+      "bytes": 11667,
+      "sha256": "140f15ba4919e6f107f928e9eab4b11bbf5d1c2d6d81664d02a15e8b50e6d4c8",
+      "actions": 7
+    },
+    "s015": {
+      "source": "tools/sdcard/mons/ps015.bin",
+      "source_sha256": "0477d004581fbdcb4ac08bb1afbe60dba233657f68ffc87288d561d0b98002e5",
+      "credit": "sprite/0015/0000/0001/credits.txt",
+      "credit_sha256": "032804d07c0daa0df1eedc3ee5b6410f7a039e041985f18d85d8e1f1f04fecc1",
+      "bytes": 11667,
+      "sha256": "40e17a223d9103402616466a735e2df5e6008ed0d25642d8252f80db59468724",
+      "actions": 7
+    },
+    "p016": {
+      "source": "tools/sdcard/mons/p016.bin",
+      "source_sha256": "1c6252240cf66de01e5ea58fc4358f3e63bb36b5d8d79a7c5f9107f365ddb841",
+      "credit": "sprite/0016/credits.txt",
+      "credit_sha256": "6481b0d0dc5fe5867e138f25a8f7fbe29e642f67bd14af1c258b46a7bcbdbcd0",
+      "bytes": 11165,
+      "sha256": "f4b7ae66e143df7a7674e7983effc3ab73db712a9544846e40ac66e2ab908f29",
+      "actions": 12
+    },
+    "s016": {
+      "source": "tools/sdcard/mons/ps016.bin",
+      "source_sha256": "892e50a8f887c72b3177ad76bc37273c7e777d22f01008989f92eff92d89c522",
+      "credit": "sprite/0016/0000/0001/credits.txt",
+      "credit_sha256": "578585af9e8eb8b2e0915b51580911c1ac6725e1bc8f99f924ee9bcc919d258d",
+      "bytes": 9717,
+      "sha256": "ee75e33f105f364aba9b2af795d242209476db01062f8667cb155b11bae6bba4",
+      "actions": 7
+    },
+    "p017": {
+      "source": "tools/sdcard/mons/p017.bin",
+      "source_sha256": "dea95bbac61fa583679abc8a25bef53b6d64dd169524c6ec4a6eae4d14d882b3",
+      "credit": "sprite/0017/credits.txt",
+      "credit_sha256": "7a6f0a9716dfa4cfb66b16cfae4354f20986d2df3490744d887f3ffbb8b5b9f8",
+      "bytes": 11179,
+      "sha256": "597ad068f04bee40e3a9cc4c8703a1e4e749f95b0d0ac34809ec1bbcb7f19c15",
+      "actions": 7
+    },
+    "s017": {
+      "source": "tools/sdcard/mons/ps017.bin",
+      "source_sha256": "a15b737eb43fc4791623daafa828c37164ccaa6bc53e01d3d239fbf8378f9572",
+      "credit": "sprite/0017/0000/0001/credits.txt",
+      "credit_sha256": "ba79981ba0ea95259721a6fd996b02190ec74d158a841c3aeaedd3e8364dae8d",
+      "bytes": 11179,
+      "sha256": "205661654593a372af75da9c9ca014fe3d0004231bdb3ba211cfc93f2567abf7",
+      "actions": 7
+    },
+    "p018": {
+      "source": "tools/sdcard/mons/p018.bin",
+      "source_sha256": "43402b5d44c626c81e78af7306bb52d95a612fa85f6c4176868fde52f11c7b26",
+      "credit": "sprite/0018/credits.txt",
+      "credit_sha256": "93e2662ad74a1803c0b00082b078fbeae092478d7ac23694713dbfa8075799b0",
+      "bytes": 12619,
+      "sha256": "e3f06f8028cd026ca48889ac53bb25a6a68643dff3a6d25c9dc2786b59eb572a",
+      "actions": 7
+    },
+    "s018": {
+      "source": "tools/sdcard/mons/ps018.bin",
+      "source_sha256": "69b5598148bc40dfa9a8a145284ee83c34c20cef993d8fc60617fda2c67d6019",
+      "credit": "sprite/0018/0000/0001/credits.txt",
+      "credit_sha256": "6e4d8ef9143a9b2846477ee77e4826feebfd2e2a3b839fb7da4192b3c73ee5e4",
+      "bytes": 12619,
+      "sha256": "15acbb3c38ec4caf5a788331e89eab03b7565fe0bacda0935ab141dde8e68e84",
+      "actions": 7
+    },
+    "p019": {
+      "source": "tools/sdcard/mons/p019.bin",
+      "source_sha256": "59bf53d199844ee0fe715331fdf2362fcd7f7deb2dab6ebd2b061c8da29c685e",
+      "credit": "sprite/0019/credits.txt",
+      "credit_sha256": "23794e8016b3e013b4ed892f2e33fb4e514f4a689c77bafb23939f072c0e1614",
+      "bytes": 14721,
+      "sha256": "f4fad7ec0a1ab3bbdb23fd4148d2d74db87ee53a549fc2342ebe5d37218c1c5e",
+      "actions": 7
+    },
+    "s019": {
+      "source": "tools/sdcard/mons/ps019.bin",
+      "source_sha256": "44bb7e78b3e06f70ec59eb698712a2936ef01b39c22b1d332cbfe4af41cd5cf7",
+      "credit": "sprite/0019/0000/0001/credits.txt",
+      "credit_sha256": "6f76d9f8d0f2871d00ba909288d865fcc0297fec17ec495053df007f35fccbf8",
+      "bytes": 14725,
+      "sha256": "aaf280bfab3cfb6811e90dac739eab6238c14c1d04a94e405bfc2f7497f0c5f0",
+      "actions": 7
+    },
+    "p020": {
+      "source": "tools/sdcard/mons/p020.bin",
+      "source_sha256": "393432370e902b7acefa020b0d14aed4ef303e2029e4144729da1a4ef053b09d",
+      "credit": "sprite/0020/credits.txt",
+      "credit_sha256": "ccb22fe9d24bb2f1395838183a99d1b199e6bf95621c42908eb603f184a2114a",
+      "bytes": 12785,
+      "sha256": "85ca4d4ee2154bf338a1e4b9002831a110d525df7911285e88cabad13484b068",
+      "actions": 7
+    },
+    "s020": {
+      "source": "tools/sdcard/mons/ps020.bin",
+      "source_sha256": "aec9301d2f806dfd963a3d641a5a0c00a6a22cabbc84b537a282bac5edf587e3",
+      "credit": "sprite/0020/0000/0001/credits.txt",
+      "credit_sha256": "e3e7eff0ff6d1769885169444b26ec3c384c2a34706f5e506416f40ae212d21b",
+      "bytes": 12785,
+      "sha256": "c5843f06e032d00d32cb2a4524d6bd3a6dac7aa5f8a0fc6bd0e4ccb3c9dec306",
+      "actions": 7
+    },
+    "p021": {
+      "source": "tools/sdcard/mons/p021.bin",
+      "source_sha256": "45fbc36e8fc1fd9d6406e497122a676be18591c785ce5e3575d82fa3ff74d460",
+      "credit": "sprite/0021/credits.txt",
+      "credit_sha256": "0e76044a3c91ddd9969c508fc0cf122a1f35ac171c6b5e8ea9047b6fd5eeff04",
+      "bytes": 11991,
+      "sha256": "8f86b7a1f4b6efa570e68254503317a4be5ef88ba051b69533ae336d5a9a032c",
+      "actions": 7
+    },
+    "s021": {
+      "source": "tools/sdcard/mons/ps021.bin",
+      "source_sha256": "55dc935ea4a3bc404dc9a1aee1081b1e075f30f11e5737d041afe859eccb4846",
+      "credit": "sprite/0021/0000/0001/credits.txt",
+      "credit_sha256": "f6db5d2fcd87793c44b7e3a5dacad7f90215126b08234c5580db808456a00797",
+      "bytes": 11991,
+      "sha256": "116c0605d218d4caf94317f361f9723f7dca43df5f1bb0b71c83ebc62c9fc5f9",
+      "actions": 7
+    },
+    "p022": {
+      "source": "tools/sdcard/mons/p022.bin",
+      "source_sha256": "d4ce14cd6c23f929a0f988b1e6028c1604eb9d7ba08ae6e136793de17ee9382e",
+      "credit": "sprite/0022/credits.txt",
+      "credit_sha256": "4163fd63943c45286e66f12af4054d11ebe3a2b3957a26c74942f3e1ae928c6e",
+      "bytes": 26181,
+      "sha256": "d0bd95f78faf2cc72ad47e6b5011324f10caa34178b723a6933c9a82b449031e",
+      "actions": 7
+    },
+    "s022": {
+      "source": "tools/sdcard/mons/ps022.bin",
+      "source_sha256": "cf5a7f3d6f6e3e2fd7fbbcf519be4ff01f30eb70c363ed1701546713db399c5b",
+      "credit": "sprite/0022/0000/0001/credits.txt",
+      "credit_sha256": "dc8eaf879f59d9148d2124082e3394654a7c41b239b57354b3822ed21464789c",
+      "bytes": 26181,
+      "sha256": "bb900e80e5d33b722d485da8511f0587768d6f8c0f347d36bc8354bd33bbb9b5",
+      "actions": 7
+    },
+    "p023": {
+      "source": "tools/sdcard/mons/p023.bin",
+      "source_sha256": "96cf02fc6b7f5dd03b50fe63bedb58a323dc57d67b68c5562313fcc4d428fcaa",
+      "credit": "sprite/0023/credits.txt",
+      "credit_sha256": "667c194c10f4b0cfa92cf2e4e12a444b07463a265bdeab83424d040e38bb4055",
+      "bytes": 16249,
+      "sha256": "0c71211c9e79de166ebd2fb6b6dec265a15003033af276c1b8c02a1e02230359",
+      "actions": 12
+    },
+    "s023": {
+      "source": "tools/sdcard/mons/ps023.bin",
+      "source_sha256": "8ac7388c1c162159c2431d6ee152fdd4b143ea1eadee0b989c05ae034a664193",
+      "credit": "sprite/0023/0000/0001/credits.txt",
+      "credit_sha256": "1f1f1c0039e0925da99c06124a2fcc2649e6fbca2c5a358b458a0a6e9b3f0e87",
+      "bytes": 16249,
+      "sha256": "5afb4e385d832a8aec7a6056481ac8e5f2d5dfb76f21caa3f05539d76f957f01",
+      "actions": 12
+    },
+    "p024": {
+      "source": "tools/sdcard/mons/p024.bin",
+      "source_sha256": "c2ff6f63a017737ac47d79151cccc2b875276d1bc15cefb9f7f1e06bc6b25f6f",
+      "credit": "sprite/0024/credits.txt",
+      "credit_sha256": "390738cfc36e34336db9c07e636188b2208031d1f2f1cd300914909da12aa3fd",
+      "bytes": 18423,
+      "sha256": "f8b109d2f4835854fc190e801da23494e1cbc5e1cabddf37fd5185127cfa9ec0",
+      "actions": 7
+    },
+    "s024": {
+      "source": "tools/sdcard/mons/ps024.bin",
+      "source_sha256": "7b2a876afa2643b1ccc5d1ce36b6c2df5cb3a9b67f6bdb3330048a3f65762932",
+      "credit": "sprite/0024/0000/0001/credits.txt",
+      "credit_sha256": "14102eecab0772b1daf1daefd9204082dec90e6fae5adedeaf1371fd9593f43f",
+      "bytes": 18423,
+      "sha256": "9eba1b40841a41ee13005e488713a599ad3e1e451d226921c7d116ff32e57763",
+      "actions": 7
+    },
+    "p025": {
+      "source": "tools/sdcard/mons/p025.bin",
+      "source_sha256": "fe5b34f8923dc18b00b7404bbbe90f7eff1749fdc985ad66ee4317e5c9d0b0db",
+      "credit": "sprite/0025/credits.txt",
+      "credit_sha256": "e5868696fdb34c89de896f1b6b0c4e7c874281ce8de8e1853186e44b337860e9",
+      "bytes": 17025,
+      "sha256": "813d315c67f0ffc903a6b526cb1d98bd1c0a2ddf6cbc8f63a19a74945b4ef992",
+      "actions": 12
+    },
+    "s025": {
+      "source": "tools/sdcard/mons/ps025.bin",
+      "source_sha256": "7e2f587dca5d2c6e802af314c4fb7bd0ccb2abc2ac29e29da3f8ba5c0378c143",
+      "credit": "sprite/0025/0000/0001/credits.txt",
+      "credit_sha256": "d35ada5b10219547ecd88ee1d597de5850d15fffcb6f0583b576a6e27b8f5bb8",
+      "bytes": 17025,
+      "sha256": "40e85825377615c0aab81e606d2bac44c0e4cf17b2308e30c23635e69e1021a8",
+      "actions": 12
+    },
+    "p026": {
+      "source": "tools/sdcard/mons/p026.bin",
+      "source_sha256": "082bc8d6899d4da9ab9079b1048b6155d6ee4983bccc7a2a3969b8408c569caf",
+      "credit": "sprite/0026/credits.txt",
+      "credit_sha256": "08c60c70039e35d247d06e181bc9f800bd932c518faf085741f1174bde12927a",
+      "bytes": 23949,
+      "sha256": "265504a23d60e9a35a9cc4166286d333922e1b5169610b5d0db1e46eed6bd976",
+      "actions": 12
+    },
+    "s026": {
+      "source": "tools/sdcard/mons/ps026.bin",
+      "source_sha256": "8f47b98c99babcfb284c245e901c30c5d44a27ada6ee7fd8c198e71c956c61e5",
+      "credit": "sprite/0026/0000/0001/credits.txt",
+      "credit_sha256": "b0f3f4cc996fe24a795ddcb048943d33217653e507f70727d1ea481198dd835e",
+      "bytes": 19121,
+      "sha256": "4b31f903eb941feeae2ba8fb2c6287b65a5cc4491288f070e99c8f78de1826fa",
+      "actions": 7
+    },
+    "p027": {
+      "source": "tools/sdcard/mons/p027.bin",
+      "source_sha256": "5f25d6e64ec0be905819e1fb18db2e7aebf77d4aa8b9e622b0e0d5bd6a271cbe",
+      "credit": "sprite/0027/credits.txt",
+      "credit_sha256": "448753b3321adfc13559e0da7236257976423922a6d822d11e49a04161b5c7cb",
+      "bytes": 10379,
+      "sha256": "64938cf92ed2606b07fef97fe33f074dd024e7d95074e35f6d870f6f004287d8",
+      "actions": 12
+    },
+    "s027": {
+      "source": "tools/sdcard/mons/ps027.bin",
+      "source_sha256": "42bdc60e90b7a13e3945c34029968327973dad10dac49c11d1642bfc9bdf9123",
+      "credit": "sprite/0027/0000/0001/credits.txt",
+      "credit_sha256": "c8f06c93f520ffbc0c37b0ef21d8bd96c4054b07a962557251f30e213f32d693",
+      "bytes": 10379,
+      "sha256": "ac7e8b8ad294ea50c23a4a26b7a8277f821fa1a17895f68dde81d31f7c536d72",
+      "actions": 12
+    },
+    "p028": {
+      "source": "tools/sdcard/mons/p028.bin",
+      "source_sha256": "8dfcc422a8060974b6590e1e469145ac0b5b97578cbdffc4b479e53629369b80",
+      "credit": "sprite/0028/credits.txt",
+      "credit_sha256": "b04b1ed95e60bb9546856d0bcbc44f1b9cbcd74afdf07d00e610d3f336a162fa",
+      "bytes": 16241,
+      "sha256": "21eb707abae5c589bb9737392d0ff59f811cdfdefcd3bfb48d22de79c99f2fb4",
+      "actions": 12
+    },
+    "s028": {
+      "source": "tools/sdcard/mons/ps028.bin",
+      "source_sha256": "4c6e64446a34e85e3a9ad8ac5f5ed6cab0824315221279d61425e8df2e3aa579",
+      "credit": "sprite/0028/0000/0001/credits.txt",
+      "credit_sha256": "44d9743798f0ce52c781f94cee92a69e1f8cfe01b12ac906929fd18b0a65d4d4",
+      "bytes": 16241,
+      "sha256": "07dc26dc468b5a7faa82470a501bcc32d059650a2cc956821f02c09c1bf7b38d",
+      "actions": 12
+    },
+    "p029": {
+      "source": "tools/sdcard/mons/p029.bin",
+      "source_sha256": "ab5e03b032fe6ed127b9f6953a96a8cbc43bdb2f9ecbcbc7f425bf40bc1a9895",
+      "credit": "sprite/0029/credits.txt",
+      "credit_sha256": "6a68ac9f77a6597bdbdd7e74e64b267f5d79490dc256b74c93a41a382a426a91",
+      "bytes": 13147,
+      "sha256": "aecf0356c16010ab806e86de1b09084d91b70ab0eaf750b9172139ade47f2c61",
+      "actions": 7
+    },
+    "s029": {
+      "source": "tools/sdcard/mons/ps029.bin",
+      "source_sha256": "7e47ee24e6d52f8107e71dde4ef36d8feb6b878929d0ed8fa848668dacb3f1ad",
+      "credit": "sprite/0029/0000/0001/credits.txt",
+      "credit_sha256": "28b9535f62c946fe53a77eff74968911d389c8b926ada78563ba125b2997b037",
+      "bytes": 13145,
+      "sha256": "bc3b6b9029facdb1e1f906aa2e963edab1752d4d2d8198d3a8c5a1a1a9385031",
+      "actions": 7
+    },
+    "p030": {
+      "source": "tools/sdcard/mons/p030.bin",
+      "source_sha256": "cc01c69d29fa4f68dc202888e690f0a0f2a0b24b481c096286ba74e45f92ef81",
+      "credit": "sprite/0030/credits.txt",
+      "credit_sha256": "dec5d24d15a9779ea22337661ddc7a1c892e738fedea8c05ee7e8e0be2d8bdf7",
+      "bytes": 9809,
+      "sha256": "ae4afac731870db1cdcfc8b0ac2440866d36d60e031a0dfd6acb42d7a774aa5a",
+      "actions": 7
+    },
+    "s030": {
+      "source": "tools/sdcard/mons/ps030.bin",
+      "source_sha256": "614d11f0e5c15a7a19ce885278bbcce0d6e81fb3d72a2d3739369fc0eb7970e4",
+      "credit": "sprite/0030/0000/0001/credits.txt",
+      "credit_sha256": "77e584ea53e54631ce88f1e44182a56fd7c0354c81dc03695ee918a3680a751f",
+      "bytes": 9811,
+      "sha256": "155e8bfa1d2775df8f30a7f0aef0aa676e5fe53a0ab6001f75ce4d86e4b87794",
+      "actions": 7
+    },
+    "p031": {
+      "source": "tools/sdcard/mons/p031.bin",
+      "source_sha256": "818e8cd25fa778c81c5a76f99e66512739fab0ea95d96c7946cf6b049046416f",
+      "credit": "sprite/0031/credits.txt",
+      "credit_sha256": "1069a8a5971957df592d8bcdf088c1fb31454fa12bcd6736d2f2f66125fb0d3e",
+      "bytes": 12553,
+      "sha256": "9b7ce78526eef3b580b1893611e138e08009d5341d9fcdcb957e881faae07d61",
+      "actions": 7
+    },
+    "s031": {
+      "source": "tools/sdcard/mons/ps031.bin",
+      "source_sha256": "d99c247130efde75ad21593df87c523b2957b2e44dbc61bd029f0ba08ad0f933",
+      "credit": "sprite/0031/0000/0001/credits.txt",
+      "credit_sha256": "0d086c5cc17f734a042fa5be1520d8fadce87bd0dbcc64314c4b2e9b26e54350",
+      "bytes": 12553,
+      "sha256": "9f39a5ad0d686e1c0fc7d5be1f1ada979ea46e8c0e445c559ec2454b04b58f02",
+      "actions": 7
+    },
+    "p032": {
+      "source": "tools/sdcard/mons/p032.bin",
+      "source_sha256": "ac070dc280f2416ba8664cd57f49ff9e1767f42ac23ce531d623dcf14330f20e",
+      "credit": "sprite/0032/credits.txt",
+      "credit_sha256": "9dcaa1ec7a3a13fa91f6ab26e612d0fc329c1acf57760bb1eb8981cf1e0c3393",
+      "bytes": 17133,
+      "sha256": "6d983029f5e7315cda2905943dcd8b699af814e571f536d5b2955be2fa548fba",
+      "actions": 7
+    },
+    "s032": {
+      "source": "tools/sdcard/mons/ps032.bin",
+      "source_sha256": "1c3a71852d9f42afc735ce13f6eda92a12d15015632b438d5e42bc5418fd9d94",
+      "credit": "sprite/0032/0000/0001/credits.txt",
+      "credit_sha256": "8797c4d9c8e0df2b875f376204f4e8b7b9e90e6040c4a696199d44b09586d817",
+      "bytes": 17133,
+      "sha256": "51ad618f6f7da96ea2d4e5fd2c4d3a8334179020c914e5cfb25fbd16bcbff4f2",
+      "actions": 7
+    },
+    "p033": {
+      "source": "tools/sdcard/mons/p033.bin",
+      "source_sha256": "8038e22fd015f021f474feff3ae5614594820399e1125255a13c0c4143d64060",
+      "credit": "sprite/0033/credits.txt",
+      "credit_sha256": "0574833949b45f83a346d15e2f8b9a8a292321856db2d97d9797e461199b4d6e",
+      "bytes": 18085,
+      "sha256": "cc26f0d4a09985a557971143528812241da1a3d21e58623cf915e647f621d351",
+      "actions": 7
+    },
+    "s033": {
+      "source": "tools/sdcard/mons/ps033.bin",
+      "source_sha256": "0723ceda940680fa43bb391ae47f433a99c01a3bbcd89862951847ecebcc03fb",
+      "credit": "sprite/0033/0000/0001/credits.txt",
+      "credit_sha256": "babb944627569f5b7adaacf83d8cf7b22785f28eb3a5c2b911e995049449701a",
+      "bytes": 18087,
+      "sha256": "e79824102eb5e0457cc72bad7fd2b2574ea9a4170fc467136c9c119f067538bc",
+      "actions": 7
+    },
+    "p034": {
+      "source": "tools/sdcard/mons/p034.bin",
+      "source_sha256": "cdeda97d6e6b7a1c1dd83adbd4a9710fae01d351e2c298def15486d8968358e3",
+      "credit": "sprite/0034/credits.txt",
+      "credit_sha256": "928c290f10ae900e4cbeb220ada8745ec5ae92d13037caf5f69c57857aab7e84",
+      "bytes": 15307,
+      "sha256": "925f96a43f7a2821d18c96fcf540d418da1e7d1d8a94122ab87dbb7a4dc2875b",
+      "actions": 7
+    },
+    "s034": {
+      "source": "tools/sdcard/mons/ps034.bin",
+      "source_sha256": "f1f8796faf72f6b66b27e77d55a465963b3dade29692303e7a3b069a9bf617be",
+      "credit": "sprite/0034/0000/0001/credits.txt",
+      "credit_sha256": "d82ad76ad7ac5ba3dbd347a94717873a4d69c3dda251bb6629a07524d5ced891",
+      "bytes": 15309,
+      "sha256": "26e2d4caf22ce3ec60fd1a076b60c14c9753bb8c764648352b7b483568b95d77",
+      "actions": 7
+    },
+    "p035": {
+      "source": "tools/sdcard/mons/p035.bin",
+      "source_sha256": "7a6742c9c169d2965c1921973430104833ee8929368617e2a9e8da098063c195",
+      "credit": "sprite/0035/credits.txt",
+      "credit_sha256": "3cbf35c324ff57c0d0e8a5485328c1c7c2eefd979e41384c93156c31d2f24095",
+      "bytes": 13617,
+      "sha256": "9fc0518631ee86452dd9db897bdc6519747cae3b0b5ca42048c2afe78bb8eaef",
+      "actions": 7
+    },
+    "s035": {
+      "source": "tools/sdcard/mons/ps035.bin",
+      "source_sha256": "2074538e11ee37ce6e2b67f15ef090ead01b87b2583b67cfbab2d553198b1cfc",
+      "credit": "sprite/0035/0000/0001/credits.txt",
+      "credit_sha256": "0ce1d35151dc6c99596e7259237b0fcb6c79efdbf62049ab3afc9df0ecdd8fe3",
+      "bytes": 13621,
+      "sha256": "d2a508deaae58a9c9348be97f1b998d8471339d28f4f687087f4afd300cef2b3",
+      "actions": 7
+    },
+    "p036": {
+      "source": "tools/sdcard/mons/p036.bin",
+      "source_sha256": "d2e9272fc61a429f2ad377ad395ebf52903389e51bc29aeb1126a2f359a55d01",
+      "credit": "sprite/0036/credits.txt",
+      "credit_sha256": "3a39d266ac77625435a74833cc10efc791b8ecf902677aeb9d12f7f2eb27ad64",
+      "bytes": 16937,
+      "sha256": "a6f84b37feb3c395fdf3aeb12a5b7c48e5799363c77a4be39f9dc6e0da5347a1",
+      "actions": 7
+    },
+    "s036": {
+      "source": "tools/sdcard/mons/ps036.bin",
+      "source_sha256": "451a182c8ba9679627f95be6d550e9866541b86c433dd8ef9d52f9be38117d26",
+      "credit": "sprite/0036/0000/0001/credits.txt",
+      "credit_sha256": "40ba3b5c3c431aafd617cac14c48a72f836023ec8bbbfccd060a88963571886b",
+      "bytes": 16937,
+      "sha256": "9e807528a6462fd1b44be4bd0e71e69909a3becb6b0fdf8d2e26672bb5e43fdd",
+      "actions": 7
+    },
+    "p037": {
+      "source": "tools/sdcard/mons/p037.bin",
+      "source_sha256": "0742ec2b79f3cc60cb8151ee3a37d71b72470d8ad3085812da09d3045a6567e4",
+      "credit": "sprite/0037/credits.txt",
+      "credit_sha256": "1ce879fcef8a4e0fd1c6ac4921a321505fc613837dfad81a31f1a7f38f3eacc5",
+      "bytes": 12053,
+      "sha256": "66ed5e33b5a144e0c8f35567cb6f97803489082cdbf35bed14f60ab86ff168ef",
+      "actions": 12
+    },
+    "s037": {
+      "source": "tools/sdcard/mons/ps037.bin",
+      "source_sha256": "038c8b7bf7b386ace0c48ebf694b037530e68e9ceedbe6984ec466134623189c",
+      "credit": "sprite/0037/0000/0001/credits.txt",
+      "credit_sha256": "fb43604b7c4ff5c17c03bc1cfd5ff015ff27b5ef108120854e28e4db10536d30",
+      "bytes": 12053,
+      "sha256": "78f3c32b0a5535138f37606b65027828fd08f57009f13f3cad906429ef31f4ef",
+      "actions": 12
+    },
+    "p038": {
+      "source": "tools/sdcard/mons/p038.bin",
+      "source_sha256": "b8aa83b9825a69b8acb0298c14dae10435056166afb8462bab3b8b978c17dd45",
+      "credit": "sprite/0038/credits.txt",
+      "credit_sha256": "a48e29d57c340da9b840c9bef1d56e72ee08dc3ad4b8b1f828c0e784dbb6eff9",
+      "bytes": 25023,
+      "sha256": "d952d0ef971463103364d4bb9bdd3cd398b498799134c63640fd03ea1867fdfb",
+      "actions": 12
+    },
+    "s038": {
+      "source": "tools/sdcard/mons/ps038.bin",
+      "source_sha256": "4e6173ce078abbd2383e1b20711bbdf9e2712b4b3b75e1fba1c0f63fc75e002f",
+      "credit": "sprite/0038/0000/0001/credits.txt",
+      "credit_sha256": "936368cca2bc327f431bbdfc24c5e22dc5e06a41fe9f9dc4f6fcbffb28eba445",
+      "bytes": 25021,
+      "sha256": "3d3bc0a9f236d5e885ed17590cbf089da9894d075158eccd86e1fb0f5808c44c",
+      "actions": 12
+    },
+    "p039": {
+      "source": "tools/sdcard/mons/p039.bin",
+      "source_sha256": "f5ae7ae2ac3b0933ad831f8e274d56e8e412436fc0063b159f820f3e53490ae1",
+      "credit": "sprite/0039/credits.txt",
+      "credit_sha256": "8150e6b196bb7687d65d9d0d2b0791e3f26b9ef80bfbadd48b50292aaffb5f9c",
+      "bytes": 12301,
+      "sha256": "c8420817d2ac1b390ae48a51c8db0299fec1422fda032cca5c1945c537c05f2b",
+      "actions": 12
+    },
+    "s039": {
+      "source": "tools/sdcard/mons/ps039.bin",
+      "source_sha256": "0e243e7cffefcb7cff56aada4b329f7dfe1874afd399ef66b3414671abb37343",
+      "credit": "sprite/0039/0000/0001/credits.txt",
+      "credit_sha256": "e6cdd112ecf09275ded7511c8b43d06895891ed91cb79f116dbc827c48946a7d",
+      "bytes": 12307,
+      "sha256": "e24ed6f18c2dcf7d5cc1dd21d59fe67f74936a2b2938ec3eaa84fc76e37bc914",
+      "actions": 12
+    },
+    "p040": {
+      "source": "tools/sdcard/mons/p040.bin",
+      "source_sha256": "7b91de1fd507aecbec453d93d8731d7a3a4a2920e84d5d8e45a812b575c78f06",
+      "credit": "sprite/0040/credits.txt",
+      "credit_sha256": "75b9ba1a671c774df78daa83d5fd4b53ab5aeaf240ce457f3c9858e702b1344f",
+      "bytes": 10705,
+      "sha256": "70b1e4d24498c9427c28eea46fa15916e80b4069d166a2832be5b8f8f0323e2b",
+      "actions": 7
+    },
+    "s040": {
+      "source": "tools/sdcard/mons/ps040.bin",
+      "source_sha256": "01c2c8acdeb3f819bc79e0a94f88b94c4537a1e4849885926c54d0428ea2cafc",
+      "credit": "sprite/0040/0000/0001/credits.txt",
+      "credit_sha256": "faacb7686573f20dbdd4dd811400ba83dd64df304397b97464066d58745868b4",
+      "bytes": 10705,
+      "sha256": "b166a090ba95b46df191cf061f247e5b38c6b1408ced6bf0e3f20e8c7e17bcfd",
+      "actions": 7
+    },
+    "p041": {
+      "source": "tools/sdcard/mons/p041.bin",
+      "source_sha256": "1393f76c59b2ee4cbde659b1f861ad617c912fabc4be0a94dbf76314ee8a8573",
+      "credit": "sprite/0041/credits.txt",
+      "credit_sha256": "3bdb9dddb1e840df8ff59efdc9bdb04a84720bd1d83b79813b68da8eabfdf018",
+      "bytes": 15903,
+      "sha256": "5d84788f5b08a96a2736a1c3a93f6445f4162990086ad08e45ebef8c8793a8dd",
+      "actions": 7
+    },
+    "s041": {
+      "source": "tools/sdcard/mons/ps041.bin",
+      "source_sha256": "25022ca6c0fc62edf7614800c286822f9897e24329c07d5830828d1cc92c3a8c",
+      "credit": "sprite/0041/0000/0001/credits.txt",
+      "credit_sha256": "75bc8ba2cc388e2319e2cce1a12623820fc4ee13cbb0883cd83ecb9fc8a847ec",
+      "bytes": 15903,
+      "sha256": "76335469796f95b2af9b412109e1e1568d42eaf6b4ce76cacae2767b73500bff",
+      "actions": 7
+    },
+    "p042": {
+      "source": "tools/sdcard/mons/p042.bin",
+      "source_sha256": "e659daa40ed574a194fae0176721d592159da6fe6939e1987b325d640f3bd288",
+      "credit": "sprite/0042/credits.txt",
+      "credit_sha256": "2da8ca63344535b1315491032b8813e389e17e79fa4de10fa415ce51a58c26d5",
+      "bytes": 16857,
+      "sha256": "9189f288838490c45d71dd64c414f17570e43ad40e7c6750fd048ad0e81b0091",
+      "actions": 7
+    },
+    "s042": {
+      "source": "tools/sdcard/mons/ps042.bin",
+      "source_sha256": "fe93289ba6a0e122cf47ef94bb991aa888ec7e5ff58132e52bf18fe61ee022fb",
+      "credit": "sprite/0042/0000/0001/credits.txt",
+      "credit_sha256": "820d5c86c7c76f834329e2d5239681b0f72403fbd860e012e4469d79a37692ca",
+      "bytes": 16857,
+      "sha256": "f885423fca0d8eb24add2c7178c7bfc74bd33bcf75d7ddbbbc0ab904a1cca213",
+      "actions": 7
+    },
+    "p043": {
+      "source": "tools/sdcard/mons/p043.bin",
+      "source_sha256": "f3391031417e3e8413739f0c3712eff02e52f1350791cd4917a312f7bbbccedd",
+      "credit": "sprite/0043/credits.txt",
+      "credit_sha256": "6a71d6853de76532d2f34ff5274492d723b5c6b10908de3ebd974f4c4dd0e778",
+      "bytes": 10345,
+      "sha256": "7c554fb692e5f2b6b8df188ef424a1b82d692f36b6a411ed19e5ed6d8bbc114c",
+      "actions": 7
+    },
+    "s043": {
+      "source": "tools/sdcard/mons/ps043.bin",
+      "source_sha256": "492093ed81b6aa76c9b41759091f149e3ca8b0c299993c3c8d3e3b23b2139520",
+      "credit": "sprite/0043/0000/0001/credits.txt",
+      "credit_sha256": "98835f67eaa911e3f1090c4ac2eadcbd38e0f787c8fa732377dc690a4ae8beae",
+      "bytes": 10345,
+      "sha256": "5b092ba976ca7bc4aa560d00bef8f74fba19548d44b2ce7c043c77baf46d2688",
+      "actions": 7
+    },
+    "p044": {
+      "source": "tools/sdcard/mons/p044.bin",
+      "source_sha256": "059c97463bb9801bb684c3aa9d8b779fb4bc7c69b86cc5d191b67d38795022aa",
+      "credit": "sprite/0044/credits.txt",
+      "credit_sha256": "bc32553aa544bb7776034d89e784c3c663fa4933599042032102cbb1a252ae72",
+      "bytes": 11125,
+      "sha256": "00a4f43ca26c6a8809e14c4ff3cc8de174b3dbfd3808f47d493f383f62a91ff3",
+      "actions": 7
+    },
+    "s044": {
+      "source": "tools/sdcard/mons/ps044.bin",
+      "source_sha256": "c2259ccfab04b533cf8a7212bd304dae146558712e3bea7e68da4eefae54d35c",
+      "credit": "sprite/0044/0000/0001/credits.txt",
+      "credit_sha256": "2ac722eda2ffda3aafb2cc1a8b7843f3b53271850bbfe4931697eb12c356f338",
+      "bytes": 11125,
+      "sha256": "d0976fd35fbb448956c6b3358efce62a415417480611040f0fd5500a020c1994",
+      "actions": 7
+    },
+    "p045": {
+      "source": "tools/sdcard/mons/p045.bin",
+      "source_sha256": "ba495cd4d823c8134dd175c6111a0bead77e4819d3b71ee8f4cc6cfc68d66607",
+      "credit": "sprite/0045/credits.txt",
+      "credit_sha256": "90a02e745847e5be1796b11a95e56a938de5d7212ffabb47d02c9c69aa7a9539",
+      "bytes": 17509,
+      "sha256": "6ea206b431fd48e6013d1b7fb0f3a44efe01746ca77cf626fb551c51ae4da5fa",
+      "actions": 7
+    },
+    "s045": {
+      "source": "tools/sdcard/mons/ps045.bin",
+      "source_sha256": "0b1ad9c9f8340381e43f99ef4fabb16ffa8233aa672eca2812f9678ea52986e1",
+      "credit": "sprite/0045/0000/0001/credits.txt",
+      "credit_sha256": "78282de6b5be838a15f1c3591cb5f0aece3c740fa662aba2d6334ed9893124a6",
+      "bytes": 17509,
+      "sha256": "eea1a6d50d20122a81016a97c75cb31c5349957ac69d2bc387b7807d93d9498d",
+      "actions": 7
+    },
+    "p046": {
+      "source": "tools/sdcard/mons/p046.bin",
+      "source_sha256": "7f01651c3d577ab6c0e778ae0b928ec45bff2ba4904912157b7f0c0628028d48",
+      "credit": "sprite/0046/credits.txt",
+      "credit_sha256": "f17d1f3d931ad2c1d2de5846384309306ce2881f6f11aa36fc5452829cb97886",
+      "bytes": 7663,
+      "sha256": "12a730bb157e7d0f08ff91867105abd89f50a252e90f3480fba1d473f1f11488",
+      "actions": 7
+    },
+    "s046": {
+      "source": "tools/sdcard/mons/ps046.bin",
+      "source_sha256": "652f32aeb9d4f553e7939225c795b1b50ec5f7807121efd4adc89e1ce3df8acd",
+      "credit": "sprite/0046/0000/0001/credits.txt",
+      "credit_sha256": "b5b8d68eed78e8a42a4744c1d6f0f0ec1740784d7779adceef1922e65098e94a",
+      "bytes": 7663,
+      "sha256": "12b4f25b196c981d066cf0ec15b000b925b9593fc274648b32ee61a5cfb7dbea",
+      "actions": 7
+    },
+    "p047": {
+      "source": "tools/sdcard/mons/p047.bin",
+      "source_sha256": "28a81eea297165dd169b63a6174a95d238ea803e74c0c0426b65f2723c4117d2",
+      "credit": "sprite/0047/credits.txt",
+      "credit_sha256": "e6b885e1d127f92385e1bb6b7c62ed32e6a651d2d01cd26ba33e4d9a41a69c24",
+      "bytes": 10575,
+      "sha256": "19b9d10ac7f153309377ca84e74268be8e7be4491e6d2be9ea2eeb7894837ed3",
+      "actions": 7
+    },
+    "s047": {
+      "source": "tools/sdcard/mons/ps047.bin",
+      "source_sha256": "15568af8a7e497bcb988dab06f08f66f663f7f05b0535a6b7c1473363a9a3a9a",
+      "credit": "sprite/0047/0000/0001/credits.txt",
+      "credit_sha256": "e88d17e06c137d59fd5bc8682be2a5876f6ad0f930e894ad4d9d6b93e7277928",
+      "bytes": 10581,
+      "sha256": "3e49ba2c9caa31a48b5ffe60b2551bceb07caf2c7bc88a608e7708e9d6dca1dd",
+      "actions": 7
+    },
+    "p048": {
+      "source": "tools/sdcard/mons/p048.bin",
+      "source_sha256": "1aaffdd81920d217c1a5d6a5d8b405626976e22fe2475045aea5684f20190038",
+      "credit": "sprite/0048/credits.txt",
+      "credit_sha256": "49bd274f585e7e18c234b0dfea4c84dab70b21650d8b8acf1b4b8701f57190ad",
+      "bytes": 12837,
+      "sha256": "0336d64ff84faf5e4b00fc5059d8f5f0457a861f366b391c3bd4848f57dffb1e",
+      "actions": 12
+    },
+    "s048": {
+      "source": "tools/sdcard/mons/ps048.bin",
+      "source_sha256": "f078a0a62fd69a6a5a5ba9b8dc722d0c1f72d49f583179b89472853eeccf79ec",
+      "credit": "sprite/0048/0000/0001/credits.txt",
+      "credit_sha256": "0e0250848b9979dfe88bf9c6ce17d9e1695f7a561bc4d6f28dd192f336099e86",
+      "bytes": 12837,
+      "sha256": "bb78d7e4bd10ca8db737c141733a1656cf181a143f433746b01cc5687496fe2c",
+      "actions": 12
+    },
+    "p049": {
+      "source": "tools/sdcard/mons/p049.bin",
+      "source_sha256": "12b3529c7188a4b03877d94408b7f166f23d998553d996ccfad3c02b6f4cbcd5",
+      "credit": "sprite/0049/credits.txt",
+      "credit_sha256": "419f4cb7b2d3b98b9cb3cb34cf86483ab2acd866a30c530c56942d2238e45ee7",
+      "bytes": 21689,
+      "sha256": "883400bdf2625f46d13b87bedd10da4743a8852b1f5462dad36910e5233255b0",
+      "actions": 7
+    },
+    "s049": {
+      "source": "tools/sdcard/mons/ps049.bin",
+      "source_sha256": "b5d82ccfb5dac6ee3eba38b23eb41f0c2394bfbcf6dc98a999d00caf722dc4d6",
+      "credit": "sprite/0049/0000/0001/credits.txt",
+      "credit_sha256": "215a1567fe78a8d93cb9f9e7523667773fff603e7fdf16d0c46ce1c6e90ef6b7",
+      "bytes": 21689,
+      "sha256": "ed1f5aa6280d677c91d5a8650119f0501bf0d47fd411b03b82e134b23f7228be",
+      "actions": 7
+    },
+    "p050": {
+      "source": "tools/sdcard/mons/p050.bin",
+      "source_sha256": "f477ce17f232c35a77014c75ae59225cb2999d736a7e68c08f751cdc944d1ada",
+      "credit": "sprite/0050/credits.txt",
+      "credit_sha256": "f86586f477cf8b8406bf35da3f96b9bacab5393a43825b071aaa59919a9347b9",
+      "bytes": 6531,
+      "sha256": "73bb88dd68bf6d811c760adb5f96478b82039a5c051209bfd1724ef00bd4fc6c",
+      "actions": 8
+    },
+    "s050": {
+      "source": "tools/sdcard/mons/ps050.bin",
+      "source_sha256": "9e721aba8970b14d477fdb235fac6dd08593bb1354a0cc7889f4deffb1cf47a8",
+      "credit": "sprite/0050/0000/0001/credits.txt",
+      "credit_sha256": "647fe722bb0f4222692f4e3b8dee25c6da78758e68ce57a397d1edcff56af87f",
+      "bytes": 6535,
+      "sha256": "0676da0fe38c8ccb793f0e5265ae50d014f4a621d7ecacf53c46797790c526b1",
+      "actions": 8
+    },
+    "p051": {
+      "source": "tools/sdcard/mons/p051.bin",
+      "source_sha256": "e5d6b48fd610be907f452894b38f3a0056caae7d8ab1e0e1aa69076fcefbd34c",
+      "credit": "sprite/0051/credits.txt",
+      "credit_sha256": "980dd12841ed2ebe2038669c5efbb51b1cf62b252af21ba2e5a5de240852b181",
+      "bytes": 14491,
+      "sha256": "78e3a05c0f55732f39b81977dd4a612826af7be1fbd14c5bafabdcb620c3e784",
+      "actions": 8
+    },
+    "s051": {
+      "source": "tools/sdcard/mons/ps051.bin",
+      "source_sha256": "9a8acb99fff66322ab5f663f669ec036c32e306ea4771b38e3f138df2024d8dc",
+      "credit": "sprite/0051/0000/0001/credits.txt",
+      "credit_sha256": "8d43be13ff140161e6d429014888dd43a875684ff68df783ce42900ad3cdabe4",
+      "bytes": 14495,
+      "sha256": "3edd58c61397c07b981855cb6583065dcb0fc5ef08c34dc671a9ab3133b7f5fb",
+      "actions": 8
+    },
+    "p052": {
+      "source": "tools/sdcard/mons/p052.bin",
+      "source_sha256": "61f11c75d0242a4ab5b23f0c8211d36f270965d83fadb7c5b8b430af2ae7e45b",
+      "credit": "sprite/0052/credits.txt",
+      "credit_sha256": "1cfc2cd33eac91b445fc8a04fd47692f56318a81934c8873601b2dcb239efe51",
+      "bytes": 11291,
+      "sha256": "ee145e601d1aea380d28c995185d40d55f91f0f6aa769007836acabd543f64c4",
+      "actions": 12
+    },
+    "s052": {
+      "source": "tools/sdcard/mons/ps052.bin",
+      "source_sha256": "62b2a53a2bee902fe5ba84fb32948b2760486be37aad94c56d3243bc1d458515",
+      "credit": "sprite/0052/0000/0001/credits.txt",
+      "credit_sha256": "9f028f91d5d13c5154bff859bb5a00cf8bc6de6f2c5c3ff8475d907fe5f2ca6d",
+      "bytes": 11291,
+      "sha256": "1856288728b3562a51bdcf6b5d148e703438d100c28b64170487ad106acba80f",
+      "actions": 12
+    },
+    "p053": {
+      "source": "tools/sdcard/mons/p053.bin",
+      "source_sha256": "3ce1eb079b88d6585c29158b823123e10ad146246ba966ea161bc6e3e44e770b",
+      "credit": "sprite/0053/credits.txt",
+      "credit_sha256": "0683d5be7148c3e33274c5cb7d50e83951879b50dcc481662ab92e8290b4b981",
+      "bytes": 8439,
+      "sha256": "1666e827880ee86f9dd6357e1e73db38e45572ac3e53c15a2054f3bd813203a6",
+      "actions": 7
+    },
+    "s053": {
+      "source": "tools/sdcard/mons/ps053.bin",
+      "source_sha256": "ff88e298a1f2e298cad2e3413192a0ffd0ffebb10abf1c82a479f8b4d4bf4ed2",
+      "credit": "sprite/0053/0000/0001/credits.txt",
+      "credit_sha256": "1de8a7c239fc36f0fda9ab69c469af7d746431bf6dfea9333df780d4f2c7276f",
+      "bytes": 8439,
+      "sha256": "7d8f87864509c4297509b9ceb27aed8a3ef2e819a373e40a625eb4868280c17c",
+      "actions": 7
+    },
+    "p054": {
+      "source": "tools/sdcard/mons/p054.bin",
+      "source_sha256": "59010767106eb21f0f9ef3747e40a852fedd0e85c5e5bd70923a8f42f7ae9905",
+      "credit": "sprite/0054/credits.txt",
+      "credit_sha256": "1867720cd98b0685c28743bc8bc8bce82b09326cd8a1bd083c1e1a11196434bb",
+      "bytes": 10255,
+      "sha256": "fa60c56c5a75c5d7fce5d66017212fe062feb6b2f062780ccd56a174c0539dc9",
+      "actions": 8
+    },
+    "s054": {
+      "source": "tools/sdcard/mons/ps054.bin",
+      "source_sha256": "70fceda5f9c56d985a0a9180fb1981baa7c3264f33a52be769ecc466497c91a8",
+      "credit": "sprite/0054/0000/0001/credits.txt",
+      "credit_sha256": "76a52a7010974a58711f6b46f21182f0493cd852c7fd5335adbea73d64e33f19",
+      "bytes": 10255,
+      "sha256": "01e1ad318254abd4c5e4658a7552b105c0e9d79bb0f9b71a6ef6825b9f7bdcaf",
+      "actions": 8
+    },
+    "p055": {
+      "source": "tools/sdcard/mons/p055.bin",
+      "source_sha256": "a2418f2811b030ad26f8e7558a17b45eaeb2edcd150210a1d1a227dc4a7da872",
+      "credit": "sprite/0055/credits.txt",
+      "credit_sha256": "d9880f171831c7ee6b76e05b566fe602f3a0921d9f62e51ab8d941cd3c822e21",
+      "bytes": 14863,
+      "sha256": "cac5c65eb45cd2db9b635301e8c7967e7d46eb28bf38a0fa48a242421a5bbe86",
+      "actions": 7
+    },
+    "s055": {
+      "source": "tools/sdcard/mons/ps055.bin",
+      "source_sha256": "498c4a5564453c4b8bf6cbe059a2999d3d54b7152a1ce83941c779317b0df0b0",
+      "credit": "sprite/0055/0000/0001/credits.txt",
+      "credit_sha256": "cb578c692d461227d5be4f54f3caae4461e6106f7ca0b4497bbae4c4c59f2eee",
+      "bytes": 14863,
+      "sha256": "cad0e50a135c28eba782d611d5ebb2f4d508cf478387643b02de7aa0f5396297",
+      "actions": 7
+    },
+    "p056": {
+      "source": "tools/sdcard/mons/p056.bin",
+      "source_sha256": "bf21f3cbf1c44ca75df5fc774a547cbc68784ef06f5e8b57711c1367a6d64359",
+      "credit": "sprite/0056/credits.txt",
+      "credit_sha256": "72ac3af949580ff14651e66f1ee425e153a5f8dab10bc17ccd57a4bc800275c6",
+      "bytes": 15667,
+      "sha256": "89313fee17d2388fa3ded93776abcebe5a75409196433db859fa2008f53fa7f6",
+      "actions": 7
+    },
+    "s056": {
+      "source": "tools/sdcard/mons/ps056.bin",
+      "source_sha256": "8704ace05a3aa87d71838089131b80640ea7fe916f91ee1e03da09ee42496f58",
+      "credit": "sprite/0056/0000/0001/credits.txt",
+      "credit_sha256": "e0342e6175d89e298e409de11dbb3e2caf4964310758f81401890f03be96b17d",
+      "bytes": 15673,
+      "sha256": "8e61265377e7f5ba1cddffd49f9a1f983ea6910d89704fe91e674f32f871cbb1",
+      "actions": 7
+    },
+    "p057": {
+      "source": "tools/sdcard/mons/p057.bin",
+      "source_sha256": "e9a48b894580e3ca435f193df30d4ca3556aff02a7eb25752762f48afe5f8060",
+      "credit": "sprite/0057/credits.txt",
+      "credit_sha256": "c34544811904b5d4889c11574579e98640ab9e3923d88381c077e520bd18857f",
+      "bytes": 16045,
+      "sha256": "a2717226fd36c3058de2bdae19dabd74bb3417c0ff16f413b2467ce4df59a9b3",
+      "actions": 7
+    },
+    "s057": {
+      "source": "tools/sdcard/mons/ps057.bin",
+      "source_sha256": "bf1f9623865a65da07f4600d269a71367fa10caf35656e82a12c336e75e35db3",
+      "credit": "sprite/0057/0000/0001/credits.txt",
+      "credit_sha256": "47ed3657c9ff77de26ad580c8a1afaa849a0dc7a7db31ba766647ccd42e9ee89",
+      "bytes": 16047,
+      "sha256": "e6df4768b3f76e4609106e907e33cc8aa97aeca5fadbbc45e453da523eb1fd61",
+      "actions": 7
+    },
+    "p058": {
+      "source": "tools/sdcard/mons/p058.bin",
+      "source_sha256": "ed4ba885fa56bb058c348b08b3b56e9146793b0bfa41fa18206271097015e9e9",
+      "credit": "sprite/0058/credits.txt",
+      "credit_sha256": "ce2914a43b4658a88c8a33e23052a9d0c2df6d025c2013de76e5e4d38633c238",
+      "bytes": 10161,
+      "sha256": "1abeab0d9ac448a52706daec43592f43d88f710517cc4e71bd3c681a07843780",
+      "actions": 8
+    },
+    "s058": {
+      "source": "tools/sdcard/mons/ps058.bin",
+      "source_sha256": "2703fcdff476905e016ace7c660b6946eda33e0cb8bb91dbb653ef4aed088eed",
+      "credit": "sprite/0058/0000/0001/credits.txt",
+      "credit_sha256": "81fea6cadaea7298c07e5998d8500557eb3815157a34e9d41d4abae9a44a56bb",
+      "bytes": 10165,
+      "sha256": "f7fe60e17b17f0d9f3aea50aa72e95c5512f0dfaf94a558234a7912575c71c38",
+      "actions": 8
+    },
+    "p059": {
+      "source": "tools/sdcard/mons/p059.bin",
+      "source_sha256": "01254b6465fd3910def999680d53ba6dfa9a4c73b8ff609a3616a1e4bb77ee03",
+      "credit": "sprite/0059/credits.txt",
+      "credit_sha256": "2544e869a0ef06af1690e063445de946f182622aae3d2747b88c900ee1ba60fa",
+      "bytes": 11643,
+      "sha256": "86eb354a1d4e172a406d96b4ca18036a9cc087cce1f5fec58d288f431618c386",
+      "actions": 7
+    },
+    "s059": {
+      "source": "tools/sdcard/mons/ps059.bin",
+      "source_sha256": "f91b2666b405df374a1281438244813346d92f62d51f38ed223962069417d72f",
+      "credit": "sprite/0059/0000/0001/credits.txt",
+      "credit_sha256": "87638e0e6dab72217b83da4a48425b87d6b7c266097299b096e3712107b3d2e7",
+      "bytes": 11645,
+      "sha256": "aab4c206d145ab4206ec439585cb9c1cd9b273beaf0a86354d7f0231400ecf9b",
+      "actions": 7
+    },
+    "p060": {
+      "source": "tools/sdcard/mons/p060.bin",
+      "source_sha256": "de1b48eb16d4af04eba643da1b997e39a95cbc6574eca27b8c96b3f754ea541e",
+      "credit": "sprite/0060/credits.txt",
+      "credit_sha256": "0c0ab54cac8a57f6c4a2cfb984f40d498d9b16e419d5eca36af908bce9f773c3",
+      "bytes": 13609,
+      "sha256": "59ec128b20b4f5e64feaa110ede5df69336f06adec874a3e0ed36ff005fb18a7",
+      "actions": 7
+    },
+    "s060": {
+      "source": "tools/sdcard/mons/ps060.bin",
+      "source_sha256": "8f6c917e9c85a7f2fcc4917f22d309d4fd999430cb8f204f9f1977ed80ead361",
+      "credit": "sprite/0060/0000/0001/credits.txt",
+      "credit_sha256": "e724cbe15fb6af0b07d958bd9990b661dd1e616111cee0f5adfa2dc293e8cb90",
+      "bytes": 13609,
+      "sha256": "d7af37f2e818c63460bc64d291ff617cb25160cba0d41ee8f9568eaed701f06a",
+      "actions": 7
+    },
+    "p061": {
+      "source": "tools/sdcard/mons/p061.bin",
+      "source_sha256": "a89a190b59996ce0b0b5bfd5de1302327d9b31fc0d18e263775090e5673b586c",
+      "credit": "sprite/0061/credits.txt",
+      "credit_sha256": "f1871d03c0a48d852683dbb40db76a9d54628bf85f300f77c7fe93f2e3106e6c",
+      "bytes": 12779,
+      "sha256": "902e667e31ef0a1ccfaca7ceefe895ed2cabdf28cb9657498771034091c39629",
+      "actions": 7
+    },
+    "s061": {
+      "source": "tools/sdcard/mons/ps061.bin",
+      "source_sha256": "94e574760765e53f38bf77f9f8839b96b3949716ce243422ccdfb18495e321a0",
+      "credit": "sprite/0061/0000/0001/credits.txt",
+      "credit_sha256": "580dc40c2dcc21c04382daa2ef5e5f278be467eb23c1608e3175b2fc64e57c2e",
+      "bytes": 12779,
+      "sha256": "cc319505eb1fa4deae7298154ca54d946fa9aa9c979433debe1ab1aa2515c0b6",
+      "actions": 7
+    },
+    "p062": {
+      "source": "tools/sdcard/mons/p062.bin",
+      "source_sha256": "b830a0e3767fa6fa56d22620cda437663cf231b94b7314054f553b0a7799af11",
+      "credit": "sprite/0062/credits.txt",
+      "credit_sha256": "73c798f2de5ccaa33f3370be249bc846003cacb335976c4e34953d981356dad5",
+      "bytes": 14297,
+      "sha256": "b87d9e22d6d3958d3831ee148bd3531fb3979ee5b0e1a8ab5fc4a7dcf8ed9f79",
+      "actions": 7
+    },
+    "s062": {
+      "source": "tools/sdcard/mons/ps062.bin",
+      "source_sha256": "3dcc4ee076cb20eb33a0653d15f66fa9eaeb31a143f092eed89506791be236a6",
+      "credit": "sprite/0062/0000/0001/credits.txt",
+      "credit_sha256": "fb02baa36d407979063be2f33ceeb1994cf2670b31ec4b11c874fe72921a79cd",
+      "bytes": 14297,
+      "sha256": "2b86b676d4331548e08036f683ede6c3d9016691231804aa927bcd9b641b6cef",
+      "actions": 7
+    },
+    "p063": {
+      "source": "tools/sdcard/mons/p063.bin",
+      "source_sha256": "215a981657cda480ac391cd67e61c5c7cbdb11ce9a368a1ae96e4080f35935fc",
+      "credit": "sprite/0063/credits.txt",
+      "credit_sha256": "cda14edb16346a1602a1297745f3d51933893003ef0a8cc138801ebe5f707ed8",
+      "bytes": 17099,
+      "sha256": "1576c26b7bf23918fc781f75f50e1903a703c1d4672b75afe0df38c76dd7c4ff",
+      "actions": 12
+    },
+    "s063": {
+      "source": "tools/sdcard/mons/ps063.bin",
+      "source_sha256": "6d70a44f3b539fc01a9c213e9dcb215614cac1abf2b32eec49baa5ab9f8d2e48",
+      "credit": "sprite/0063/0000/0001/credits.txt",
+      "credit_sha256": "c0945ca45db5f28a3d054bc553b766e9646337ebbe2f2ec5c7a1ced301b895d3",
+      "bytes": 17099,
+      "sha256": "8520fa17657ef0a16a32a164c155ccf2926739e7007a21cd250464882e6002d8",
+      "actions": 12
+    },
+    "p064": {
+      "source": "tools/sdcard/mons/p064.bin",
+      "source_sha256": "662bada931bf382ca38ad04139f93b2c6527efb6be543776bcd455fceefa65ad",
+      "credit": "sprite/0064/credits.txt",
+      "credit_sha256": "da027fd4eb552d32e5346a723fb2f22d105030e54548296aa1dcee0d5be94dec",
+      "bytes": 18667,
+      "sha256": "8d4373d79462dcfb1412806b943083a6573623b1c218bc64437f38ec49d5b433",
+      "actions": 7
+    },
+    "s064": {
+      "source": "tools/sdcard/mons/ps064.bin",
+      "source_sha256": "ff5e325948e2c20113cdd04892b21ce788a9e11a14b3cef7f89b3e90517dd5da",
+      "credit": "sprite/0064/0000/0001/credits.txt",
+      "credit_sha256": "1d0e2c0e88bb050e5a581d1ec078b8e116bca0c0171920bb5231c1a092b3761d",
+      "bytes": 18667,
+      "sha256": "b12f0dfdac88346177c78abddf66b4462ba5006a53f1c32d90f3bd0ed9aaf1b6",
+      "actions": 7
+    },
+    "p065": {
+      "source": "tools/sdcard/mons/p065.bin",
+      "source_sha256": "dfefb4ebfcc9aa271aa9f335d2c46b683caebda587cf3adc25746ee148c47755",
+      "credit": "sprite/0065/credits.txt",
+      "credit_sha256": "1353007bbf4de6233a149b9758f52221e5be5064ff3f6fe59db0e54a622cca10",
+      "bytes": 16475,
+      "sha256": "0e6b9bd60599c93ab2202fdf7a050a25ea14657619654c23af6fa5ca1b6b1982",
+      "actions": 7
+    },
+    "s065": {
+      "source": "tools/sdcard/mons/ps065.bin",
+      "source_sha256": "faf22f8593266e8f72ce69d84f7a66600b3b10cb1b86b98dac228da9b0256525",
+      "credit": "sprite/0065/0000/0001/credits.txt",
+      "credit_sha256": "3232a659bcc11f91d3ee6c1be0977894224b6f5d2a267deb5bbba87fca56286b",
+      "bytes": 16475,
+      "sha256": "5249aa3e7cd1391ab7be1d48fb534ead914c314368e1d91a39103b007c8981c1",
+      "actions": 7
+    },
+    "p066": {
+      "source": "tools/sdcard/mons/p066.bin",
+      "source_sha256": "a0cd1ae25dbb114dabaf5b15c1f6728ecd4b167c434316a502c1344bd16f6d70",
+      "credit": "sprite/0066/credits.txt",
+      "credit_sha256": "37ce381c6366ae82c4e84014218788e852376612f4e585eccab600ad124e2305",
+      "bytes": 10369,
+      "sha256": "46eee56b8f55877674223396d49779aaa5bf2700f6d2ae9fa8fa21c05394e05c",
+      "actions": 11
+    },
+    "s066": {
+      "source": "tools/sdcard/mons/ps066.bin",
+      "source_sha256": "346cd584aaf723c1823b77a99ab35f651421736034ae8fddeffaaa97c3dd4e0e",
+      "credit": "sprite/0066/0000/0001/credits.txt",
+      "credit_sha256": "3ccbe1a4e49021c35d00318148cd44dd5b1f4c44ba8319d4ed3b93ea61454930",
+      "bytes": 10369,
+      "sha256": "e82c7d0bef96bf8b0767297e171710d2c37354a1421e3faa04aa72b9032118a9",
+      "actions": 11
+    },
+    "p067": {
+      "source": "tools/sdcard/mons/p067.bin",
+      "source_sha256": "f0a1bc3e2ed84f1959db10fa733c0b063dd2c93c9788d31b0532a7c08ceeef94",
+      "credit": "sprite/0067/credits.txt",
+      "credit_sha256": "df258ccb5d3ceba778ce9aeee0273398a1df61092ade82723023a47a0b47e1f4",
+      "bytes": 11759,
+      "sha256": "186d8211d9d3535c9398d9a12749da3bf48a24231ce157095a2b9fc357839a92",
+      "actions": 7
+    },
+    "s067": {
+      "source": "tools/sdcard/mons/ps067.bin",
+      "source_sha256": "155de17b9a843423f906e3a4feff3a614e45354e48d773f160bcad7f5a1ffde1",
+      "credit": "sprite/0067/0000/0001/credits.txt",
+      "credit_sha256": "391c86b53608d23d1305f974eb0a299f03d3a92272c97bdd9192c702a02d6899",
+      "bytes": 11761,
+      "sha256": "f37d19d9bdbc62786cc192a5d1b8a30d90b7422228c7fb5ed528e6f02f304c8a",
+      "actions": 7
+    },
+    "p068": {
+      "source": "tools/sdcard/mons/p068.bin",
+      "source_sha256": "dbe9c41f53193f78b51a6499f9f4aebb46ef4c66abf04666501e6b91d26f4f64",
+      "credit": "sprite/0068/credits.txt",
+      "credit_sha256": "9ddf1801bea9fd4d20fceefaad843350ae72f9d2a2193db47745b19511b5c72f",
+      "bytes": 20269,
+      "sha256": "c9b6a692e19e614db9770d04e42ab867dc2e9a715df28d699063ad8723a045e8",
+      "actions": 7
+    },
+    "s068": {
+      "source": "tools/sdcard/mons/ps068.bin",
+      "source_sha256": "6178a041de9459dd2cf3fdb6f63b32bb8b7ddec88ef5eb92d1fe3c0344c2e84b",
+      "credit": "sprite/0068/0000/0001/credits.txt",
+      "credit_sha256": "02d909f51f457d00981438455a4d1c2064961b8f9b023c8cc247e6e259ef22ae",
+      "bytes": 20269,
+      "sha256": "feea5aeadd3a08fda74e9a93f890f478a423382e2ecb601dcc3f161c194cb936",
+      "actions": 7
+    },
+    "p069": {
+      "source": "tools/sdcard/mons/p069.bin",
+      "source_sha256": "30f532bc9ed28d94b8ce75be748abe3e4f2b7fd66b697ec0cd8fcbf32fc41dfc",
+      "credit": "sprite/0069/credits.txt",
+      "credit_sha256": "42b8c134f4f2d0881356999a3b9a423107d9872f89f832a7305c51f3ca5dd846",
+      "bytes": 6499,
+      "sha256": "83e0a842da1e7c52ff0a93d0961a9a313f4cbaa76b20d028f86689edd080ac7f",
+      "actions": 7
+    },
+    "s069": {
+      "source": "tools/sdcard/mons/ps069.bin",
+      "source_sha256": "b26c83fefc76bb3d60caf4b719173c7104fe40aa89761a654c4ace420ffccdb8",
+      "credit": "sprite/0069/0000/0001/credits.txt",
+      "credit_sha256": "9fe6e295a56cd0b2912e85738753ca110f9a910c5269dc388253b86b80face46",
+      "bytes": 6499,
+      "sha256": "e140225c8bd3faf7cb49192f53b2a75e0f3670cf52caa2073be75ae3398afa39",
+      "actions": 7
+    },
+    "p070": {
+      "source": "tools/sdcard/mons/p070.bin",
+      "source_sha256": "557e8d0b148915e3f7f30f64f01b10492db6aa509346d5eb7ba8e7fdbdd9b11b",
+      "credit": "sprite/0070/credits.txt",
+      "credit_sha256": "2c46d945eb7799658dae93f1a7967539f38dba8d0837a93a3734ac7676156e28",
+      "bytes": 9813,
+      "sha256": "452372fece54e300e71fa5d1f3b120de4d116fff4610d638a11d8387ac2f77f0",
+      "actions": 7
+    },
+    "s070": {
+      "source": "tools/sdcard/mons/ps070.bin",
+      "source_sha256": "a1804ceb28a49c7c9a5ff01df4937a444240ad53146aacb6e8ec4b30f8054e33",
+      "credit": "sprite/0070/0000/0001/credits.txt",
+      "credit_sha256": "05e3f17629faf512642b0e6ed9847797eca6efbb56d3efadfbf27efb6b19b01c",
+      "bytes": 9815,
+      "sha256": "f86b1abfceeccd264337a16038888220eab8cc112cd81a8815103ebaf62ff05d",
+      "actions": 7
+    },
+    "p071": {
+      "source": "tools/sdcard/mons/p071.bin",
+      "source_sha256": "09809737e0e65657116be7a8d7b26d2595d385c537736c54610f3742c7be76df",
+      "credit": "sprite/0071/credits.txt",
+      "credit_sha256": "a76fa5254ae54763e7901124d1da2f8f383962d3533cde445d0efde1f2c9c404",
+      "bytes": 20283,
+      "sha256": "075996fd298061a8b891778b351b86dabafe73b9ce977a5902e55d6aa992089c",
+      "actions": 7
+    },
+    "s071": {
+      "source": "tools/sdcard/mons/ps071.bin",
+      "source_sha256": "94ddaf0d1c315ee3742aeec8cfd0291fced8d2eff9ff44ca3e2c46d674087774",
+      "credit": "sprite/0071/0000/0001/credits.txt",
+      "credit_sha256": "ba8c8388395867c6c39db19bdea60a51024df78e9e5f8429da19eacbabf0caa4",
+      "bytes": 20287,
+      "sha256": "56074e3c2bb094f921244e142cf81c787ff9f2836428592f198b936f40f8b2db",
+      "actions": 7
+    },
+    "p072": {
+      "source": "tools/sdcard/mons/p072.bin",
+      "source_sha256": "1476713790cc97bb4303ca55393ef5f95edfd782508d937fd815cf3f8f16dc3b",
+      "credit": "sprite/0072/credits.txt",
+      "credit_sha256": "c1985d4891ae9989df0ff4bc6a5dec11c6cdb57ae3e8db435458d0ba2698ac1d",
+      "bytes": 11071,
+      "sha256": "af5a1d3dcf448204abb33ab39dc6a0de093dbd8424e0a5a83c70fac8b760426f",
+      "actions": 7
+    },
+    "s072": {
+      "source": "tools/sdcard/mons/ps072.bin",
+      "source_sha256": "74d0532a5e09b8146f91afbb09f4eae606ff5aabec2a0bbea031f3a74b911d8e",
+      "credit": "sprite/0072/0000/0001/credits.txt",
+      "credit_sha256": "ca733e28685545cb1900e87f5b8f4bb0a79cb5463e9a53fd90fe2446a1c94d0b",
+      "bytes": 11071,
+      "sha256": "62aa12c703f2908da9052f440796dcfa2e73b70f8a0f5f9064cd37635fba3bac",
+      "actions": 7
+    },
+    "p073": {
+      "source": "tools/sdcard/mons/p073.bin",
+      "source_sha256": "2dae8430778a646537d83bea916acc001109d0f768f9fe72ce27a06be9058cfd",
+      "credit": "sprite/0073/credits.txt",
+      "credit_sha256": "8b7836e878d1fd56454d90c44e28c689bdd4c50cfcd3b3b19529d72a1edf4e74",
+      "bytes": 13499,
+      "sha256": "be8e44091692eacfaab2ab21d50e93faa31d1891a794ad994be87f18dd755e59",
+      "actions": 7
+    },
+    "s073": {
+      "source": "tools/sdcard/mons/ps073.bin",
+      "source_sha256": "ef1c13fc40003e70ec1169cfdd584a05d8d8d374070eb0fe1d7153c725276fd1",
+      "credit": "sprite/0073/0000/0001/credits.txt",
+      "credit_sha256": "02c90d29a81df1c9b411a4907ad1817898fccfdfb64c862450044093ccaa732a",
+      "bytes": 13499,
+      "sha256": "6afe0f49bb548866374d23b9a00384a0d76142b9bf66d8857a0bbae9e06f75dd",
+      "actions": 7
+    },
+    "p074": {
+      "source": "tools/sdcard/mons/p074.bin",
+      "source_sha256": "059a1a034d5f7963000dfc18e6ab57b9033e005b428e609ae88e92af1ce5b636",
+      "credit": "sprite/0074/credits.txt",
+      "credit_sha256": "9fa93fd45cce8581d83373f822597dbc4e33a00d749a7d183951f36dc6b2af33",
+      "bytes": 9419,
+      "sha256": "3c3d326956cc7dae4fcb67a1ee82b873aaf468fc91f127c944c549d9c58fa94c",
+      "actions": 7
+    },
+    "s074": {
+      "source": "tools/sdcard/mons/ps074.bin",
+      "source_sha256": "92885f4db709438acde0920c121e6a619f2e015fe0c6d9aa96ad397582be887b",
+      "credit": "sprite/0074/0000/0001/credits.txt",
+      "credit_sha256": "79fbfea70f1c4e0a50ad9f2da4c1146edcddf579f44bd0284c96cbf330c6d57c",
+      "bytes": 9419,
+      "sha256": "b787587c9ccc33aaa49d8b830fa7fd9643e2340e569c83d1c589b802fd4bf488",
+      "actions": 7
+    },
+    "p075": {
+      "source": "tools/sdcard/mons/p075.bin",
+      "source_sha256": "bf6beb0f97fee2dbecf0b9d98dd6b4d7c5e1a8e29c3e00611f763220d814d326",
+      "credit": "sprite/0075/credits.txt",
+      "credit_sha256": "fbb985f756cd5f4564d31ee5ba4db8c905e07eb13aea2091b04c3c960c50459a",
+      "bytes": 18453,
+      "sha256": "f13e9aa06453be623037da3ee5d442de87747ed48a873ea6c0591fa67f28af0a",
+      "actions": 7
+    },
+    "s075": {
+      "source": "tools/sdcard/mons/ps075.bin",
+      "source_sha256": "fc0ee54194bd2fb2197678b58aef2d325bf7d53b3d4ac653652aa293f17afa11",
+      "credit": "sprite/0075/0000/0001/credits.txt",
+      "credit_sha256": "79eaf29b7c7e0de8308806b0b9601a44321d371e5d7237b68c920696aaa3ffb9",
+      "bytes": 18453,
+      "sha256": "526a767b02ec35d2ea8236583a0e575bc6d4fb0a7e08c6de54ca50f393c61c55",
+      "actions": 7
+    },
+    "p076": {
+      "source": "tools/sdcard/mons/p076.bin",
+      "source_sha256": "6fcd5ec2fed852efe79be5fffc78d069e6696373a8741c83e9e43c5528f59311",
+      "credit": "sprite/0076/credits.txt",
+      "credit_sha256": "0dd43a7a6e5173f6bf61ef66cc7654ff03ee1dc3324df2e5ec2740aa655fc87e",
+      "bytes": 10849,
+      "sha256": "02e440df7278ea959570d8797cf0bdc9b0663fec512378efc2b63d473ca3c5cc",
+      "actions": 7
+    },
+    "s076": {
+      "source": "tools/sdcard/mons/ps076.bin",
+      "source_sha256": "751e01bb302dc599879bf55c39f70a9f508262bdb4a5b27ceaac6d77adeaf362",
+      "credit": "sprite/0076/0000/0001/credits.txt",
+      "credit_sha256": "8405f8b88ec1f4523b84b5cfa955f4d30158179cdd639b162cce7e268f9ff53a",
+      "bytes": 10851,
+      "sha256": "90cc3af5b11d0a5e15549d635a2d9b308db711ddf9cea1eaca84a0ebfbb79f0a",
+      "actions": 7
+    },
+    "p077": {
+      "source": "tools/sdcard/mons/p077.bin",
+      "source_sha256": "fe328ffd79dbfeea1b6fa2f36f5c2c612e385cc0fd986e104e42ed06c7e19ad1",
+      "credit": "sprite/0077/credits.txt",
+      "credit_sha256": "e9292e1a379196af1ec0a8519dfb8e6ce086ebd3342ce8fdf94fcd9ff8e87ad3",
+      "bytes": 15571,
+      "sha256": "e2ecef43be9ef7695cf74edbd23225033f103e42249be3f941005b33e82bf6ac",
+      "actions": 12
+    },
+    "s077": {
+      "source": "tools/sdcard/mons/ps077.bin",
+      "source_sha256": "33709a801274e05059ecd9c77cd2d447b667b1afd373bec562310584f0396b2b",
+      "credit": "sprite/0077/0000/0001/credits.txt",
+      "credit_sha256": "38897eed972b936dbf80857a1aec547147ab132e825d165c89c9d900fe4d4274",
+      "bytes": 15575,
+      "sha256": "d8e85e083ad67beb872672d71cd60e87c50ff0986ec272e91b11c0d90c0d6984",
+      "actions": 12
+    },
+    "p078": {
+      "source": "tools/sdcard/mons/p078.bin",
+      "source_sha256": "36012d8be87b6f77f003c124f921d2315fecbb32a2bdd3cb6b9631b4a36312ad",
+      "credit": "sprite/0078/credits.txt",
+      "credit_sha256": "24c6547f2556bdb1a5a7420ed8244115060975c44e6f9ae6600970c56698adf0",
+      "bytes": 22583,
+      "sha256": "139cd4c127a7246b90f4740b8b67597bea6124540eb894b0d5e9fbcb901925d7",
+      "actions": 7
+    },
+    "s078": {
+      "source": "tools/sdcard/mons/ps078.bin",
+      "source_sha256": "57478a4145c4245a9366c17d46969486a855e7d2698eae360fee2432836d870b",
+      "credit": "sprite/0078/0000/0001/credits.txt",
+      "credit_sha256": "2d377186f6a6b2fee6ebb031d8f80fb0da0b038d42085e80a181c921de905bee",
+      "bytes": 22583,
+      "sha256": "2747f9c8910d2469b2967db50fd19281d0db55ffe7e8c5497190c9e107f63243",
+      "actions": 7
+    },
+    "p079": {
+      "source": "tools/sdcard/mons/p079.bin",
+      "source_sha256": "342c07f173c2f12124c77dbcb38350693d600704fb453ed3e8a646d7e81936ee",
+      "credit": "sprite/0079/credits.txt",
+      "credit_sha256": "93d80ccea661563c147654c34649fa075e53cbfd8a2a00d48ba48e5c504efb6b",
+      "bytes": 9899,
+      "sha256": "60c4374f488656bc1b3f405615c8a5e47dcaf2762b8ea1df34418764046acaaa",
+      "actions": 7
+    },
+    "s079": {
+      "source": "tools/sdcard/mons/ps079.bin",
+      "source_sha256": "4e5e260d5ac6504bc053d008bdb366c2369bfd5acc3177d467d26c09daba7cd4",
+      "credit": "sprite/0079/0000/0001/credits.txt",
+      "credit_sha256": "3aca557bdd9950c6d63e112f6aad5d03b3fa2af15525cee9747cc3cd85eccc7f",
+      "bytes": 9903,
+      "sha256": "a1aabb4cb29d0a45e0b4998f903926fb4c62fe4bbfb14b5b6fc9eb6e27e6000d",
+      "actions": 7
+    },
+    "p080": {
+      "source": "tools/sdcard/mons/p080.bin",
+      "source_sha256": "78a5b2fcd68eff19f5242d8a0ee8050747bf73f80ddb1923a7ad2706270e8c52",
+      "credit": "sprite/0080/credits.txt",
+      "credit_sha256": "0ed506ba1f521919e5e152835111cefdb37084d76c803d33730e98a903cb0433",
+      "bytes": 10599,
+      "sha256": "e0a141b697c6dc68738a6438ba9c267d924a024813cc1fd77ede55b717719356",
+      "actions": 7
+    },
+    "s080": {
+      "source": "tools/sdcard/mons/ps080.bin",
+      "source_sha256": "dad46e57f7516b32f8ac4ed1ec7788ef573e9da4c11babf24470d19867b4f2ba",
+      "credit": "sprite/0080/0000/0001/credits.txt",
+      "credit_sha256": "2b3c571e009799a79fd474697f7c2eff02bbf063e41be79dfe940b6ec9d57124",
+      "bytes": 10605,
+      "sha256": "d29e4c7276829e019dddad72bbf7357fea6b3206add02518aa6bd94d867e532d",
+      "actions": 7
+    },
+    "p081": {
+      "source": "tools/sdcard/mons/p081.bin",
+      "source_sha256": "ed984a7a0c29923b0570ed0d28a1a5d712793b5b2ad2e5bd6491c3d354d5f9d1",
+      "credit": "sprite/0081/credits.txt",
+      "credit_sha256": "5abc7e0813b0c73e69dc521dc695640b5d847d0e1f0f26f8811f999d1c10f7c9",
+      "bytes": 6759,
+      "sha256": "f813d3a07c05ff14d0ed53b54dab8bce237d7cd9e32dbeba12574902a0475231",
+      "actions": 7
+    },
+    "s081": {
+      "source": "tools/sdcard/mons/ps081.bin",
+      "source_sha256": "d84b473d271f29b9c4f225d60b8688002bc5466531781da2d8c07828ba33ad67",
+      "credit": "sprite/0081/0000/0001/credits.txt",
+      "credit_sha256": "4b4bd959ed1d380a418972da0db72dd4eb2e0e8737d2dff3298f22b0cd362b49",
+      "bytes": 6771,
+      "sha256": "e8f68d5d7af63bac3aa8e9c16a4e339fe68468e23a4b59eb59694652866ddfba",
+      "actions": 7
+    },
+    "p082": {
+      "source": "tools/sdcard/mons/p082.bin",
+      "source_sha256": "e47e53e5e5d942e1e3cc9864a105776fa6dc61f292f928198be034dee7e85dcf",
+      "credit": "sprite/0082/credits.txt",
+      "credit_sha256": "6c392ea4ccd9bd0f14aafcc85aacedfbcf3e0e841375070e7200cf8f3af123d8",
+      "bytes": 14783,
+      "sha256": "bf36279ac5c1df0ebe3a6054d10667785033251324cc62da9a5acdb1023b18e2",
+      "actions": 7
+    },
+    "s082": {
+      "source": "tools/sdcard/mons/ps082.bin",
+      "source_sha256": "9975801150f2fecf416f111b2ee7e09322ec8fcb06b5cba484aec3e114462428",
+      "credit": "sprite/0082/0000/0001/credits.txt",
+      "credit_sha256": "594eb5254eae5c20ff94b7d259f062e1186383ace932b20eff898bd8a1ba0376",
+      "bytes": 14793,
+      "sha256": "c4fa2fa7ced48bf6ba04bc9a3fb1fd2f4a1a4bfabb148a58d488d7ffdb0a811e",
+      "actions": 7
+    },
+    "p083": {
+      "source": "tools/sdcard/mons/p083.bin",
+      "source_sha256": "4b9d44d9b8cdc98626a6075a2ac43a39a5f4b7af8305e9b388eec58860474265",
+      "credit": "sprite/0083/credits.txt",
+      "credit_sha256": "f7fed6a0b91dc61b2765a6ec023c2e609fca638ff6f3b02113900c5bd29e242b",
+      "bytes": 10023,
+      "sha256": "2488cff9b0cafbb7eada4c1a5bcf2b6198488e911142803dc1eb1eb520784939",
+      "actions": 7
+    },
+    "s083": {
+      "source": "tools/sdcard/mons/ps083.bin",
+      "source_sha256": "c3edf155fa96ef695a431e858f97d8a98725e84a839d585ebc9566ae16878b36",
+      "credit": "sprite/0083/0000/0001/credits.txt",
+      "credit_sha256": "bfe2d953226e0d38f442a0e190e497f095bd1bf62e892e45eac91ce004e5b5f3",
+      "bytes": 10033,
+      "sha256": "be42a91a343f8054e048981232e99b2a7816d135e2c200298bbf2ccb89a6c59d",
+      "actions": 7
+    },
+    "p084": {
+      "source": "tools/sdcard/mons/p084.bin",
+      "source_sha256": "2ea7f50568f2ffe4ee7e5499734eecff9c188090836be59d69f8c84a9e7a25d0",
+      "credit": "sprite/0084/credits.txt",
+      "credit_sha256": "047e313843f6c7bbdde5f91bd553c940d3b02c71213a2faecd43de13220e2c40",
+      "bytes": 10471,
+      "sha256": "b9562c65fe68e46418d382e9c73f7cea2a3f5274992cbf22fa93d2df3c21002a",
+      "actions": 7
+    },
+    "s084": {
+      "source": "tools/sdcard/mons/ps084.bin",
+      "source_sha256": "e93c915a781e4a230d95c7c61ddbcd42eb93a1e43b6ecf019e9d0359ff9d8399",
+      "credit": "sprite/0084/0000/0001/credits.txt",
+      "credit_sha256": "10346cb97e69715ae2412811af9b670760fe29cfa794160f6f330f3041d341ee",
+      "bytes": 10471,
+      "sha256": "153188770cee0d78f7b9300516319aed7eafacf03dde022a915d4ab28359ba80",
+      "actions": 7
+    },
+    "p085": {
+      "source": "tools/sdcard/mons/p085.bin",
+      "source_sha256": "437ef78427385342600f3b77faf8b6649fc5159724074f862cce21c45139078e",
+      "credit": "sprite/0085/credits.txt",
+      "credit_sha256": "7751c3217882b465b64bd498efb42e32df30fb2a175ebc4bf65ee98534fec7a6",
+      "bytes": 17129,
+      "sha256": "56a6e26cc7d876ffa841dbdca855876af47bc0a100d45aedf487806818364c67",
+      "actions": 7
+    },
+    "s085": {
+      "source": "tools/sdcard/mons/ps085.bin",
+      "source_sha256": "7c87475fd0bd1bfb2964800937c3b482a31ad1c924ed102f34603720a9eef682",
+      "credit": "sprite/0085/0000/0001/credits.txt",
+      "credit_sha256": "3310c94c48ee5aecda685d722cd08c70c529e49fa2caac28b4c7b59bace1be65",
+      "bytes": 17135,
+      "sha256": "5e6477748a30e2dd273688533bc6a263a0fca3c1732bcbf72673e78068403988",
+      "actions": 7
+    },
+    "p086": {
+      "source": "tools/sdcard/mons/p086.bin",
+      "source_sha256": "d01d66402472495b95c45140b2253f0df2b3fd82750d05e1e2e1fa77c6b005f6",
+      "credit": "sprite/0086/credits.txt",
+      "credit_sha256": "d5b256c9678656862ceac3309244bfd99b3ae8230ab98bedd2fa214b9e02dc17",
+      "bytes": 12635,
+      "sha256": "8efd99f7062444755854a52c4722956f8ea84a5ef250b8fb968011ede7dc1e51",
+      "actions": 7
+    },
+    "s086": {
+      "source": "tools/sdcard/mons/ps086.bin",
+      "source_sha256": "2ba369ec74a3b133cc5e93f6d0ed398ec0a5bb733d4685afef087bd70543e13c",
+      "credit": "sprite/0086/0000/0001/credits.txt",
+      "credit_sha256": "8a9fcc20956ecaf52fbe864584eb69fb2f9e6fd47ff386b48bc2470467f80c20",
+      "bytes": 12635,
+      "sha256": "f118f023fae3bd4d88719c70cafecedd001521f31b937e494f9233a2ca5077f0",
+      "actions": 7
+    },
+    "p087": {
+      "source": "tools/sdcard/mons/p087.bin",
+      "source_sha256": "f2f7ddd71e5f2d3d2e6a0020023ac8202441f96bc4e62341164020abcb395973",
+      "credit": "sprite/0087/credits.txt",
+      "credit_sha256": "822cde66e41f7f7efdf1b896b142e77cc996d7a8acfbd3363531dd3d8ec895c9",
+      "bytes": 18567,
+      "sha256": "7d56a546a7b2ee5c1a4805e817a0bb0aa9b7bbc527b8d7d2177599fe3b7a6844",
+      "actions": 7
+    },
+    "s087": {
+      "source": "tools/sdcard/mons/ps087.bin",
+      "source_sha256": "c0e8dec9cf1fbe05774f54a3ec8397c21b8fee730c5539a16a93c34007722b16",
+      "credit": "sprite/0087/0000/0001/credits.txt",
+      "credit_sha256": "3ab51b1979a00a1246873b72bcde6ae6287b53c3c9d8fb793278e6a0eb6a7837",
+      "bytes": 18567,
+      "sha256": "4d760b5002db6b8ed934ba8dd6b891ddb5cb8447a659179fbfeafd1b875bc07e",
+      "actions": 7
+    },
+    "p088": {
+      "source": "tools/sdcard/mons/p088.bin",
+      "source_sha256": "8d70690b2bd34bf6eb1e89a81ddaa325ba7e8138b9b47125972224355ec06c1c",
+      "credit": "sprite/0088/credits.txt",
+      "credit_sha256": "8302bac043aa03bcac57ba2a02f5a97a413850b8a20b7498c7a99c53602da45f",
+      "bytes": 12473,
+      "sha256": "aada7b83ed42b035675d8ca5bdc8c412b136ad215a6b92a22c3de9c592e241c9",
+      "actions": 7
+    },
+    "s088": {
+      "source": "tools/sdcard/mons/ps088.bin",
+      "source_sha256": "64f4473e48c4bcad932463ae1369efef05efd8181963dfea01f5277d7cb542ef",
+      "credit": "sprite/0088/0000/0001/credits.txt",
+      "credit_sha256": "fa375963502d095f54e9064f94d6e2e14f969194d9991f32b20751d5e886dc78",
+      "bytes": 12479,
+      "sha256": "c4b0799c85a172daa43dec0e5cfb1a9ff56b7fdce26765a3646830cb91834b4a",
+      "actions": 7
+    },
+    "p089": {
+      "source": "tools/sdcard/mons/p089.bin",
+      "source_sha256": "1834dadd2e41219ac39f1a7773611a7c4d1f7347244f4fe98d4d935e7abcded2",
+      "credit": "sprite/0089/credits.txt",
+      "credit_sha256": "4ec272c4dc26af0f76434224e6f3d96a94b77c5945c7ed55167f918126acd3b5",
+      "bytes": 14419,
+      "sha256": "4bfb9fb2239850f49a21526247c4cbafcabb9591da6491837c1c2d658f4bbdf9",
+      "actions": 7
+    },
+    "s089": {
+      "source": "tools/sdcard/mons/ps089.bin",
+      "source_sha256": "5632d7faf9d0065a098e76b636591ddc5922c9ed78d5e8c2e03d1ee556b3dc41",
+      "credit": "sprite/0089/0000/0001/credits.txt",
+      "credit_sha256": "790360485e5d60cdcd7233ef691289cc2b361c3b8fbc9fdef47242de2b2d67f5",
+      "bytes": 14425,
+      "sha256": "04d9d628f3c97fbe58937392de317d06f2af01268dddc351e51b0c11837f4e8d",
+      "actions": 7
+    },
+    "p090": {
+      "source": "tools/sdcard/mons/p090.bin",
+      "source_sha256": "5ed8e124df86135a968dd5641150cf9bbba52d7f757a80ffe939547add75d109",
+      "credit": "sprite/0090/credits.txt",
+      "credit_sha256": "38756738b8233d103a52d0e3a5606c2bb81a6e44f35c9efdc4e5c747360b6443",
+      "bytes": 9855,
+      "sha256": "c2f5a4599117eb3b2c620ed7b7c92da8c737750e0a03d13ec3d7cd0e9aa68b5c",
+      "actions": 7
+    },
+    "s090": {
+      "source": "tools/sdcard/mons/ps090.bin",
+      "source_sha256": "83a78515d43c0c324aeb23a71b399681df5a289178d82d4154634318e46b02ea",
+      "credit": "sprite/0090/0000/0001/credits.txt",
+      "credit_sha256": "6c6baadef7216c64bda333c0890c374be8625558bbb349d539814af83aca9970",
+      "bytes": 9855,
+      "sha256": "c105d66ac683003ef5fb6cdb486bc18dee14d66e1942d9319a13a1c7b603f421",
+      "actions": 7
+    },
+    "p091": {
+      "source": "tools/sdcard/mons/p091.bin",
+      "source_sha256": "b3b5e550e50620f1d0a36ba8c06c8cbdd4f7cd2f13cbc8e8867c361c2c0e5633",
+      "credit": "sprite/0091/credits.txt",
+      "credit_sha256": "dd60b49164a1cc4b3a94e96c5e685c3a11535debdb2467363a51a87dbb169249",
+      "bytes": 17605,
+      "sha256": "4bfb12effcb89229ad96c441a195f7c2ea97cdae0db27ec7328c40d6392604bc",
+      "actions": 7
+    },
+    "s091": {
+      "source": "tools/sdcard/mons/ps091.bin",
+      "source_sha256": "94b763ae6658f121207d2476f26f4cc06a8c231b6c4b5e13e969ca43ddf486aa",
+      "credit": "sprite/0091/0000/0001/credits.txt",
+      "credit_sha256": "675e342853c6947bff3a4cd8c662c57253456b19ddb4fb582c4eeb5cfa199697",
+      "bytes": 17605,
+      "sha256": "13c960f3ca7e5261d0e0033264729a1012714d47feea1ffec2e636749dd83681",
+      "actions": 7
+    },
+    "p092": {
+      "source": "tools/sdcard/mons/p092.bin",
+      "source_sha256": "15450be197643b3ab7a8c9ca3c42da071945891cb006892fd809a3ed8d60a042",
+      "credit": "sprite/0092/credits.txt",
+      "credit_sha256": "7c23ffa99b6376d5650df4b47ba248844e4dd93046b09cef19c021d99a1dacca",
+      "bytes": 31871,
+      "sha256": "9576e40fe1987a37aef4ce8c73ff7985a32ad39f303153977c23023f3533df38",
+      "actions": 7
+    },
+    "s092": {
+      "source": "tools/sdcard/mons/ps092.bin",
+      "source_sha256": "f7852c2377962e90e8abee2b3a0395b3ac74fb3b62ebcb2ee33d5efa2f1edcab",
+      "credit": "sprite/0092/0000/0001/credits.txt",
+      "credit_sha256": "11d5b2af6294281208b452b848ab8ab424fb3de2a410a764de97ca5f1fb4d5f1",
+      "bytes": 31871,
+      "sha256": "ade615328a22cb31f7895ae4be21eef086a47da35814c839aebb46e3261a66ca",
+      "actions": 7
+    },
+    "p093": {
+      "source": "tools/sdcard/mons/p093.bin",
+      "source_sha256": "5f8b9d84311c02241c94cedc899bfdfba341dd1aa36bd1696cfa5516ae5b7d92",
+      "credit": "sprite/0093/credits.txt",
+      "credit_sha256": "9739f3b33b30a7697acf7ba7bcb9502d3ed28dbd35050721ba47b0df6eccb143",
+      "bytes": 18377,
+      "sha256": "1bf75cc39c05570c86fb738f689239aef6cfbc2719cae61c9eb5e26e7e83f981",
+      "actions": 7
+    },
+    "s093": {
+      "source": "tools/sdcard/mons/ps093.bin",
+      "source_sha256": "053caf7a036e98b68e508b9f6618c0b5d590f72be19b8e44b6bd85e0c53fb39e",
+      "credit": "sprite/0093/0000/0001/credits.txt",
+      "credit_sha256": "0d5b683d9099d13dfdd79801a8449589e9ceabed0791f9ecab92caca4b0e2b59",
+      "bytes": 18377,
+      "sha256": "fbd38922e93e5e6f91cc2289ef000b5d9a03aafcf6e06e058b6004fef2224c72",
+      "actions": 7
+    },
+    "p094": {
+      "source": "tools/sdcard/mons/p094.bin",
+      "source_sha256": "ae557051c23cc184e92c2b0989172be3d0d7b1c67a8cba5f9bb395b1c230ba96",
+      "credit": "sprite/0094/credits.txt",
+      "credit_sha256": "b585d7d7c723801ec276f228f44610d390c42d04f873985d6ffe83303d89ef47",
+      "bytes": 17701,
+      "sha256": "c2305db097ca80c4c3f0921bb1ec5f5b74884747401775c5a43f35ca5825bd6e",
+      "actions": 12
+    },
+    "s094": {
+      "source": "tools/sdcard/mons/ps094.bin",
+      "source_sha256": "4ee324049198cf5367903d650e250700b14f939e126ff4bea886b740141e80c3",
+      "credit": "sprite/0094/0000/0001/credits.txt",
+      "credit_sha256": "aeef7987302eefc3c52002153454a56d7ed49a94e0f55f3b192fbd36e88465f4",
+      "bytes": 17701,
+      "sha256": "85eb3a431c8c4fe1f204102049111c1f323b81a5c2dd549d0a6848a7bd4a4bdd",
+      "actions": 12
+    },
+    "p095": {
+      "source": "tools/sdcard/mons/p095.bin",
+      "source_sha256": "32b6aa26e2f727854e3eccfb71efdbe70c6bbf592c02a7069a489575fe67628e",
+      "credit": "sprite/0095/credits.txt",
+      "credit_sha256": "1975948437d6b6b148172cfb79dcec512dfac58ce90e7e79b740c63cec2b8df7",
+      "bytes": 39713,
+      "sha256": "745fcff7a4c98c7d0d9c7156760df2181c2d1ea845e8ac1b7594f882471af00b",
+      "actions": 7
+    },
+    "s095": {
+      "source": "tools/sdcard/mons/ps095.bin",
+      "source_sha256": "6ef0e6dee2647972ef9a78e872443411b2b88de1779f0e3afc259f4b9c4418c8",
+      "credit": "sprite/0095/0000/0001/credits.txt",
+      "credit_sha256": "96fa884779c02c8b7b297f4796722c0e1f928cfb1cd235d462e14f3da967e44a",
+      "bytes": 39713,
+      "sha256": "ef1d64d14b335da1e470932cc34ab7af92a63e4737d63ee055d400c3f1c8b6c5",
+      "actions": 7
+    },
+    "p096": {
+      "source": "tools/sdcard/mons/p096.bin",
+      "source_sha256": "08b0c36cace8312c980589835e285947c5ab6933babe4d7dd9f4892034496f30",
+      "credit": "sprite/0096/credits.txt",
+      "credit_sha256": "67bf8e8d6ee2ff909bf3f2d3dfe0ea35d8dd117560e97f33f7f020f9c2aba721",
+      "bytes": 10379,
+      "sha256": "9f95260d1c6af5f7e5b63aacce2ffbeb30bf134ff7b9f7e649584bfd3e7e72dc",
+      "actions": 7
+    },
+    "s096": {
+      "source": "tools/sdcard/mons/ps096.bin",
+      "source_sha256": "97fea18a358190d7ff5527a655b8b72821224a7b8564434a4b67422018072a02",
+      "credit": "sprite/0096/0000/0001/credits.txt",
+      "credit_sha256": "65f77a91b10e23e44b3c6123ab0c428ea5dd1952020ec9073aa3245152137579",
+      "bytes": 10379,
+      "sha256": "08046b75b96f0b9f23aa293c10483020a3074eb4ee4a94b4024d73f5718da4d7",
+      "actions": 7
+    },
+    "p097": {
+      "source": "tools/sdcard/mons/p097.bin",
+      "source_sha256": "24d0a063b5e496a396449d8c13e396c7df93d9ef601310512ef16e7eece48c16",
+      "credit": "sprite/0097/credits.txt",
+      "credit_sha256": "5fca7d6d15311053430c7686db370719b6b217238bee0258d43951b971821795",
+      "bytes": 16539,
+      "sha256": "bc13a292cf5b2d4a23fdfe1cb9397b2605d042c1a0f318a2c92ebc92ed0b1005",
+      "actions": 7
+    },
+    "s097": {
+      "source": "tools/sdcard/mons/ps097.bin",
+      "source_sha256": "9b2a94ae0fdaf5bbd957b665d6467c101c58430b7ebbec82800d7dc3ec8720af",
+      "credit": "sprite/0097/0000/0001/credits.txt",
+      "credit_sha256": "f8bb5dbc18ec5a750b705a7c7a9d8d531a0c1039ef8b778ff90f1f1bf817cd5b",
+      "bytes": 16539,
+      "sha256": "93d42489b9350b16270f2e296c474e22912d9609b8e32c263290dd3bff14fa0d",
+      "actions": 7
+    },
+    "p098": {
+      "source": "tools/sdcard/mons/p098.bin",
+      "source_sha256": "0e53fc12d50821e03270b15a3dc728ebd05b16e64dfea00244fd8183c66bc70a",
+      "credit": "sprite/0098/credits.txt",
+      "credit_sha256": "a3362cc27c0e672dd8933578d6cff47e0bb855cae0b145d52529f5d82dee64f7",
+      "bytes": 7061,
+      "sha256": "0fcf5954b3d172d2890e4e9816c5d3e7a551ada156b06d82d4b021847eb763e5",
+      "actions": 7
+    },
+    "s098": {
+      "source": "tools/sdcard/mons/ps098.bin",
+      "source_sha256": "aa9aa3970bf548726c00b32c0e5aa416d614a901857a9526a9432d00fe80ee93",
+      "credit": "sprite/0098/0000/0001/credits.txt",
+      "credit_sha256": "da0d7606c3f9a84da045d815032092d465ad985a9e2a36b5453b2bdfb946c2b4",
+      "bytes": 7061,
+      "sha256": "ca3bad0caf6df1c1452c84dee031b76d5fa1268a4b3b5ee936c3b7d409fe9d7a",
+      "actions": 7
+    },
+    "p099": {
+      "source": "tools/sdcard/mons/p099.bin",
+      "source_sha256": "9c635037362c35d6f078cb4782ec530db3419f64c7f8cc956b4bba9d5b3cb4b7",
+      "credit": "sprite/0099/credits.txt",
+      "credit_sha256": "3d1d32d33151ac290aaf536636782088f310ff4322dbccb983f2c43612803c66",
+      "bytes": 10725,
+      "sha256": "b6f3a1cce2e1180aaaeecd788972b7c21744b611cbb865d67b5682be90d35094",
+      "actions": 7
+    },
+    "s099": {
+      "source": "tools/sdcard/mons/ps099.bin",
+      "source_sha256": "8a0edbbf66c929bc9c5d01863ee1129a53bad3d3e1fb25db674e495eb2cdfe1a",
+      "credit": "sprite/0099/0000/0001/credits.txt",
+      "credit_sha256": "91ed4fcf43d0901501d6fafc210e51d7bcb9e1e928d2672b8ff60933869784a0",
+      "bytes": 10725,
+      "sha256": "c435178784c2a5c1882f890f786a2ef97723646a7e1b21323c9f805f6c6272ad",
+      "actions": 7
+    },
+    "p100": {
+      "source": "tools/sdcard/mons/p100.bin",
+      "source_sha256": "3835d4d93816c9a6754c0ef11221f8383168c4ff013518d16444d4c3bb181c96",
+      "credit": "sprite/0100/credits.txt",
+      "credit_sha256": "5bd920f438c3d973910d5ac14c461049838c5e623b41c547278e072bf2d18f76",
+      "bytes": 11679,
+      "sha256": "39591d312c24a14935eece5c89027b8d260c063cb13d6bead3a81cd69448ee25",
+      "actions": 12
+    },
+    "s100": {
+      "source": "tools/sdcard/mons/ps100.bin",
+      "source_sha256": "583cf3027750c9c60f36836df2944d8c14713d69bb5ba8cc4f89c199683588a6",
+      "credit": "sprite/0100/0000/0001/credits.txt",
+      "credit_sha256": "4467241e82957ea3998878c4adb6e9827ba122a23100c4282a3189eba3c577fc",
+      "bytes": 11679,
+      "sha256": "63443d2e57d0aa0c1f559b2e62638bffe377f2929d582f672b4b32da72a3594c",
+      "actions": 12
+    },
+    "p101": {
+      "source": "tools/sdcard/mons/p101.bin",
+      "source_sha256": "129767cc73be4194f7309759e14a5bdb893365208949d45c903b305f0e18015a",
+      "credit": "sprite/0101/credits.txt",
+      "credit_sha256": "17d42770d871df78c94b72e7245fdfa191326cfb9265bb30cb840ef6798d2375",
+      "bytes": 11123,
+      "sha256": "ef7b3597c1f6ad24d637b4ae83d0fcd30a08bc6e4dab1d8c2f53b2ad04d18aec",
+      "actions": 7
+    },
+    "s101": {
+      "source": "tools/sdcard/mons/ps101.bin",
+      "source_sha256": "b88e7a43d8407309a8008d282c599bf52fe99f79d2c669736e910c4130ea2ce3",
+      "credit": "sprite/0101/0000/0001/credits.txt",
+      "credit_sha256": "d35efcae3bc202ea8c1e1e8d8d5901db7770bf019e6487691206c6c3b9a33246",
+      "bytes": 11123,
+      "sha256": "708306274cbeb24e362a8defc37c57c4aa98f3822b32ff61e1d70991fba72220",
+      "actions": 7
+    },
+    "p102": {
+      "source": "tools/sdcard/mons/p102.bin",
+      "source_sha256": "babab21515e9ef3c919da82cc646e146bbe9e6fbd6bb2b7494539cba4fabcb1f",
+      "credit": "sprite/0102/credits.txt",
+      "credit_sha256": "57538bd65841216c7defd6950dc1d1648e6f0983760ef1ac21e3d06b2528ba43",
+      "bytes": 13953,
+      "sha256": "9dce9e3988cb8ecaab4bad4ff7e8f2ec7e21ebb6cf2a64820896dcf87d13efae",
+      "actions": 7
+    },
+    "s102": {
+      "source": "tools/sdcard/mons/ps102.bin",
+      "source_sha256": "62a75a06e45e6c947d31a26257531fff667f771639bf4b9b316da330b024375b",
+      "credit": "sprite/0102/0000/0001/credits.txt",
+      "credit_sha256": "c82d8779194c9f43948e7564dc21735357336518308071cf55415c7179c4f597",
+      "bytes": 13953,
+      "sha256": "4f46c5ae5b6db97816ce3d11ace791b18004671d66f2112a2bb3c7339e4cc06b",
+      "actions": 7
+    },
+    "p103": {
+      "source": "tools/sdcard/mons/p103.bin",
+      "source_sha256": "9e5386ba6cf10b52e2366f0a2a17cc9738ce8878f1c16022881a0ee94b6ee126",
+      "credit": "sprite/0103/credits.txt",
+      "credit_sha256": "4854245a5d3c9a8151eda23afc0a1ee9de66352aeff185d96eeb024416d83ebf",
+      "bytes": 15219,
+      "sha256": "8a4e4a462ca2aeb7410f5cdef89eab13865eca1dde94afe2847b7af5d422418a",
+      "actions": 7
+    },
+    "s103": {
+      "source": "tools/sdcard/mons/ps103.bin",
+      "source_sha256": "fb55f91e4d1c2667cd6ac15a9603551595e3ac9121f6d6304437500e25df96ec",
+      "credit": "sprite/0103/0000/0001/credits.txt",
+      "credit_sha256": "b1aea7f407dd35f2034bbf9e5149c4cdef0f53a76c06806b37f4410429f17207",
+      "bytes": 15219,
+      "sha256": "7697d5899d28dd4212f6da4db1ce947eb5d20abfa9ee62b343ac03c56ba2d781",
+      "actions": 7
+    },
+    "p104": {
+      "source": "tools/sdcard/mons/p104.bin",
+      "source_sha256": "f805b9bbbbac1a9d345257d6dc7ad76362e64a00dc49070574c22160a1ed4a7d",
+      "credit": "sprite/0104/credits.txt",
+      "credit_sha256": "3a741ea613a3190b8662d41d14516bbbf997b4bacf5093b43ebbc16d404f21da",
+      "bytes": 15245,
+      "sha256": "7e586fb8768468e243fdc4c6c06eb532b4159b05ab7e070aeee46e60fa56ff37",
+      "actions": 12
+    },
+    "s104": {
+      "source": "tools/sdcard/mons/ps104.bin",
+      "source_sha256": "d14bd1a3f82018933756da6a06b3864c7f36850b076ca4f409164bfd6c082547",
+      "credit": "sprite/0104/0000/0001/credits.txt",
+      "credit_sha256": "1d27a989b85b5a8e869dca7a2067e6664a2658d92b84f4e9a385177ba4699f30",
+      "bytes": 15245,
+      "sha256": "23366c5b07ff45e9081719f7fd741d520a867505bc6c9890b464fee7b7990ec0",
+      "actions": 12
+    },
+    "p105": {
+      "source": "tools/sdcard/mons/p105.bin",
+      "source_sha256": "bbd8c1c03f9c7e5167b0613e9e5e375cf53e0753f57758d2103cd50e6c7199cb",
+      "credit": "sprite/0105/credits.txt",
+      "credit_sha256": "99205a57c5519aa0ce3bc4a5cf6920620cbdf7bacd71197dbdef8c09ea2443f6",
+      "bytes": 12183,
+      "sha256": "4c8977d7afc14413b37db7fbcff202f05bbd836b37149b9c3d82c83632c731f1",
+      "actions": 7
+    },
+    "s105": {
+      "source": "tools/sdcard/mons/ps105.bin",
+      "source_sha256": "3c61d3745198782964afe631330bfb2782989ceeec4a74fd07cb568f7357ba8b",
+      "credit": "sprite/0105/0000/0001/credits.txt",
+      "credit_sha256": "a49829712f216c75d8bd2c46eae7ab5c1bd46ffe96bf1b280fe747c0c28158d1",
+      "bytes": 12187,
+      "sha256": "017e103dd8febc449a3a1b6a398ff5355a541112f9940a6ed3091d6b571c55d7",
+      "actions": 7
+    },
+    "p106": {
+      "source": "tools/sdcard/mons/p106.bin",
+      "source_sha256": "4e180933fba9ce68722910825424c8783a179f36ac97cadbd2ffc2fc74455643",
+      "credit": "sprite/0106/credits.txt",
+      "credit_sha256": "217d150393652cfb62e30d685be2f047277fc6cd2d87b86b90b3bbbd21cdf9be",
+      "bytes": 13897,
+      "sha256": "91341bbd857e700ff26419df226cca219282cc6041512668c1f47a74a18990c7",
+      "actions": 7
+    },
+    "s106": {
+      "source": "tools/sdcard/mons/ps106.bin",
+      "source_sha256": "e1037e73a13d040e5f2bdb8c3db522b2012cfc9c9a448e8b28197172eb4e80db",
+      "credit": "sprite/0106/0000/0001/credits.txt",
+      "credit_sha256": "a84c3e71550d4333159c632cbf63cd195de1c515da1a5211d5bd8ebce0a14e94",
+      "bytes": 13897,
+      "sha256": "5ca22e6c44e7d12c61441f8de524bf8d833750795f038c266db9049f3ae38a24",
+      "actions": 7
+    },
+    "p107": {
+      "source": "tools/sdcard/mons/p107.bin",
+      "source_sha256": "4a648b74b6f9a7633acd49833efaae36f6be57eb9bd74ba8757ca5b65d8a6744",
+      "credit": "sprite/0107/credits.txt",
+      "credit_sha256": "212d7a76481f7ab4ad6e813ba9390d2e6f45cb17bfef7e56ef8bcb86f8e952ae",
+      "bytes": 12203,
+      "sha256": "1e955fd0a6459cf7f15562c783a3a911c879d6582c6a5180b122de1e59759ab7",
+      "actions": 7
+    },
+    "s107": {
+      "source": "tools/sdcard/mons/ps107.bin",
+      "source_sha256": "b5c9b9f1fba4197ca2a03e810c3b407ebce871fb27ba19fd60f944ffa7e75d59",
+      "credit": "sprite/0107/0000/0001/credits.txt",
+      "credit_sha256": "5d4d1552d99ab9766061b1e23817d14e1bb74a03f62a7f6a5a77bfbd8c54162f",
+      "bytes": 12203,
+      "sha256": "03ac0138649ba8f66b46dd597ea6d4ddcf127b2acad1c770249d60c23859f2de",
+      "actions": 7
+    },
+    "p108": {
+      "source": "tools/sdcard/mons/p108.bin",
+      "source_sha256": "6c933b8473247b26b6ea7d3e5cfef834242e7a2f284f727d349af7f66b02c63c",
+      "credit": "sprite/0108/credits.txt",
+      "credit_sha256": "a3b36d92951c8921a77ff6d2784c497d6c4ec8fd5fa6f21ffca3e65f858cf5a2",
+      "bytes": 13533,
+      "sha256": "1822b57e875b12cc3a37a6a9fd554dd4acb5b330d34c54e9558ffaca286705a5",
+      "actions": 7
+    },
+    "s108": {
+      "source": "tools/sdcard/mons/ps108.bin",
+      "source_sha256": "4534607bf1c09553ac16efafa8ebb47ace1ef80c666d994de22dbc2c9efff702",
+      "credit": "sprite/0108/0000/0001/credits.txt",
+      "credit_sha256": "ae74df5178683656c67aa4f7dd22fa5bfb1b66fe6795f6fca1f0ba1a54ad09f6",
+      "bytes": 13539,
+      "sha256": "a860ed1a9984f8f109e22e392465ec15154e61265c7a1dd0e82874688f4a750c",
+      "actions": 7
+    },
+    "p109": {
+      "source": "tools/sdcard/mons/p109.bin",
+      "source_sha256": "456cdabb18c62758b0ef24e0e4cb124ea896d12cfbfb514aa04e305db163211e",
+      "credit": "sprite/0109/credits.txt",
+      "credit_sha256": "8793f639ea8397f8f40a1596d43fb305adefbd6330a46f44b2d3be23e9b8ee35",
+      "bytes": 17787,
+      "sha256": "c9d10db68622ad35220eded7435875693ff1ba858bf2a6bfb0b1fde4fce7d4af",
+      "actions": 7
+    },
+    "s109": {
+      "source": "tools/sdcard/mons/ps109.bin",
+      "source_sha256": "fe4a2f869ce53d4fe979dcea6c34cbcb30c4f8abb9ffbb37acf400d0a8cf5e3c",
+      "credit": "sprite/0109/0000/0001/credits.txt",
+      "credit_sha256": "c31636d06c9ee13745f71f802b9550e87be788469ab22fb8a9f4db540f67f0e0",
+      "bytes": 17791,
+      "sha256": "b82263cd421b1d5fb8e5422c3fa01032d057717d0c45249dd8157685428d20df",
+      "actions": 7
+    },
+    "p110": {
+      "source": "tools/sdcard/mons/p110.bin",
+      "source_sha256": "ff4c56a93577702bb0d673fcccc35e2edc5ef8350cc77d561232fe28b3d7095f",
+      "credit": "sprite/0110/credits.txt",
+      "credit_sha256": "2e9d32cbb48247ffd13d071e5198e1d14c180a17c685077010ad332344786f6d",
+      "bytes": 30231,
+      "sha256": "0da6d801ee52a0731e09dced937eb1d567433c386b513584c58c744eb6c44545",
+      "actions": 7
+    },
+    "s110": {
+      "source": "tools/sdcard/mons/ps110.bin",
+      "source_sha256": "8f15816903344eab9517798a2d6e391e3cf95690822881c02c0882fbbeabbbd9",
+      "credit": "sprite/0110/0000/0001/credits.txt",
+      "credit_sha256": "fd175ba5dc96e4e0da848d072c0afb33345eee58cb7bdd86a53383a49dd441a9",
+      "bytes": 30235,
+      "sha256": "99391c3309b9520c3dd09a6256ce98dc9dc1a1c7836dd17e0bd9d75a24021a63",
+      "actions": 7
+    },
+    "p111": {
+      "source": "tools/sdcard/mons/p111.bin",
+      "source_sha256": "2f5e2e52c494b626dfdeb108036a71083f544187eeab7ed84739b66ad9d97d8e",
+      "credit": "sprite/0111/credits.txt",
+      "credit_sha256": "4e73c4d6d59df2f34d2814fda0dccb7c0a473c78a0a1073f9d1ce84c220b1127",
+      "bytes": 10435,
+      "sha256": "5c079c5756f851156e356a1797ff8a105b877021ea2ed582eb92322868fef0b8",
+      "actions": 7
+    },
+    "s111": {
+      "source": "tools/sdcard/mons/ps111.bin",
+      "source_sha256": "e6626413e13a5fc8934138e99ea8898f85c81d52cdc0bcf88385097125489c85",
+      "credit": "sprite/0111/0000/0001/credits.txt",
+      "credit_sha256": "2e9637e84fff533b407d4226c8f804c6281a0ad13f2413cbaf8ffe3f39941f3e",
+      "bytes": 10435,
+      "sha256": "5fa7bdc72bf42f46c3ec22b7076574274998e81fef8b97c56340b81bc3659faf",
+      "actions": 7
+    },
+    "p112": {
+      "source": "tools/sdcard/mons/p112.bin",
+      "source_sha256": "d5ffaf5216f63212253efbe359ef058f39a3c44406f4a83c61cc05dff8bbdd74",
+      "credit": "sprite/0112/credits.txt",
+      "credit_sha256": "7039175bedb49cf8fa1330d5adf4d88f9198b8007bf2f4521552d00dee0de35d",
+      "bytes": 15043,
+      "sha256": "c433796b43a8fcb45eae794ce58f778c610269ff41f85e63d3c6da5999a57e55",
+      "actions": 7
+    },
+    "s112": {
+      "source": "tools/sdcard/mons/ps112.bin",
+      "source_sha256": "b3cf4cdc252a369ab59465834fc2200e7a81737f0705fffca99603b8c926d9c8",
+      "credit": "sprite/0112/0000/0001/credits.txt",
+      "credit_sha256": "dd8a391949e7f50a0476f34d206922f0fefc9940b7cfad44e01ff2d1cb1f0b12",
+      "bytes": 15043,
+      "sha256": "11274faaf573b552ab19344c8f8c85ea514800cd923557166019b298118b13a5",
+      "actions": 7
+    },
+    "p113": {
+      "source": "tools/sdcard/mons/p113.bin",
+      "source_sha256": "2553bf59a3727e5bbf60c6c4ea7099ff7d93430c7e734f1a9fd0b32eeb0a8e01",
+      "credit": "sprite/0113/credits.txt",
+      "credit_sha256": "72cc87920398d3a2ef461b13c39afafeca6daa6a00a772db3ba9ccec8704f7a5",
+      "bytes": 12393,
+      "sha256": "75c68b9d719fa622773c3fd586e3ba294bece674c87e47dc993a3f045c4b0abd",
+      "actions": 7
+    },
+    "s113": {
+      "source": "tools/sdcard/mons/ps113.bin",
+      "source_sha256": "1a0d195be07369447b8152bdb701d68839f0c6a5d5f2c4c0fcbbd8b03333cd9f",
+      "credit": "sprite/0113/0000/0001/credits.txt",
+      "credit_sha256": "cf8fcb2fbca81d541c8eaf579d11c22a40c82dddc8dd359624d726b8d58f0917",
+      "bytes": 12393,
+      "sha256": "2e27e43d9d121facea753cfa15e4fd568bb6b9e376ed10fef687d552de130954",
+      "actions": 7
+    },
+    "p114": {
+      "source": "tools/sdcard/mons/p114.bin",
+      "source_sha256": "ebff1a73413abc5876a0dbed4d33cb73ae293af13b2065256e5723e8e9dd68d5",
+      "credit": "sprite/0114/credits.txt",
+      "credit_sha256": "06bdcdef27ed39743414165670c0a7446aa309cd5f49b8bd018ae182b1219256",
+      "bytes": 15281,
+      "sha256": "f135d59e5aad07daa0f4f88b167a75516a369f106fbe42af7d382d44df50093d",
+      "actions": 7
+    },
+    "s114": {
+      "source": "tools/sdcard/mons/ps114.bin",
+      "source_sha256": "586723ca7734888aadca62f8dacaad2414737e524154ab61c017390e7df6fe4f",
+      "credit": "sprite/0114/0000/0001/credits.txt",
+      "credit_sha256": "53ff983eaecc24a050dfba740480eaebb08a9347f760493a5d530b59bb41be2a",
+      "bytes": 15281,
+      "sha256": "1f233dd6d7dde6f3ca04bfbf36bdd092563cd27627d84dbb5e55a88a4e3af61a",
+      "actions": 7
+    },
+    "p115": {
+      "source": "tools/sdcard/mons/p115.bin",
+      "source_sha256": "4b935039746a2d507a8cfcbde9b004a5a1743ca262c5239a4861a0510c6639a7",
+      "credit": "sprite/0115/credits.txt",
+      "credit_sha256": "0135e3e0c481382dbec06cdfde7809deca16c49b1559ab41ce1f53d15c1f6887",
+      "bytes": 16967,
+      "sha256": "ce9ecb4e776161247ebfffb880221df8ba942956f4110de5f039aca43cbc9685",
+      "actions": 7
+    },
+    "s115": {
+      "source": "tools/sdcard/mons/ps115.bin",
+      "source_sha256": "3ecb41eb0bb747f3520083120d92a84f453885ae7e7f24a175cd0978e1407a74",
+      "credit": "sprite/0115/0000/0001/credits.txt",
+      "credit_sha256": "a0640af6ac2b53387aea2a1ebee313d81a5d95dc2fbed32646deb8baaca49823",
+      "bytes": 16967,
+      "sha256": "8b9134c93355500a8d07d272a2e00d8006af856a1ab65eb799b558c744535a9d",
+      "actions": 7
+    },
+    "p116": {
+      "source": "tools/sdcard/mons/p116.bin",
+      "source_sha256": "bd639fec61f3c3a107d96f4d299f6e6fae914d14b5cd0997f88810c42a6a4b22",
+      "credit": "sprite/0116/credits.txt",
+      "credit_sha256": "35fa7c31f8df283295b3cc12f893ff51d36d74dcaea7aaa3250547d8bbb8ff12",
+      "bytes": 8993,
+      "sha256": "426646c982db25a2c8e8a3524fd1a9de071946d8999029d29c3a9d5811c11fa7",
+      "actions": 7
+    },
+    "s116": {
+      "source": "tools/sdcard/mons/ps116.bin",
+      "source_sha256": "96ba09938ced68cd9bc06bd99037f24bfd66d0bfd5749d659a5c52ecf5bef5d9",
+      "credit": "sprite/0116/0000/0001/credits.txt",
+      "credit_sha256": "54d5a8e7f65ce62d61f887f58050a2ff3f54d1f72882b91ade52c3cfe0a60912",
+      "bytes": 8993,
+      "sha256": "758b356c47107f60425e97b3ce52e5ba2f35dec8ddfd42a90606f2f1c432c2f9",
+      "actions": 7
+    },
+    "p117": {
+      "source": "tools/sdcard/mons/p117.bin",
+      "source_sha256": "57ae2a25ee366b91e80b0b74b2f17e61e5931fb239b2dcc8811c5a9c23db9d8a",
+      "credit": "sprite/0117/credits.txt",
+      "credit_sha256": "afc93624c8329dd13937dc8661c49bb2cab7b51c319929ad57759c86ab1b8d07",
+      "bytes": 21041,
+      "sha256": "43bb6021be6fb3f43bda7338ed13443b4123e19d42fdb7222b2efb0381da05cc",
+      "actions": 7
+    },
+    "s117": {
+      "source": "tools/sdcard/mons/ps117.bin",
+      "source_sha256": "929d99a531487f3a177dbfce314d25cf4469a85a2d25f41aa0839083d3ac8358",
+      "credit": "sprite/0117/0000/0001/credits.txt",
+      "credit_sha256": "0f308446921130d39d4bfdf3879e2936a68481d500055efc2d3264515302c385",
+      "bytes": 21041,
+      "sha256": "a631de5dd8017ae71f26aa452e052d9db4418560741c68a5b495e9234c7425a1",
+      "actions": 7
+    },
+    "p118": {
+      "source": "tools/sdcard/mons/p118.bin",
+      "source_sha256": "f13343ea49698ffba050806f6e2adbbce9d2be3792550988455fc42e406ce54e",
+      "credit": "sprite/0118/credits.txt",
+      "credit_sha256": "b4e46fef742345ac72f53c0e13194d52ffd3b62c7c3b79dff357c81ee30956b1",
+      "bytes": 16675,
+      "sha256": "0fbe5af407a9ae3cfb4a8bb07b33040d5e671721f05a20e06509d61bae57e84e",
+      "actions": 7
+    },
+    "s118": {
+      "source": "tools/sdcard/mons/ps118.bin",
+      "source_sha256": "330ed361bd7c52cce600a68c430bd157ff6de7022396280e923cec182d22b3fc",
+      "credit": "sprite/0118/0000/0001/credits.txt",
+      "credit_sha256": "3bc3981cb65bbac7397544cef633d45817fddbe2a42b9cc3ab7be6982d86efa1",
+      "bytes": 16675,
+      "sha256": "dcf17dfd00ae3bcf8f467df7ca0cd8371a9fd7e0547f3ba361ff300a0e1c1e4f",
+      "actions": 7
+    },
+    "p119": {
+      "source": "tools/sdcard/mons/p119.bin",
+      "source_sha256": "796a65b4fde5695a222a08849fae7c4461a18513cf4572c9f6ec00e4e91a4a6c",
+      "credit": "sprite/0119/credits.txt",
+      "credit_sha256": "4e38c4f51815ea6f22d1eaa9a611fb2cd57a34009e347107494fd0f2ed9c2710",
+      "bytes": 19693,
+      "sha256": "5681bc3e5248d07c418c47d1d29fa9f01ed0f1a58da667918af29cd5eb8ec73b",
+      "actions": 7
+    },
+    "s119": {
+      "source": "tools/sdcard/mons/ps119.bin",
+      "source_sha256": "0d29da4ab88ec12f15df46ba3c5938a4f8defa9164099f8491c92cf2e5226c2c",
+      "credit": "sprite/0119/0000/0001/credits.txt",
+      "credit_sha256": "48ca9a52d04d7bc155dcc6e46366f21c8f1137fbecfa8b18ef43a1e6fce9e1cc",
+      "bytes": 19693,
+      "sha256": "0c388dd19034499b69dfe83971aa23dd22fa0a9f258140ca0f487db42c829d9f",
+      "actions": 7
+    },
+    "p120": {
+      "source": "tools/sdcard/mons/p120.bin",
+      "source_sha256": "ac560e7fb2fb49d0a9ddadfd4be44a852cdcf8505d0cb3456a3f99a5cfa85481",
+      "credit": "sprite/0120/credits.txt",
+      "credit_sha256": "55d5a8d359f43a35ccbb1ea7829cdbcd43876033bf1ca935ed616e647656ef76",
+      "bytes": 8575,
+      "sha256": "53774da799baf7d2bccfdb0d9ce6945afe521bc6cad398182e3d489feb49ebd3",
+      "actions": 7
+    },
+    "s120": {
+      "source": "tools/sdcard/mons/ps120.bin",
+      "source_sha256": "5011dd1bbafa1fb5be1973282b106227a39239a82a45df8e1344d1e538adc25f",
+      "credit": "sprite/0120/0000/0001/credits.txt",
+      "credit_sha256": "56d305bda77f6696eaf05b1c46f6edfcf0c5690f2401ff408128304dc9044a3a",
+      "bytes": 8575,
+      "sha256": "335a8012822bf24103ef17f2a2e1758d61e1b0161be2e48288cc1c824bb1f9ae",
+      "actions": 7
+    },
+    "p121": {
+      "source": "tools/sdcard/mons/p121.bin",
+      "source_sha256": "f63068dd6c1915425839e41a4fd141f66f6bec199737cd736b6889702fee83d8",
+      "credit": "sprite/0121/credits.txt",
+      "credit_sha256": "1d5f75a787109a4b4cea7b89dedaded289870e76b33542100992ded6938230b4",
+      "bytes": 11283,
+      "sha256": "d684300b2aa9ee96fa339e2a67fc3d2a9e580839c147e1f2b15437dbab107d92",
+      "actions": 7
+    },
+    "s121": {
+      "source": "tools/sdcard/mons/ps121.bin",
+      "source_sha256": "81f56c9733478524f32b2424700532879bfa9593f188132c7f59d8f6964e52f8",
+      "credit": "sprite/0121/0000/0001/credits.txt",
+      "credit_sha256": "2e00cf4a5d55e79362ca34954c9bec9f713df64d226cff2483b8a647e4bacc2c",
+      "bytes": 11283,
+      "sha256": "91821b1da0c198f40fe6b3b07e49aa7a2c358bd329cc98308d44add9a06d94ac",
+      "actions": 7
+    },
+    "p122": {
+      "source": "tools/sdcard/mons/p122.bin",
+      "source_sha256": "2bb3e85e38fb88783c75c378d7b267a42eb24d0827e7c65df0cca7544f106ae1",
+      "credit": "sprite/0122/credits.txt",
+      "credit_sha256": "6a0560013072fd7b6b1831cb0d2d9d5a5275e5956f6c42c077950401ac689a0f",
+      "bytes": 11073,
+      "sha256": "e6d0e5f7bb86ecb75e1ce46a9867396582799d516b069d4e343934c23facec3d",
+      "actions": 7
+    },
+    "s122": {
+      "source": "tools/sdcard/mons/ps122.bin",
+      "source_sha256": "45ba6684cf970f229f4c0f75d51d00fc1debb30d645d98897d0fdc7f1e1f75c1",
+      "credit": "sprite/0122/0000/0001/credits.txt",
+      "credit_sha256": "209a606713c4f409fe1a5bf3dd2d39ccada5ac38216daddfb60e53d63d711ebb",
+      "bytes": 11081,
+      "sha256": "a1c5d44f095ae70350ce29a69c06c453bc8f53d970836098243699b8a234ffb9",
+      "actions": 7
+    },
+    "p123": {
+      "source": "tools/sdcard/mons/p123.bin",
+      "source_sha256": "a40642f570bf9522fae38c23c6a704fbc874c101498d6b80b4bb3db1b6c52a7d",
+      "credit": "sprite/0123/credits.txt",
+      "credit_sha256": "12513c82cb6470b80aab06105ba0710cd46f19a5e3fd70d45b94eae352a16ac7",
+      "bytes": 16065,
+      "sha256": "a564df857c787d17503a85b3979dd69871a29841c4a7bfc7ab48e8f737805599",
+      "actions": 7
+    },
+    "s123": {
+      "source": "tools/sdcard/mons/ps123.bin",
+      "source_sha256": "794c4c616737346335501476a14e87beb59027b8345e0f31e2658e93dbf4c0e2",
+      "credit": "sprite/0123/0000/0001/credits.txt",
+      "credit_sha256": "bffdfa497b303a4a540cab21f0b7ea4318e7aca9cdd5cb9ea5f6286e7ee9b441",
+      "bytes": 16065,
+      "sha256": "3c60de49d6a88ed60e25fcd69df8043f6194435c2c22fdf4188b31c8b92aa952",
+      "actions": 7
+    },
+    "p124": {
+      "source": "tools/sdcard/mons/p124.bin",
+      "source_sha256": "541834d69764dc06d34706ab625fcf57d3b61b9bc2230fd4d616256f645c4d41",
+      "credit": "sprite/0124/credits.txt",
+      "credit_sha256": "7c05f472fbaa730b8c322615006029da3576c8260d859d9d37243753487e1626",
+      "bytes": 13559,
+      "sha256": "84bdddd5e725f8b960c642ff9d026d14c2ec438396f2a15c09e24cc4bb90581e",
+      "actions": 7
+    },
+    "s124": {
+      "source": "tools/sdcard/mons/ps124.bin",
+      "source_sha256": "1a6658caa944e416a7df86cb486a4a10a9a4998d96040f5dc69fa115cd352edd",
+      "credit": "sprite/0124/0000/0001/credits.txt",
+      "credit_sha256": "c9e2b7a5bac5e7eecd5fdd238a434774c1fcafe6d5613d913aff94a39963b8a2",
+      "bytes": 13559,
+      "sha256": "2c2794a64dd5e91857ddfae62479dae52d988ffd176239ef1fb549478243d079",
+      "actions": 7
+    },
+    "p125": {
+      "source": "tools/sdcard/mons/p125.bin",
+      "source_sha256": "b0589b8e5f6b611ef101761025d4d2993dc2fcc5a2ea669817134c928c53b171",
+      "credit": "sprite/0125/credits.txt",
+      "credit_sha256": "3bf41e6389633511493a4e870008f9a64fe63f2db18210faa69600ef1449d9ee",
+      "bytes": 17475,
+      "sha256": "4323b092ce53d926575299f58788b7c1c99d0055335ccd4a525a86f01da4c952",
+      "actions": 7
+    },
+    "s125": {
+      "source": "tools/sdcard/mons/ps125.bin",
+      "source_sha256": "2c12ed038f8de60e66a6baf70d92eefbf01be2c541bb3173cec85120f246bb68",
+      "credit": "sprite/0125/0000/0001/credits.txt",
+      "credit_sha256": "9e6868b7bd7367b0e3e0b55b23a91c83a725323514abff272b1635735a5b57d5",
+      "bytes": 17475,
+      "sha256": "8fc5f34dde3b333f081dbbc72e01888b894f2f1ea981a09db17ac1b39d056ee2",
+      "actions": 7
+    },
+    "p126": {
+      "source": "tools/sdcard/mons/p126.bin",
+      "source_sha256": "9f7dd88b7d23b64090cf1a34aa6ee025965424281166a86a1e58e28e3d76761a",
+      "credit": "sprite/0126/credits.txt",
+      "credit_sha256": "0a489141a13d71a7ab79ae1cdb1db0fc45549dec3ecb6a4df14dd3be6d1ca643",
+      "bytes": 14585,
+      "sha256": "cf5a7f715aef77a780fc85a2ecfbbea1fcdf22daf33fe3563ffd1609370407be",
+      "actions": 7
+    },
+    "s126": {
+      "source": "tools/sdcard/mons/ps126.bin",
+      "source_sha256": "8799b90fd3b66dd5e8a786301ea07780cfa3ca01629caf5562d28e7b997cf5a5",
+      "credit": "sprite/0126/0000/0001/credits.txt",
+      "credit_sha256": "bfa9eccaefc356e4a52c539d676acdc24dcac5e5baf9fa237ba64b8396dfbd34",
+      "bytes": 14585,
+      "sha256": "5b3fde0721da6598348b4831adb2fe72a0c763b3e24c19b588f31a2a6596166c",
+      "actions": 7
+    },
+    "p127": {
+      "source": "tools/sdcard/mons/p127.bin",
+      "source_sha256": "e81962b2c67bef7e2c0a9e0ec5f7f74a29e3c0652222a5cf7df7805099ab5eaa",
+      "credit": "sprite/0127/credits.txt",
+      "credit_sha256": "911fa08ac4e17156ff790a0f13f2947e533d61e4557f9d67b06d11803516317e",
+      "bytes": 14049,
+      "sha256": "320e93b2619f633c1d325fe29fde2f8ad73f03eb58f4ae0aabb27b7d7ed4a133",
+      "actions": 7
+    },
+    "s127": {
+      "source": "tools/sdcard/mons/ps127.bin",
+      "source_sha256": "d405ccbfa2c327cc92d38abc9fcc02b597b12d5040d8f831cbefa110eea8adea",
+      "credit": "sprite/0127/0000/0001/credits.txt",
+      "credit_sha256": "2b72b2ba55c03c5282a9d93e247f587dbfb6e57abb426d388b5e2767d559b107",
+      "bytes": 14051,
+      "sha256": "6c41d8102849c08148e0621f61934e35c6777007e5fa3c49d0b68771dee2235a",
+      "actions": 7
+    },
+    "p128": {
+      "source": "tools/sdcard/mons/p128.bin",
+      "source_sha256": "ae750a608d2e9816b15600754e098ae9411e92d40e8ad5f4bf934c48053c2701",
+      "credit": "sprite/0128/credits.txt",
+      "credit_sha256": "8f8954febe90e9bb2045a01925cd84a0bdfa00620005c465346c6ee7ecfc6dec",
+      "bytes": 18693,
+      "sha256": "757177b9ff5a0643894bdfabf811cef76a8d6d0ad4fe35531460de1af972fb42",
+      "actions": 7
+    },
+    "s128": {
+      "source": "tools/sdcard/mons/ps128.bin",
+      "source_sha256": "4b595ae492161a4a682c25a20a23a203bae9d4d2340d73a4380210b7172165e5",
+      "credit": "sprite/0128/0000/0001/credits.txt",
+      "credit_sha256": "ef03bb7218a2e3ef37a127c6b77911329db50218bfa6b255c05aca670b8f8498",
+      "bytes": 18697,
+      "sha256": "7bcd566662e2f89b9fcf68d0bd45a9501b7269848b5f5dc7cbd7bf3272bf0fb3",
+      "actions": 7
+    },
+    "p129": {
+      "source": "tools/sdcard/mons/p129.bin",
+      "source_sha256": "838ffb4532c86d28823c39fad670a53c23663d768a9b0b583c496032b243286f",
+      "credit": "sprite/0129/credits.txt",
+      "credit_sha256": "82fa0eae97287b86c49f2cd2c0e1a2a6d7577960cd6701ca3a363368c3751905",
+      "bytes": 14443,
+      "sha256": "9a6a457f535d44f2d060aaf1f8dfd4e82564788fd33f79e6d21594d5b77ace65",
+      "actions": 7
+    },
+    "s129": {
+      "source": "tools/sdcard/mons/ps129.bin",
+      "source_sha256": "bdb34a3e81a117c75e9996af261213df3eb791570d53a7e821b9ae0ebd33c23a",
+      "credit": "sprite/0129/0000/0001/credits.txt",
+      "credit_sha256": "691fd48e2afa26ac8abd5a68197b3455747392c710e07abaeade53019ec0c87c",
+      "bytes": 14443,
+      "sha256": "3bf0802501fed5ea2f58d32787551b8504afb6b4f5e26a3abc31056b9e48406e",
+      "actions": 7
+    },
+    "p130": {
+      "source": "tools/sdcard/mons/p130.bin",
+      "source_sha256": "17b73cfc1e46a5fd8edb082154973b2da27684500bd95fac01bca079fb4cb385",
+      "credit": "sprite/0130/credits.txt",
+      "credit_sha256": "e9c2ff0fba42ad3d36907c873c922bb9e17e9d4e2c611d7051a41c83b2bae4bb",
+      "bytes": 60075,
+      "sha256": "20d51466a9a84ea3d00bf178f2e475442b1ec2c654ee49acf62c8a82294c1ef7",
+      "actions": 7
+    },
+    "s130": {
+      "source": "tools/sdcard/mons/ps130.bin",
+      "source_sha256": "4d71009770b91f32ab94091696468881272e563669ecd9c994fda809450a852d",
+      "credit": "sprite/0130/0000/0001/credits.txt",
+      "credit_sha256": "bb932a69eedea98a620b75e11f8ae3401aeaa4e450df1cc81c2bb10c87ee1b60",
+      "bytes": 60075,
+      "sha256": "0ed0e76787c9389a3a52b858cd858a51534bf900f6d09227fa4cdbdc918eebab",
+      "actions": 7
+    },
+    "p131": {
+      "source": "tools/sdcard/mons/p131.bin",
+      "source_sha256": "b9755a69fbd4feb1eff1748ce8b09a34c866682d4ad7a4588d4e30653f4371c5",
+      "credit": "sprite/0131/credits.txt",
+      "credit_sha256": "bfa85d8b3082673c7d0c40953c8e5d0ed5e28fc9182e61ab2d95a9f97ee56e83",
+      "bytes": 26299,
+      "sha256": "bfc3c72fb375af85b36233961921ef2503c9913b885e9431e4e395201dc13d20",
+      "actions": 7
+    },
+    "s131": {
+      "source": "tools/sdcard/mons/ps131.bin",
+      "source_sha256": "2e2c07d3f0a616378c7a89c8f851b6fd269f416a026ba92fda5aeef3138122cb",
+      "credit": "sprite/0131/0000/0001/credits.txt",
+      "credit_sha256": "99bb04e57d33e91d977c2bc53e0a0606b6628cf1fe8ca8e3a8f288ec0fe295dc",
+      "bytes": 26299,
+      "sha256": "b72e26cb826c9f583191025c4ebeb45572f5da92f15a5a58e53d672291c676c0",
+      "actions": 7
+    },
+    "p132": {
+      "source": "tools/sdcard/mons/p132.bin",
+      "source_sha256": "7f24c25991f7d450ce93ff4a46e8ff01320ee81d8c3a23871e7a1a95485f084f",
+      "credit": "sprite/0132/credits.txt",
+      "credit_sha256": "8d71af2b614689ed872dcf51f602ce9a6d03560ce8aec2c3fcf53453c0b394af",
+      "bytes": 8817,
+      "sha256": "ee042bf2b1a5b9530776239d86cb723a2c665218bc88e3aeed2e533e1863e493",
+      "actions": 7
+    },
+    "s132": {
+      "source": "tools/sdcard/mons/ps132.bin",
+      "source_sha256": "fc89dfb31ba58a7fdd8a6dc5a5802513e0c82bd7ad4b82c090ed31944e0cbc40",
+      "credit": "sprite/0132/0000/0001/credits.txt",
+      "credit_sha256": "5100f2f15d4f4d5bf48f94f8bf0aeb5c9e17be4aa3c3e1b91a23922daa0cf0ba",
+      "bytes": 8817,
+      "sha256": "85e57858208fe44a2035342c93e3f7631cfb1502c712c4f553c796e6b59f6717",
+      "actions": 7
+    },
+    "p133": {
+      "source": "tools/sdcard/mons/p133.bin",
+      "source_sha256": "add399566ad9d33fb35f89109a6606d5bd8e7de8149b3ed38928c84e838ea9ac",
+      "credit": "sprite/0133/credits.txt",
+      "credit_sha256": "b60cb07a46c6f701f6098300f2860e09e5619dd71eef529fd4643f22536942ca",
+      "bytes": 14317,
+      "sha256": "be52aaa5746d8c4f7101129412a2e41638eebaf53e03ca26e236b82178d01814",
+      "actions": 12
+    },
+    "s133": {
+      "source": "tools/sdcard/mons/ps133.bin",
+      "source_sha256": "3b798e9d1039f61f6872096d141c91ef96c27dcde4cfd876df84c4d002869d98",
+      "credit": "sprite/0133/0000/0001/credits.txt",
+      "credit_sha256": "98ee4359c9081230463777f6562c2dfb7139975c4163ee36339d2c493fa348fa",
+      "bytes": 14315,
+      "sha256": "7f7a23281699573c5d1592a21410d1b290b28ff9360dd6ff9054c594787cb73a",
+      "actions": 12
+    },
+    "p134": {
+      "source": "tools/sdcard/mons/p134.bin",
+      "source_sha256": "5273edde32b3257b5f4a38607d798a24bdd1958a51d281538a55768af567475f",
+      "credit": "sprite/0134/credits.txt",
+      "credit_sha256": "e63220ddc9a129a74d7f7f5ea5d081d0429f09e8ef83d355929708e2a97bfe00",
+      "bytes": 13513,
+      "sha256": "5f6181a7abc9749fcf0a4b2f1d88f544a2eee79938da18007186375a0ea28d82",
+      "actions": 7
+    },
+    "s134": {
+      "source": "tools/sdcard/mons/ps134.bin",
+      "source_sha256": "dec325744d6a765b9a1a9ca1cadbdc3a0281dc6b6a56ce4bbd08d9361a40b993",
+      "credit": "sprite/0134/0000/0001/credits.txt",
+      "credit_sha256": "ead44e45fa4f7a544fc74934abc602c6d5e29abea7434f9a439dd946ca14ecec",
+      "bytes": 13521,
+      "sha256": "d6ba7c0d6453080433366bcd5753f1380cbd47b4a29b3e12b47b08363291d6c5",
+      "actions": 7
+    },
+    "p135": {
+      "source": "tools/sdcard/mons/p135.bin",
+      "source_sha256": "4ffd8145160cc13f7f227c8eafffe01700afb933fb5b7b43c42033a9e96922bc",
+      "credit": "sprite/0135/credits.txt",
+      "credit_sha256": "24e47e1fa7f38c9c0fbc4901162d7b39b1d25044cf9752be44f4eec23cbed83d",
+      "bytes": 14967,
+      "sha256": "6dfbdd249f0577067b89204183a973f7bc5ca2126f60d948c0c2b092451ca379",
+      "actions": 12
+    },
+    "s135": {
+      "source": "tools/sdcard/mons/ps135.bin",
+      "source_sha256": "afb7124893ad71256e724c509c9dc852142921a4f4131cff82c633797d2999f3",
+      "credit": "sprite/0135/0000/0001/credits.txt",
+      "credit_sha256": "80b3b27310b1df1584b06716e6eac4ce8b179f4bc898077f2463a96bd5ce1f6b",
+      "bytes": 14967,
+      "sha256": "56623a4c1812c8bc648bb7d5b406d0f4d0a32a33b591a092d07dc759f990094a",
+      "actions": 12
+    },
+    "p136": {
+      "source": "tools/sdcard/mons/p136.bin",
+      "source_sha256": "8220056459d14af4f14401688e69ad2592c8deca6f1bf25c5ac7e61fa8474da5",
+      "credit": "sprite/0136/credits.txt",
+      "credit_sha256": "bc58f8c33c99a26f19a79cadfd6da68b738c41b6cbab3ade3b8b162ebf23955f",
+      "bytes": 14133,
+      "sha256": "6647c141728bc135596cd032d0ff9d256642718c4c1d425cc48f4024a2e5bbe9",
+      "actions": 12
+    },
+    "s136": {
+      "source": "tools/sdcard/mons/ps136.bin",
+      "source_sha256": "4bcaaefcacc86901170760531ced019f3fee1a1b62dc77ab345b3f2301bfccf5",
+      "credit": "sprite/0136/0000/0001/credits.txt",
+      "credit_sha256": "8801a2b506e6ccaa531bce11ee1e179b9966c9eceec35fbcbc5cb8e74bd6c0a5",
+      "bytes": 14137,
+      "sha256": "ba88c53a341681fed72db3219873693d28a7c860e83a3d38f4b22d55bc1f602d",
+      "actions": 12
+    },
+    "p137": {
+      "source": "tools/sdcard/mons/p137.bin",
+      "source_sha256": "95e2d95610945468c8c43abef2e246df54bad3ff32e0c4ec33cc94e97123b5bb",
+      "credit": "sprite/0137/credits.txt",
+      "credit_sha256": "30b2ef143c758de0e7e7dd319157a107b4ca554aa310ce74928259826ff1f6ad",
+      "bytes": 9235,
+      "sha256": "c3787aadefcdf82ae6a1d684d5a9430b9d8a7fe205d8a1f0839510db488777da",
+      "actions": 7
+    },
+    "s137": {
+      "source": "tools/sdcard/mons/ps137.bin",
+      "source_sha256": "476775581110c4b4f8704b348f6f9bd3158d2b66859ca89a33fa91ba3f162ab8",
+      "credit": "sprite/0137/0000/0001/credits.txt",
+      "credit_sha256": "e87d1a1a8bd5ddf27e6c0d261cd4a46cd60ebfd1393263557cdc5e23a79e0dbd",
+      "bytes": 9235,
+      "sha256": "1b101cbc830db62542d942ef9bc2fc8f77d485670a10c2c41f5b5bf81beaa920",
+      "actions": 7
+    },
+    "p138": {
+      "source": "tools/sdcard/mons/p138.bin",
+      "source_sha256": "9f311cbfeb2f07145d1ad3a700a8241ad0af366f217e3cf1c08968de7f458d5f",
+      "credit": "sprite/0138/credits.txt",
+      "credit_sha256": "0818ba58112f8ae17e62ea4dd844c7d0e02e3d2d8d0864c966fdc4a286e5e352",
+      "bytes": 7751,
+      "sha256": "52c4a6813c303ae89ab281f114bbc2ddb9018644bbcea3b143727ace70dc4fda",
+      "actions": 7
+    },
+    "s138": {
+      "source": "tools/sdcard/mons/ps138.bin",
+      "source_sha256": "168fffd16f667a9fe2595c94ca5f1c7ca5497aaecf881eed107381fa36f0d686",
+      "credit": "sprite/0138/0000/0001/credits.txt",
+      "credit_sha256": "dcc0d2527aaabd17728bb628f0712bde22aad31feec59446101addb1e524578c",
+      "bytes": 7751,
+      "sha256": "3038b0a173423ad9feb80de491e3d163d9e32edaf964d48c0d38406f1033dad6",
+      "actions": 7
+    },
+    "p139": {
+      "source": "tools/sdcard/mons/p139.bin",
+      "source_sha256": "9b4fe10ad6d288914156d81f5dfcee7ea95b77b3f9ad6adde8a82d0ce40ea61b",
+      "credit": "sprite/0139/credits.txt",
+      "credit_sha256": "23e7a04281455899978a083a5a4fff9f76dedbd5265c6851ea73077b1eab32dc",
+      "bytes": 11639,
+      "sha256": "39219dcf7f0cd3ece973a9da82ec14cd6b46135990ae7c77c1e026dbdf37b335",
+      "actions": 7
+    },
+    "s139": {
+      "source": "tools/sdcard/mons/ps139.bin",
+      "source_sha256": "4b1a34c8f672b1c94c53a5506f1f1fe195f778e262cd4d04f192bd99d0a495fd",
+      "credit": "sprite/0139/0000/0001/credits.txt",
+      "credit_sha256": "0865c8c8b9baf2b661f3f6a46c2d6235ae3206e7b3e7d50bd1cb23fd5657317c",
+      "bytes": 11639,
+      "sha256": "5dfa9c9b32ca46b01b76abb112b83a2a0126937671d1930b99e0a1d235548a9e",
+      "actions": 7
+    },
+    "p140": {
+      "source": "tools/sdcard/mons/p140.bin",
+      "source_sha256": "eba136591d4cfe678c10a3a7862bd9fc7ece9276e705a12f898295f17be848be",
+      "credit": "sprite/0140/credits.txt",
+      "credit_sha256": "287a00dbbd735db70b1ae0d50bb85cb9491e5c7888d846f250ae850b62babb8b",
+      "bytes": 7663,
+      "sha256": "dada9c1a93039fa5ab435a8ea921a2cec169ee794ebe11d8266803fd4c1fb8ee",
+      "actions": 12
+    },
+    "s140": {
+      "source": "tools/sdcard/mons/ps140.bin",
+      "source_sha256": "7b8ad281525dabd282d7f0fe49bc8f2fc1f6f2cd8170b9b453cefb6ca8700506",
+      "credit": "sprite/0140/0000/0001/credits.txt",
+      "credit_sha256": "1d74854032f11eb30ae5f1681c1e6a7b1f2f7e4816ca953edeb1c26e863dd125",
+      "bytes": 7663,
+      "sha256": "6317edb2816ad2f893534e54b1d675202def19867916949bbdc208369f900f91",
+      "actions": 12
+    },
+    "p141": {
+      "source": "tools/sdcard/mons/p141.bin",
+      "source_sha256": "fe8d4e30d99974ce472463501825c1d9ea35c3d130024d0336609d1c0abcc9e1",
+      "credit": "sprite/0141/credits.txt",
+      "credit_sha256": "50d47c1664c2efee8f255b852420510e4709073ac9513ba9dde18b36faaa99eb",
+      "bytes": 18193,
+      "sha256": "15dc92303782fe43e41f08c581d05c96f19c11649fdcfe429565a6110f614a71",
+      "actions": 7
+    },
+    "s141": {
+      "source": "tools/sdcard/mons/ps141.bin",
+      "source_sha256": "854e5fc56ea1ad3fd1f32a2295afeadd539dd5a1eb52ac65f1a15380fc9bcaa2",
+      "credit": "sprite/0141/0000/0001/credits.txt",
+      "credit_sha256": "5cf921a3a9c58d7bd34e870b6ac18f3bb4fb62adb863a71f8d0efe775c6de852",
+      "bytes": 18193,
+      "sha256": "bb6ceecb839ff329258a15f855c4f67bb9167e84770766a289411fea1fd9da46",
+      "actions": 7
+    },
+    "p142": {
+      "source": "tools/sdcard/mons/p142.bin",
+      "source_sha256": "4b6653e2b321144b4279e54daa034d912433121db6d41ef6c106ef7c63037a20",
+      "credit": "sprite/0142/credits.txt",
+      "credit_sha256": "a0b81ef6cadcee2508a8dac8149671822b49adff298d5b7bc1c5a37aba46c22b",
+      "bytes": 20921,
+      "sha256": "413f7d804b445621534b4bf9edc48020279e57ae6fbe0386473ab92ff7dbb859",
+      "actions": 7
+    },
+    "s142": {
+      "source": "tools/sdcard/mons/ps142.bin",
+      "source_sha256": "1831df88e10234896514cce0d487f81ae262e2e2264b1e928463501bfbe73c00",
+      "credit": "sprite/0142/0000/0001/credits.txt",
+      "credit_sha256": "4d1e433cbc1ca35f86aafaa01fdfe56af87cefeed767246ddd1983bc2e45004c",
+      "bytes": 20923,
+      "sha256": "351feb90373f5c070f149e38953e2e01ff326ad1b03ca87800d1055af7e7517f",
+      "actions": 7
+    },
+    "p143": {
+      "source": "tools/sdcard/mons/p143.bin",
+      "source_sha256": "cdfe60d4b03b37a02bc34aef193222d705abb584f1a4a24ac69600eb32bff3d5",
+      "credit": "sprite/0143/credits.txt",
+      "credit_sha256": "d28bdc9fa1236c8fe59e37b2923bd0568b504cc43e7bf5893ea00d18b0ccc11e",
+      "bytes": 16847,
+      "sha256": "46de9c7d6153e99ed50d248c3d4163661156adf9be03827bb439c00f9a7356db",
+      "actions": 7
+    },
+    "s143": {
+      "source": "tools/sdcard/mons/ps143.bin",
+      "source_sha256": "805ea6538848487d403bfb8f82bd409b35babb913b9906dfa2241343d1e7fbac",
+      "credit": "sprite/0143/0000/0001/credits.txt",
+      "credit_sha256": "4d9ddbc5bf7b5331b9d6a93b0b34691ad2d1105cddede66e7c62a5977e321a7a",
+      "bytes": 16847,
+      "sha256": "683fd6e44680c0f47969aa3bfcdd41dc26db3d13cbc7cc1827b0ed54e69cc825",
+      "actions": 7
+    },
+    "p144": {
+      "source": "tools/sdcard/mons/p144.bin",
+      "source_sha256": "73bd06ddd901b8b268bae31c5c68a69c34b42ec080afc2add1d0454d5205b016",
+      "credit": "sprite/0144/credits.txt",
+      "credit_sha256": "90f1a456a6f9467b25e5061e03e8c8cb1017eb40bd9dc53e773846330cac10d0",
+      "bytes": 55991,
+      "sha256": "315215b954a3622b56d6f5a22b3d4ff1162b90fa85c9ac87b7e0410a9950a449",
+      "actions": 7
+    },
+    "s144": {
+      "source": "tools/sdcard/mons/ps144.bin",
+      "source_sha256": "a0612c473cd12489bddbd3045e8377500e019332794e2c5ede27d0471611e8e6",
+      "credit": "sprite/0144/0000/0001/credits.txt",
+      "credit_sha256": "02b644baca8891455e7f6942cad69faea217fe5faa6f304fa1ddaed7e416a3a5",
+      "bytes": 55997,
+      "sha256": "efc9c189e5d61d63ed78bf19080f6036b50c62d2b99b13cb94e4abd94db662b5",
+      "actions": 7
+    },
+    "p145": {
+      "source": "tools/sdcard/mons/p145.bin",
+      "source_sha256": "d325ff57d7abc5df5798e1f8b0d12273f8a5e7278bdaa761f8b5d9e6200ffdc7",
+      "credit": "sprite/0145/credits.txt",
+      "credit_sha256": "c3d9318bdc898b08ad05c1d2de5f725190104fc5bf7742825097bf9998282b2e",
+      "bytes": 35269,
+      "sha256": "c6f79bce92bc4c0af6987179b4cf1578b2c0bc3c151bd5e66b1ab7492d7e36f3",
+      "actions": 7
+    },
+    "s145": {
+      "source": "tools/sdcard/mons/ps145.bin",
+      "source_sha256": "7efe9fc5a9e894cd2b7cb0c1d2264b37c4d44a7c7d4144706cd46289cc0089da",
+      "credit": "sprite/0145/0000/0001/credits.txt",
+      "credit_sha256": "44839a59f27d410dba107fe0b5c36acb45b967b2019b52f8a6ae09032b8e5dc2",
+      "bytes": 35269,
+      "sha256": "cde3d9d9d0e061701b04e333f0024e42051d4f1c892eebac0c8889f7a66c2c17",
+      "actions": 7
+    },
+    "p146": {
+      "source": "tools/sdcard/mons/p146.bin",
+      "source_sha256": "ca4686abcaacc8ab1e5cf09b524dfd840ff9798a2296546f70670d959f11c381",
+      "credit": "sprite/0146/credits.txt",
+      "credit_sha256": "667c182aa24b795143964040b0588910ccef8005b2b5fc7ed82b2d304d797d99",
+      "bytes": 60187,
+      "sha256": "e4e63105bc1c025f55f7ac04f92de68cf656d46681cd9f9615bf1220e22e4252",
+      "actions": 7
+    },
+    "s146": {
+      "source": "tools/sdcard/mons/ps146.bin",
+      "source_sha256": "4fefe75dbeb8e880aca1d3229d2e29c7fccb7e012ce42a11a1929969f8a8a420",
+      "credit": "sprite/0146/0000/0001/credits.txt",
+      "credit_sha256": "abac875264dde6e0aa4073fcbc19cc669732dca376e91a54fd07c291ef9769a7",
+      "bytes": 60187,
+      "sha256": "2aa08f41cf81485d143f4e4586cefaa73b4fbd9090f60287c078ada05c45c352",
+      "actions": 7
+    },
+    "p147": {
+      "source": "tools/sdcard/mons/p147.bin",
+      "source_sha256": "09e0d277c4d761a33acb4775900bc2f62ca41a4046f09ecf43b0cdf4d338c38d",
+      "credit": "sprite/0147/credits.txt",
+      "credit_sha256": "34c4f794a14cc323451a2ab19d45bb6a5aa8362913aebd930c3469f82e9087aa",
+      "bytes": 12959,
+      "sha256": "cd8664053d389279514a56d8b7dab80d9fdbdef34798ceaa049afb82d071e488",
+      "actions": 7
+    },
+    "s147": {
+      "source": "tools/sdcard/mons/ps147.bin",
+      "source_sha256": "42bfed88d2baa46f041c9ad26746470430e181c0f251ab8a7c609feb18d180af",
+      "credit": "sprite/0147/0000/0001/credits.txt",
+      "credit_sha256": "ab9dcba3df7dbbfd5c20c6cc734b8e7fa1b81545a6a24edde5a42dd3f5f5715e",
+      "bytes": 12959,
+      "sha256": "ef716398b5c19d503e65b70058422b43d09cdd4b884c0bc47f5c32e0df5b001b",
+      "actions": 7
+    },
+    "p148": {
+      "source": "tools/sdcard/mons/p148.bin",
+      "source_sha256": "f77407b62e7d2522a6daf872a9cd4c50f30609f356218e67bdd4db10c8ad7ccd",
+      "credit": "sprite/0148/credits.txt",
+      "credit_sha256": "32e76183cfaa614b3047c0f9cc66407bc2c1ab8181cd2983cf152b2d11bc4588",
+      "bytes": 29669,
+      "sha256": "5d0720f5628bd30a2f57e2d2811fa449e37ba883bc469415a84806ecfb06ad5f",
+      "actions": 7
+    },
+    "s148": {
+      "source": "tools/sdcard/mons/ps148.bin",
+      "source_sha256": "cd05fe04a612c70338b68164c97d06e2e3c5ea3ddeb182890fc6fbe2838a2517",
+      "credit": "sprite/0148/0000/0001/credits.txt",
+      "credit_sha256": "81817efedc4add691db796d40830e4b0a7a653f27161889137e2719c5dcfb8aa",
+      "bytes": 29677,
+      "sha256": "b812aad0cc45e6ebead68bb86b78e5282d220fe81576f43bcf9a8cb1ac3ff677",
+      "actions": 7
+    },
+    "p149": {
+      "source": "tools/sdcard/mons/p149.bin",
+      "source_sha256": "fca9afbe3bf2ee94a202d1a950ab5fb882d9990c58fb6b3a882372ce7a2514f7",
+      "credit": "sprite/0149/credits.txt",
+      "credit_sha256": "8d6fd3fcecdbbcbb447fc6d03cdc49512c2f86c78ec2b1efffe409c357de41a4",
+      "bytes": 22549,
+      "sha256": "d392257772c39a56464710dfad02b645f1184ba8249b9da676cb95885ad1920f",
+      "actions": 7
+    },
+    "s149": {
+      "source": "tools/sdcard/mons/ps149.bin",
+      "source_sha256": "eb4157a6e46c195944ac09fd65cc16037a92a39e07cb81887855d81d3883d72b",
+      "credit": "sprite/0149/0000/0001/credits.txt",
+      "credit_sha256": "3811cd9677415574973428c1017b85e737bdd2cad1b923f6db00affb332e6997",
+      "bytes": 22551,
+      "sha256": "494a12ca1ef4773c773b897764dbfebf34463e93f95386e9153e315cd8c49f78",
+      "actions": 7
+    },
+    "p150": {
+      "source": "tools/sdcard/mons/p150.bin",
+      "source_sha256": "4f02dc80573962980a9397c9415fe6ff4c6998bceeaba5ead4f7d76bfb43d5d9",
+      "credit": "sprite/0150/credits.txt",
+      "credit_sha256": "fb1d1fc3a5759e211ff1c2c371ce9941869d4dec9401b5c45cf384158c41cef4",
+      "bytes": 30185,
+      "sha256": "3465f3ad7ba2bf8dc0629c6d09e78cba23ab15d6131c293744a43af0843098f9",
+      "actions": 12
+    },
+    "s150": {
+      "source": "tools/sdcard/mons/ps150.bin",
+      "source_sha256": "c524db2986c749e5fef689f3d14132d5926d95e40296b353c452ffd90bf7557c",
+      "credit": "sprite/0150/0000/0001/credits.txt",
+      "credit_sha256": "390f537cb1897878b16f578cddaf493f1051216be1045c7265dec5012507041f",
+      "bytes": 30185,
+      "sha256": "b935ee2c5eda80ac267a0fb2706dec9df76e83cabce9045242bb7d2d1d465a18",
+      "actions": 12
+    },
+    "p151": {
+      "source": "tools/sdcard/mons/p151.bin",
+      "source_sha256": "155d5a4ebda2ddc83507fb1492aba242a39915f5cf699f07175cbce56058abe8",
+      "credit": "sprite/0151/credits.txt",
+      "credit_sha256": "a907150b862c95dc217e93f12cbcf3b32a21f646bcfddd9ecf5dd6cfd619fea9",
+      "bytes": 18785,
+      "sha256": "4ff73e9ffd8bc3f91294aaa8e310cabb791ad5ee987ef8cacb43ec9e7589e4ab",
+      "actions": 12
+    },
+    "s151": {
+      "source": "tools/sdcard/mons/ps151.bin",
+      "source_sha256": "12a8559cb274cf7a24d2e104023ed2a367cc70190f36df33967ab83cdbc401b2",
+      "credit": "sprite/0151/0000/0001/credits.txt",
+      "credit_sha256": "0733fb0d28fa38282fdd089932e421d3b7ddcfa8affd7fbbb0fbcbcee005a833",
+      "bytes": 18787,
+      "sha256": "16ce25124746c38f67a3b6b42feb94cbaaae07e327112b317a93ef360ca7329f",
+      "actions": 12
+    }
+  },
+  "credits_sha256": "f8e5a16b596b572030217ccc072c2c835a955bc441d7189bb917d2322762e91b"
+}

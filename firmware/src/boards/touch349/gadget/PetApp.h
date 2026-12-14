@@ -9,7 +9,9 @@
 extern const App APP_POKEMON;
 void PetApp_Begin();
 #ifdef PET_HOST_TEST
+struct DateTime;
 namespace pet_host {
+void setRtc(const DateTime &);
 pet::World &world();
 int view();
 int x();

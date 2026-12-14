@@ -94,7 +94,7 @@ def generate():
             'The gameplay port does not copy TamaPoke source code. The new sprite packs are unchanged derived assets '
             'from the pinned TamaPoke binary revision, with individual PMD SpriteCollab credit records '
             'from the pinned credit snapshot; neither project nor sprite licensing clears the underlying Pokémon IP. '
-            'Only the 32 catalog binary files belong in `assets/pokemon/`: the asset packer includes every file. '
+            'This table documents the legacy prototype packs; the embedded Kanto pack is documented in `POKEMON-KANTO.md`. '
             'All notices and credits below intentionally remain outside that packed tree.', '',
             '## Binary provenance', '',
             '| Dex | Species | Pack / pinned source | Bytes | SHA-256 |',
@@ -140,7 +140,7 @@ def generate():
         actions += a
         frames += f
         total += len(blob)
-        outputs[ROOT / f'assets/pokemon/p{dex:03}.bin'] = blob
+
     lines += ['};', 'inline const Species* species(uint16_t id) {',
               '  for (size_t i = 0; i < 32; ++i) if (SPECIES[i].id == id) return &SPECIES[i];',
               '  return nullptr;', '}', 'inline int familyIndex(uint16_t base) {',
@@ -178,10 +178,7 @@ def main():
         else:
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_bytes(data)
-    extras = set((ROOT / 'assets/pokemon').iterdir()) - set(outputs)
-    if extras:
-        raise SystemExit(f'Unexpected packed files: {sorted(str(p) for p in extras)}')
-    print(f'{"Verified" if args.check else "Generated"} 32 species / 11 families / {actions} actions / {frames} frames / {total} sprite bytes; source SHA-256 verified')
+    print(f'{"Verified" if args.check else "Generated"} legacy catalog and notices: 32 species / 11 families / {actions} actions / {frames} frames / {total} source sprite bytes; SHA-256 verified')
 
 
 if __name__ == '__main__':

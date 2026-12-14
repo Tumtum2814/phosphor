@@ -8,6 +8,7 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tools'))
 from generate_pet_assets import generate
+from kanto_assets import manifest
 VALID_TYPES = {
     'normal', 'fire', 'water', 'electric', 'grass', 'ice', 'fighting',
     'poison', 'ground', 'flying', 'psychic', 'bug', 'rock', 'ghost',
@@ -17,6 +18,26 @@ STARTERS = {1, 4, 25, 92, 63, 74, 66, 16}
 
 
 class PetCatalogTests(unittest.TestCase):
+    def test_embedded_pack_contains_both_variants_for_every_kanto_species(self):
+        assets = ROOT / 'assets/pokemon'
+        records = manifest()['sprites']
+        for dex in range(1, 152):
+            for variant in ('p', 's'):
+                self.assertTrue((assets / f'{variant}{dex:03}.bin').is_file(), (dex, variant))
+            self.assertNotEqual(records[f'p{dex:03}']['sha256'], records[f's{dex:03}']['sha256'])
+
+    def test_kanto_catalog_has_exact_dex_families_and_authentic_evolution_methods(self):
+        catalog = manifest()['catalog']
+        self.assertEqual([entry['id'] for entry in catalog], list(range(1, 152)))
+        self.assertEqual(len({entry['family'] for entry in catalog}), 79)
+        self.assertEqual(sum(len(entry['edges']) for entry in catalog), 72)
+        self.assertEqual(catalog[132]['edges'], [[134, 'Item', 0, 'Water Stone'],
+                                                [135, 'Item', 0, 'Thunder Stone'],
+                                                [136, 'Item', 0, 'Fire Stone']])
+        self.assertEqual(catalog[63]['edges'], [[65, 'Trade', 0, '']])
+        self.assertEqual(catalog[147]['edges'], [[149, 'Level', 55, '']])
+        self.assertEqual(catalog[80]['types'], ['Electric', 'Steel'])
+
     @classmethod
     def setUpClass(cls):
         cls.catalog = json.loads((ROOT / 'design/plugins/species.json').read_text())
